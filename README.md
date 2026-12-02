@@ -1,2 +1,27 @@
-# LRS
-LRS Deploy
+# Farm App (template)
+
+A mobile-first poultry-farm app: daily work, egg dispatch/sales, feed, mortality, batches, vaccines, egg bills and earnings. Static web page (`public/index.html`) + one Netlify function (`netlify/functions/farm.js`). Data lives as JSON in a **private** GitHub repo.
+
+## Deploy
+1. Create a **private** GitHub repo for the data, and a fine-grained token with *Contents: read/write* on it.
+2. Put this folder in its own GitHub repo and connect it to Netlify (publish dir `public`, functions `netlify/functions` – already in `netlify.toml`).
+3. In Netlify → Environment variables add `GITHUB_TOKEN` and `GITHUB_REPO` (`owner/data-repo`) (plus any others already referenced at the top of `farm.js`).
+4. Open the site. The first person to log in creates the **admin** PIN.
+
+## First-run setup (admin)
+The app opens **Farm Setup** automatically:
+- **Farm details** – name, suffix (e.g. "Poultry Farm"), blessing line, phones, address.
+- **Logo** – upload; used on login, header, bill and the auto-generated stamp.
+- **Sheds** – number of layer sheds (1–12). Grower and Chick are always present; placing a batch starts everything.
+- **Locations / billing names** – used in Billing Address and WhatsApp.
+- **Egg bill template** – either the standard bill (English/Tamil labels, editable) or **your own bill image** as background with tap-to-place fields. Check the sample preview and press **Looks right**; printing/copying bills stays locked until you confirm.
+
+## Roles
+- **Admin** – everything.
+- **User** – daily entry.
+- **Supervisor** (optional tick in Users) – may keep the supervisor's account on Egg Sales and edit merchants.
+
+## Notes
+- Egg Rates (NEPA / NECC) is always on.
+- Feed formulas, ingredient prices and recipes are **sample defaults** – edit them to your farm.
+- Internal browser-storage keys start with `svic…`; they are invisible to users and harmless.
