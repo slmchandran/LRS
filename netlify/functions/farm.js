@@ -35,7 +35,7 @@ async function change(file, empty, mutate, message) {
     if (m === false) return data; /* nothing to change */
     const r = await writeFile(file, data, sha, m || message);
     if (r.ok) return data;
-    if (r.status !== 409 && r.status !== 422) throw new Error("GitHub write " + r.status);
+    if (r.status !== 409 && r.status !== 422) throw new Error("GitHub write " + r.status + (r.status === 404 ? " - repo, branch or token access is wrong: check GITHUB_REPO (owner/name), GITHUB_BRANCH, and that the token has Contents: Read and write on that repo" : r.status === 403 || r.status === 401 ? " - token is invalid, expired or read-only" : ""));
   }
   fail(503, "busy, try again");
 }
@@ -186,7 +186,7 @@ async function whoIs(event) {
   return { name: u.name, role: "user", canPrice: !!u.canPrice, sup: !!u.sup };
 }
 const okName = (n) => typeof n === "string" && /^[A-Za-z0-9 ._-]{2,20}$/.test(n.trim()) && n.trim().toLowerCase() !== "admin";
-const okPin = (p) => typeof p === "string" && /^\d{4}$/.test(p);
+const okPin = (p) => typeof p === "string" && p.length >= 4 && p.length <= 40;
 
 const okAdminPass = (p) => typeof p === "string" && p.length >= 4 && p.length <= 40;
 async function login(b) {
@@ -232,7 +232,7 @@ async function putB64(path, b64, message) {
     if (g.ok) sha = (await g.json()).sha; else if (g.status !== 404) throw new Error("GitHub read " + g.status);
     const r = await fetch(urlOf(path), { method: "PUT", headers: H, body: JSON.stringify({ message, branch: GITHUB_BRANCH, sha, content: b64 }) });
     if (r.ok) return;
-    if (r.status !== 409 && r.status !== 422) throw new Error("GitHub write " + r.status);
+    if (r.status !== 409 && r.status !== 422) throw new Error("GitHub write " + r.status + (r.status === 404 ? " - repo, branch or token access is wrong: check GITHUB_REPO (owner/name), GITHUB_BRANCH, and that the token has Contents: Read and write on that repo" : r.status === 403 || r.status === 401 ? " - token is invalid, expired or read-only" : ""));
   }
   fail(503, "busy, try again");
 }
@@ -679,7 +679,7 @@ async function putText(path, text, message) {
     if (g.ok) sha = (await g.json()).sha; else if (g.status !== 404) throw new Error("GitHub read " + g.status);
     const r = await fetch(urlOf(path), { method: "PUT", headers: H, body: JSON.stringify({ message, branch: GITHUB_BRANCH, sha, content: Buffer.from(text, "utf8").toString("base64") }) });
     if (r.ok) return;
-    if (r.status !== 409 && r.status !== 422) throw new Error("GitHub write " + r.status);
+    if (r.status !== 409 && r.status !== 422) throw new Error("GitHub write " + r.status + (r.status === 404 ? " - repo, branch or token access is wrong: check GITHUB_REPO (owner/name), GITHUB_BRANCH, and that the token has Contents: Read and write on that repo" : r.status === 403 || r.status === 401 ? " - token is invalid, expired or read-only" : ""));
   }
   fail(503, "busy, try again");
 }
@@ -708,7 +708,7 @@ async function adminAction(b, by) {
   const key = String(b.name || "").trim().toLowerCase();
   if (b.action === "addUser" || b.action === "setPin") {
     if (b.action === "addUser" && !okName(b.name)) fail(400, "Name: 2 to 20 letters, numbers, space . _ - (not 'admin')");
-    if (!okPin(b.pin)) fail(400, "PIN must be exactly 4 digits");
+    if (!okPin(b.pin)) fail(400, "PIN or password: 4 to 40 characters");
     await change(USERS, emptyUsers, (d) => {
       d.users = d.users || {};
       const old = d.users[key];

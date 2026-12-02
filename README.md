@@ -5,7 +5,7 @@ A mobile-first poultry-farm app: daily work, egg dispatch/sales, feed, mortality
 ## Deploy
 1. Create a **private** GitHub repo for the data, and a fine-grained token with *Contents: read/write* on it.
 2. Put this folder in its own GitHub repo and connect it to Netlify (publish dir `public`, functions `netlify/functions` – already in `netlify.toml`).
-3. In Netlify → Environment variables add `GITHUB_TOKEN` and `GITHUB_REPO` (`owner/data-repo`) (plus any others already referenced at the top of `farm.js`).
+3. In Netlify → Environment variables add `GITHUB_TOKEN` and `GITHUB_REPO` (`owner/data-repo`) Optional: `APP_PIN` (a setup code that must be typed when creating the admin) and `GITHUB_BRANCH` (default `main`).
 4. Open the site. The first person to log in creates the **admin** PIN.
 
 ## First-run setup (admin)
