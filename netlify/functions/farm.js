@@ -760,7 +760,7 @@ exports.handler = async (event) => {
       if (me.role !== "admin") return res(403, { error: "admin only" });
       return res(200, await adminAction(body, me.name));
     }
-    if (body.col === "vacc" && me.role !== "admin") return res(403, { error: "Only the admin can change the chick placement date" });
+    if (body.col === "vacc" && me.role !== "admin") return res(403, { error: "Only the admin can change the vaccine schedule" });
     if (body.col === "bset" && me.role !== "admin" && !(body.key === "merchants" && me.sup)) return res(403, { error: body.key === "merchants" ? "Only the admin or the supervisor can manage merchants" : "Only the admin can change the farm settings" });
     if (body.col === "feedf" && me.role !== "admin") return res(403, { error: "Only the admin can change feed prices and formulas" });
     if (body.col === "earn" && me.role !== "admin") return res(403, { error: "Only the admin can change earnings settings" });

@@ -22,6 +22,8 @@ The app opens **Farm Setup** automatically:
 - **Supervisor** (optional tick in Users) – may keep the supervisor's account on Egg Sales and edit merchants.
 
 ## Notes
+- **Vaccine schedule** – each farm uploads its own (Excel .xlsx or CSV: Day, Vaccine / Medicine, Product / Brand, Qty, Notes) in the Vaccine Schedule page; a sample file can be downloaded there. Dates follow the chick placement date.
+- **Merchants** – the list starts empty; add your own merchants (and fixed vehicles) in Tools → Merchants.
 - Egg Rates (NEPA / NECC) is always on.
 - Feed formulas, ingredient prices and recipes are **sample defaults** – edit them to your farm.
 - Internal browser-storage keys start with `svic…`; they are invisible to users and harmless.

@@ -291,7 +291,7 @@ input[type=date]{font-weight:600}
 }
 
 
-#pane-vac .vw{overflow-x:auto}#vshare{margin-top:10px;width:100%;height:46px;font-size:15px;font-weight:700;background:#25d366;border-color:#25d366;color:#fff;border-radius:12px}
+#pane-vac .vw{overflow-x:auto}#pane-vac .fbtn,#pane-vac .fbtn2{height:40px;padding:0 14px;border-radius:10px;font-size:14px;font-weight:700;border:2px solid var(--g);background:#fff;color:var(--g)}#pane-vac .fbtn{background:var(--g);color:#fff}#pane-vac .vbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}#pane-vac .vfile{cursor:pointer;display:inline-flex;align-items:center}#pane-vac .vdanger{border-color:#b3261e;color:#b3261e}#pane-vac .vpv{margin-top:10px;padding:10px;border:1px solid #cfd8dc;border-radius:10px;background:#f7faf8;font-size:14px}#pane-vac .vpl{margin:6px 0;font-size:13px;color:#35504a}#vshare{margin-top:10px;width:100%;height:46px;font-size:15px;font-weight:700;background:#25d366;border-color:#25d366;color:#fff;border-radius:12px}
 #vtab{border-collapse:collapse;width:100%;table-layout:fixed;font:clamp(9px,2.55vw,12px)/1.22 Arial,sans-serif;color:#000;background:#fff}
 #vtab td{border:1px solid #bbb;padding:4px 3px;text-align:center;vertical-align:middle;white-space:normal}
 #vtab td{overflow-wrap:break-word}#vtab td.va{white-space:nowrap;text-align:right}#vtab td.w{white-space:normal;text-align:center}
@@ -496,7 +496,7 @@ input[readonly]::placeholder{color:#555!important}.gamt,.gamt *{color:#111!impor
 <script>
 const API="/.netlify/functions/farm";
 const GROUP="https://chat.whatsapp.com/KR9jlfF4ib1B836kPiTjch?mode=gi_t";
-const NAMES=["Venkateswara EC","OhmSakthi EC","NP Egg Centre","MALLI MART","VR","Ganapathy Egg Center"];
+const NAMES=[];
 /* merchants and their fixed vehicles (admin edits them on the Merchants page; stored in settings) */
 const DEFM=NAMES.map((n,i)=>({name:n,veh:i<2?[{l:"Vehicle 1",no:""},{l:"Vehicle 2",no:""}]:[]}));
 function merchants(){const c=DB.bset&&DB.bset.merchants;return c&&Array.isArray(c.list)&&c.list.length?c.list.map(m=>({name:m.name,veh:Array.isArray(m.veh)?m.veh:[]})):DEFM}
@@ -1377,7 +1377,7 @@ async function renderUsers(){
   catch(e){box.innerHTML='<p class="note">'+uesc(e.message)+'</p>'}
 }
 function initUsers(){
-$("pane-users").innerHTML=`<div class="sc"><b>Add a user</b><div class="grid" style="margin-top:6px"><div><label>Name</label><input id="un" type="text" placeholder="e.g. Murugan" style="height:36px" autocapitalize="off"></div><div><label>PIN or password (4+ characters)</label><input id="up" type="text" maxlength="40" placeholder="1234 or a password" autocomplete="off" autocapitalize="off" style="height:36px"></div></div><button class="pri big" id="uadd" style="margin-top:8px">Add user</button><div class="msg" id="umsg"></div></div>
+$("pane-users").innerHTML=`<div class="sc"><b>Add a user</b><div class="grid" style="margin-top:6px"><div><label>Name</label><input id="un" type="text" placeholder="e.g. Ravi" style="height:36px" autocapitalize="off"></div><div><label>PIN or password (4+ characters)</label><input id="up" type="text" maxlength="40" placeholder="1234 or a password" autocomplete="off" autocapitalize="off" style="height:36px"></div></div><button class="pri big" id="uadd" style="margin-top:8px">Add user</button><div class="msg" id="umsg"></div></div>
 <div id="ulist"></div><div class="sc" style="margin-top:10px"><b>Change admin password</b><div style="margin-top:6px"><input id="ap" type="password" placeholder="New admin password" autocomplete="new-password" style="height:36px;width:100%;box-sizing:border-box"></div><button class="big" id="apsave" style="margin-top:8px">Change password</button><div class="msg" id="apmsg"></div></div><div class="sc" style="margin-top:10px"><b>Archive monthly data (CSV)</b><div style="margin-top:6px"><label>Month</label><input id="am" type="month" style="height:36px;width:100%;box-sizing:border-box"></div><button class="big" id="arch" style="margin-top:8px">Archive to GitHub</button><div class="note">Saves the selected month as CSV files in the archive folder. It runs only when you tap the button.</div><div class="msg" id="amsg"></div></div><p class="note">Archiving saves a copy of the month as CSV files in the archive folder of your data repo; the data stays in the app. Users log in with their name and PIN and stay logged in on their phone until they tap Log out. Delete a user to remove their access, or reset the PIN to sign them out everywhere.</p>`;
 $("uadd").onclick=async()=>{
   const m=$("umsg"),name=$("un").value.trim(),pin=$("up").value.trim();
@@ -1775,38 +1775,10 @@ function buildQT(p){
 addEventListener("popstate",()=>showTop("home",true));
 $("homebtn").onclick=()=>{try{if(history.state&&history.state.tab){history.back();return}}catch(e){}showTop("home")};
 TB.forEach(b=>b.onclick=()=>showTop(b.dataset.p));
-/* ---------- Vaccine schedule ---------- */
-const VAC_DEFAULT="2025-08-12";
-const VAC=[
- // [dateRule, [B,C,D,E], flags, box]  dateRule: n=day number from placement, "p"=prev+k, null=no date
- [7,["DAY 7","IB(MA5) +CLONE 30  -- Live","INTETRVET","16000 Birds"],"A",1],
- [7,["DAY 7",["ND+IBD KILLED","b"],["Cumbin Killed ( SARABHAI)","b"],"16000 Birds"],"A",1],
- [9,["Day-9","KeySOL Forte - in Water","One Serve 5 packs","16000 Birds"],""],
- [10,["DAY 10",["Debeaking + KeySol Forte","b"],"","16000 Birds"],"A"],
- [14,[["DAY 14","r y"],"IBD INT PLUS - Live","VENTRI",["16000 Birds","b"]],"A"],
- [24,["DAY 24","IBD INT PLUS - Live","VENTRI/SARABAI",["16000 Birds","b"]],"A"],
- [30,[["DAY 30","b"],["ND KILLED (0.20ml)","b pk"],"SARABAI (Nectiv Forte)","2500  x  7"],"A",2],
- [30,["DAY 30",["IB (H120)+ND (LASOTA ) - Live","r y"],"SARABAI","16000 Birds"],"A",2],
- [35,["35","FOWL POX - Live","INDOVEX","16000 Birds"],""],
- [42,["42","CORYZA KILLED","HESTER / FORTAGE","16000 Birds"],""],
- [53,["53","VVND KILLED (indovex) ( 10-11 days gap)","HESTER or INDOVEX/Vaksindo","16000 Birds"],""],
- ["sec",["GROWER MEDS","8th Week","SHIFITING"]],
- [["p",18],["10.3 Week","RDV 'K' or R2B","GOVT / HESTER","16000 Birds"],""],
- [["p",7],["11.3 Week","Debeaking + KeySol Forte","",""],""],
- [["p",7],["12th Week","CORYZA KILLED","FORTAGE","15000 Birds"],""],
- [["p",11],["14th Week","VVND KILLED - LPG13 (hester) ( 10-11 days gap)","INDOVEX or HESTER","15000 Birds"],"R"],
- ["sec",["LAYER MEDS","15th Week","SHIFITING"]],
- ["wk",["16 Week","","Deworming","48 Hours"]],
- [107,["16.3 Week","ND KILLED","SARABAI (Nectiv Forte)","2500  x  7"],"",3],
- [null,["16.3 Week","IB(MA5) +CLONE 30  -- Live","INTETRVET","1000 x  16"],"",3],
- ["lab","17th Week"],
- [null,["Only if required","ILT","FOTAGE","16000 Birds"],""],
- ["lab","19th Week"],
- [120,["DAY 120",["ND KILLED ( 14 DAYS GAP)","r"],"SARABAI","2500  x  7"],"A"]
-];
+/* ---------- Vaccine schedule (each farm uploads its own) ---------- */
 const vacD=x=>fmtD(x).replace(/ /g,"-").replace("Sept","Sep");
-function vacDate(){return (DB.vacc&&DB.vacc.plan&&DB.vacc.plan.date)||VAC_DEFAULT}
-
+function vacDate(){return (DB.vacc&&DB.vacc.plan&&DB.vacc.plan.date)||iso(new Date())}
+const vacRows=()=>{const r=DB.vacc&&DB.vacc.sched&&DB.vacc.sched.rows;return Array.isArray(r)?r:[]};
 async function vacShare(){
   const t=$("vtab"),W=1100,fs=26,pad=10,lh=fs*1.25,rows=[...t.rows],colW=[.21,.15,.27,.23,.14].map(x=>x*W);
   const cv=document.createElement("canvas"),g=cv.getContext("2d");
@@ -1832,36 +1804,105 @@ async function vacShare(){
   const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=f.name;document.body.appendChild(a);a.click();a.remove();
   $("vnote").textContent="Image saved to your downloads. Send it to the vaccinator on WhatsApp.";
 }
+
+/* --- reading an uploaded Excel (.xlsx) or CSV file, no outside library --- */
+async function zipFiles(buf){
+  const u=new Uint8Array(buf),dv=new DataView(buf);let e=u.length-22;while(e>=0&&dv.getUint32(e,true)!==0x06054b50)e--;
+  if(e<0)throw new Error("Not an Excel file");
+  const n=dv.getUint16(e+10,true);let p=dv.getUint32(e+16,true);const out={};
+  for(let k=0;k<n;k++){const m=dv.getUint16(p+10,true),cs=dv.getUint32(p+20,true),nl=dv.getUint16(p+28,true),xl=dv.getUint16(p+30,true),cl=dv.getUint16(p+32,true),lo=dv.getUint32(p+42,true),name=new TextDecoder().decode(u.subarray(p+46,p+46+nl));
+    p+=46+nl+xl+cl;out[name]={m,cs,lo}}
+  const get=async nm=>{const z=out[nm];if(!z)return null;const l=z.lo,st=l+30+dv.getUint16(l+26,true)+dv.getUint16(l+28,true),raw=u.subarray(st,st+z.cs);
+    if(z.m===0)return new TextDecoder().decode(raw);
+    const ds=new DecompressionStream("deflate-raw"),w=ds.writable.getWriter();w.write(raw);w.close();return new TextDecoder().decode(await new Response(ds.readable).arrayBuffer())};
+  return {names:Object.keys(out),get}
+}
+async function xlsxRows(buf){
+  const z=await zipFiles(buf),px=t=>new DOMParser().parseFromString(t,"text/xml");
+  const ss=[],sx=await z.get("xl/sharedStrings.xml");
+  if(sx)px(sx).querySelectorAll("si").forEach(si=>ss.push([...si.querySelectorAll("t")].map(t=>t.textContent).join("")));
+  const sheet=z.names.filter(x=>/^xl\/worksheets\/sheet\d+\.xml$/.test(x)).sort((a,b)=>parseInt(a.match(/\d+/)[0])-parseInt(b.match(/\d+/)[0]))[0];
+  if(!sheet)throw new Error("No sheet found in the file");
+  const rows=[];px(await z.get(sheet)).querySelectorAll("row").forEach(r=>{const o=[];r.querySelectorAll("c").forEach(c=>{
+    const ref=c.getAttribute("r")||"",col=ref.replace(/\d+/g,"").split("").reduce((a,ch)=>a*26+ch.charCodeAt(0)-64,0)-1,t=c.getAttribute("t"),v=c.querySelector("v");
+    let val="";if(t==="s"&&v)val=ss[+v.textContent]||"";else if(t==="inlineStr")val=[...c.querySelectorAll("t")].map(x=>x.textContent).join("");else if(v)val=v.textContent;
+    o[col<0?o.length:col]=String(val).trim()});rows.push(o)});
+  return rows
+}
+function csvRows(txt){
+  txt=txt.replace(/^\uFEFF/,"");const first=txt.split(/\r?\n/)[0]||"",dl=[",",";","\t"].map(d=>[d,first.split(d).length]).sort((a,b)=>b[1]-a[1])[0][0];
+  const rows=[];let row=[],cur="",q=false;
+  for(let i=0;i<txt.length;i++){const ch=txt[i];
+    if(q){if(ch==='"'){if(txt[i+1]==='"'){cur+='"';i++}else q=false}else cur+=ch}
+    else if(ch==='"')q=true;else if(ch===dl){row.push(cur.trim());cur=""}else if(ch==="\n"||ch==="\r"){if(ch==="\r"&&txt[i+1]==="\n")i++;row.push(cur.trim());rows.push(row);row=[];cur=""}else cur+=ch}
+  if(cur!==""||row.length){row.push(cur.trim());rows.push(row)}
+  return rows
+}
+function vacParse(rows){
+  rows=rows.filter(r=>r&&r.some(c=>String(c||"").trim()));
+  const H=rows[0]||[],L=H.map(h=>String(h||"").toLowerCase()),has=L.some(h=>/day|week|age|vaccine|medicine|product|brand/.test(h))&&L.some(h=>/[a-z]/.test(h));
+  const find=(re,d)=>{const i=L.findIndex(h=>re.test(h));return has&&i>=0?i:(has?-1:d)};
+  const ci={day:find(/day|week|age|when/,0),vac:find(/vaccine|medicine|medication|drug|name|treatment/,1),prod:find(/product|brand|company|make|supplier/,2),qty:find(/qty|quantity|dose|birds|amount/,3),note:find(/note|remark|comment/,4)};
+  const body=has?rows.slice(1):rows,out=[],bad=[];
+  body.forEach((r,n)=>{const g=k=>ci[k]>=0?String(r[ci[k]]||"").trim():"";
+    const dtxt=g("day"),vac=g("vac"),prod=g("prod"),qty=g("qty"),note=g("note");if(!(dtxt||vac||prod||qty))return;
+    let day=null;const m=/(\d+(?:\.\d+)?)/.exec(dtxt);
+    if(m){const v=parseFloat(m[1]);day=/week|wk/i.test(dtxt)?(Math.floor(v)-1)*7+1:Math.floor(v)}
+    if(day!==null&&(day<1||day>800)){bad.push(n+(has?2:1));return}
+    if(day===null&&!vac&&!prod){bad.push(n+(has?2:1));return}
+    out.push({day,vac:vac||(day===null?dtxt:""),prod,qty,note,w:/week|wk/i.test(dtxt)&&day!==null?dtxt:""})});
+  return {rows:out.map(x=>x.day===null?{label:x.vac}:{day:x.day,vac:x.vac,prod:x.prod,qty:x.qty,note:x.note}),bad}
+}
+const vacEsc=t=>String(t==null?"":t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/\//g,"/<wbr>");
+function vacSample(){
+  const csv="Day,Vaccine / Medicine,Product / Brand,Qty,Notes\r\n1,Marek's + ND (hatchery),Hatchery,1 dose per bird,\r\n7,ND Lasota (eye drop),Your brand,1 drop per bird,\r\n14,IBD (Gumboro),Your brand,1 dose per bird,\r\n21,IBD booster,Your brand,1 dose per bird,Drinking water\r\n28,ND booster,Your brand,1 dose per bird,\r\n,Week 5 notes (a line with no day becomes a heading),,,\r\n42,Deworming,Your product,As per label,\r\n";
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));a.download="vaccine-schedule-sample.csv";document.body.appendChild(a);a.click();a.remove()
+}
+let vacPend=null;
+function vacUpUI(){
+  const box=$("vupl");if(!box)return;
+  if(!isAdmin()){box.innerHTML="";return}
+  const have=vacRows().length;
+  box.innerHTML=`<div class="sc"><b>📥 Your vaccine schedule</b><div class="note" style="margin:4px 0 8px">Every farm has its own schedule. Upload an Excel (.xlsx) or CSV file with columns <b>Day</b>, <b>Vaccine / Medicine</b>, <b>Product / Brand</b>, <b>Qty</b>, <b>Notes</b> (Day 1 is the chick placement day; "Week 3" also works). The dates are worked out from the placement date.</div>
+  <div class="vbtns"><label class="fbtn vfile">📂 Choose Excel / CSV file<input type="file" id="vfile" accept=".xlsx,.csv,.txt,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden></label><button type="button" class="fbtn2" id="vsamp">⬇ Sample file</button>${have?'<button type="button" class="fbtn2 vdanger" id="vclr">Clear schedule</button>':""}</div>
+  <div id="vprev"></div><div class="msg" id="vmsg"></div></div>`;
+  if(vacPend)vacPrev()
+}
+function vacPrev(){
+  const el=$("vprev");if(!el||!vacPend)return;const r=vacPend.rows;
+  el.innerHTML=`<div class="vpv"><b>${r.filter(x=>!x.label).length} rows found</b>${vacPend.bad.length?` · skipped line${vacPend.bad.length>1?"s":""} ${vacPend.bad.slice(0,8).join(", ")}`:""}<div class="vpl">${r.slice(0,6).map(x=>x.label?`<i>${vacEsc(x.label)}</i>`:`Day ${x.day}: ${vacEsc(x.vac)}${x.prod?" · "+vacEsc(x.prod):""}${x.qty?" · "+vacEsc(x.qty):""}`).join("<br>")}${r.length>6?"<br>…":""}</div><div class="vbtns"><button type="button" class="fbtn" id="vok">✓ Use this schedule</button><button type="button" class="fbtn2" id="vno">Cancel</button></div></div>`
+}
 function renderVac(){
   const el=$("pane-vac");if(!el)return;
   if(!$("vtab")){
-    el.insertAdjacentHTML("afterbegin",'<div class="vw"><table id="vtab"></table></div><div class="note" id="vnote"></div><button type="button" class="big" id="vshare">📤 Share table as image (WhatsApp)</button>');
+    el.insertAdjacentHTML("afterbegin",'<div class="vw"><table id="vtab"></table></div><div class="note" id="vnote"></div><button type="button" class="big" id="vshare">📤 Share table as image (WhatsApp)</button><div id="vupl" style="margin-top:12px"></div>');
     $("vshare").onclick=vacShare;
-    el.addEventListener("change",e=>{if(e.target.id==="vdate"&&isAdmin()&&e.target.value){setOp("vacc","plan",{date:e.target.value});renderVac()}});
+    el.addEventListener("change",async e=>{
+      if(e.target.id==="vdate"&&isAdmin()&&e.target.value){setOp("vacc","plan",{date:e.target.value});renderVac();return}
+      if(e.target.id==="vfile"&&isAdmin()){const fl=e.target.files[0];e.target.value="";if(!fl)return;const m=$("vmsg");say(m,"Reading "+fl.name+"…");
+        try{let rows;if(/\.xlsx$/i.test(fl.name))rows=await xlsxRows(await fl.arrayBuffer());else if(/\.xls$/i.test(fl.name))throw new Error("Old .xls files are not supported. Save it as .xlsx or CSV first.");else rows=csvRows(await fl.text());
+          const r=vacParse(rows);if(!r.rows.length)throw new Error("No schedule rows found. The first row should be: Day, Vaccine / Medicine, Product / Brand, Qty, Notes.");
+          vacPend=r;vacUpUI();clr($("vmsg"))}catch(err){vacPend=null;vacUpUI();say($("vmsg"),err.message||"Could not read the file.")}}
+    });
+    el.addEventListener("click",e=>{
+      if(e.target.id==="vsamp")return vacSample();
+      if(e.target.id==="vno"){vacPend=null;vacUpUI();return}
+      if(e.target.id==="vok"&&vacPend&&isAdmin()){setOp("vacc","sched",{rows:vacPend.rows,saved:iso(new Date())});vacPend=null;renderVac();say($("vmsg"),"Schedule saved ✓",1);return}
+      if(e.target.id==="vclr"&&isAdmin()){if(confirm("Remove the whole vaccine schedule?")){setOp("vacc","sched",{rows:[],saved:iso(new Date())});renderVac()}}
+    });
   }
-  const P=dt(vacDate()),add=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
-  const cell=(c,cls="")=>{let t=c,k=cls;if(Array.isArray(c)){t=c[0];k=(cls+" "+c[1]).trim()}return `<td class="${k}">${t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/\//g,"/<wbr>")}</td>`};
-  let h='<colgroup><col style="width:21%"><col style="width:15%"><col style="width:27%"><col style="width:23%"><col style="width:14%"></colgroup><tr><td class="gr b">CHICK MEDS</td><td class="y b">DAY</td><td class="y b">Vaccine</td><td class="y b">MAREKS</td><td class="y b">QTY</td></tr>'+
-   '<tr><td class="y"></td><td class="y b">Pre-Order</td><td class="y b">Electrolite</td><td class="y b">1 KG</td><td class="y b">1 KG</td></tr>'+
-   '<tr><td class="y b va w">CHICK PLACEMENT DATE</td><td class="y b">Pre-Order</td><td class="y b">V-CIPROL</td><td class="y b">0.5 kg x 4 = 2 KG</td><td class="y b">2KG</td></tr>'+
-   `<tr><td class="o va${isAdmin()?"":" b"}">${isAdmin()?`<input type="date" id="vdate" value="${vacDate()}">`:vacD(vacDate())}</td><td class="y b">Day 1</td><td class="y">MD(Bivalent)</td><td class="y">FORTAGE / INDOVEX</td><td class="y">16000 Birds</td></tr>`;
-  let prev=add(P,52);const pos={};
-  VAC.forEach((r,i)=>{const bx=r[3]||0;if(bx)(pos[bx]=pos[bx]||[]).push(i)});
-  VAC.forEach((r,i)=>{
-    const k=r[0];
-    if(k==="sec"){const c=r[1];h+=`<tr><td class="y b l">${c[0]}</td><td class="g">${c[1]}</td><td class="g">${c[2]}</td><td class="y"></td><td class="y"></td></tr>`;return}
-    if(k==="lab"){h+=`<tr><td class="b va">${r[1]}</td><td></td><td></td><td></td><td></td></tr>`;return}
-    if(k==="wk"){const c=r[1];h+=`<tr><td class="b va">${c[0]}</td><td></td><td class="bl">${c[2]}</td><td class="rd">${c[3]}</td><td></td></tr>`;return}
-    let d=null;
-    if(typeof k==="number")d=add(P,k-1);else if(Array.isArray(k))d=add(prev,k[1]);
-    if(d&&(k===53||Array.isArray(k)))prev=d;
-    const bx=r[3]||0,g=bx?pos[bx]:null,first=g&&g[0]===i,last=g&&g[g.length-1]===i;
-    const cl=j=>bx?((first?" bt":"")+(last?" bb":"")+(j===0?" bl2":"")+(j===3?" br":"")):"";
-    const A=d?`<td class="va${r[2]==="A"?" b":""}${r[2]==="R"?" r":""}">${vacD(iso(d))}</td>`:`<td class="va"></td>`;
-    h+="<tr>"+A+r[1].map((c,j)=>cell(c,cl(j).trim())).join("")+"</tr>";
+  const P=dt(vacDate()),add=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x},R=vacRows();
+  let h='<colgroup><col style="width:21%"><col style="width:15%"><col style="width:27%"><col style="width:23%"><col style="width:14%"></colgroup><tr><td class="gr b">DATE</td><td class="y b">DAY</td><td class="y b">Vaccine / Medicine</td><td class="y b">Product / Brand</td><td class="y b">QTY</td></tr>'+
+   `<tr><td class="o va${isAdmin()?"":" b"}">${isAdmin()?`<input type="date" id="vdate" value="${vacDate()}">`:vacD(vacDate())}</td><td class="y b">Day 1</td><td class="y b">Chick placement</td><td class="y"></td><td class="y"></td></tr>`;
+  if(!R.length)h+='<tr><td colspan="5" class="l" style="padding:12px;text-align:center">'+(isAdmin()?"No vaccine schedule yet. Upload your Excel / CSV file below.":"No vaccine schedule has been added yet.")+'</td></tr>';
+  R.forEach(r=>{
+    if(r.label){h+=`<tr><td class="y b l" colspan="5">${vacEsc(r.label)}</td></tr>`;return}
+    const d=add(P,r.day-1);
+    h+=`<tr><td class="va">${vacD(iso(d))}</td><td class="b">Day ${r.day}</td><td>${vacEsc(r.vac)}${r.note?`<br><small>${vacEsc(r.note)}</small>`:""}</td><td>${vacEsc(r.prod)}</td><td>${vacEsc(r.qty)}</td></tr>`;
   });
   $("vtab").innerHTML=h;
-  $("vnote").textContent=isAdmin()?"Change the chick placement date (orange cell) and every date in the schedule moves with it. Boxed rows are given on the same day.":"Boxed rows are given on the same day. Only the admin can change the chick placement date.";
+  $("vnote").textContent=isAdmin()?"Change the chick placement date (orange cell) and every date moves with it.":"Only the admin can change the chick placement date or the schedule.";
+  vacUpUI();
   const e=$("lm-vac");if(e)e.textContent=lmText(Object.values(DB.vacc||{}));
 }
 /* ---------- Feed cost & formula ---------- */
