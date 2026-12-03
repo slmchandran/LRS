@@ -23,6 +23,7 @@ The app opens **Farm Setup** automatically:
 
 ## Notes
 - **Vaccine schedule** – each farm uploads its own (Excel .xlsx or CSV: Day, Vaccine / Medicine, Product / Brand, Qty, Notes) in the Vaccine Schedule page; a sample file can be downloaded there. Dates follow the chick placement date.
+- **Feed Formula & Cost** – starts empty. The admin adds the farm's own grains, proteins and medicines (with prices) in the Prices tab, then fills each formula (Chick, Developer, Phase 1–3; the week ranges are editable) and attaches sheds to formulas.
 - **Merchants** – the list starts empty; add your own merchants (and fixed vehicles) in Tools → Merchants.
 - Egg Rates (NEPA / NECC) is always on.
 - Feed formulas, ingredient prices and recipes are **sample defaults** – edit them to your farm.

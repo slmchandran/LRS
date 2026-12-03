@@ -340,7 +340,7 @@ input[type=date]{font-weight:600}
 #pane-ffm .ffb2 tr.tot td{background:#fff3a6;font-weight:800;font-size:11px}#pane-ffm .ffb2 tr.use td{font-size:9.5px;color:#445;text-align:center;white-space:normal;background:#fff}
 #pane-ffm .ffimgs{display:grid;grid-template-columns:1fr 1fr;gap:8px}#pane-ffm .ffimgs button{height:42px;border-radius:10px;border:1.5px solid #0b2fa0;background:#fff;color:#0b2fa0;font-weight:700}
 
-#pane-ffm .ffseg{display:flex;flex-wrap:nowrap;gap:4px;padding-bottom:6px;margin-bottom:8px}#pane-ffm .ffseg span{flex:1 1 auto;min-width:0;text-align:center;padding:8px 2px;border:1.5px solid var(--g);border-radius:9px;font-size:clamp(10px,3vw,11.5px);letter-spacing:-.2px;font-weight:700;color:var(--g);background:#fff;white-space:nowrap}#pane-ffm .ffseg span.on{background:var(--g);color:#fff}
+#pane-ffm .ffseg{display:flex;flex-wrap:nowrap;gap:4px;padding-bottom:0;margin-bottom:6px}#pane-ffm .ffseg+.ffseg{margin-bottom:10px}#pane-ffm .ffseg span{flex:1 1 auto;min-width:0;text-align:center;padding:8px 2px;border:1.5px solid var(--g);border-radius:9px;font-size:clamp(10px,3vw,11.5px);letter-spacing:-.2px;font-weight:700;color:var(--g);background:#fff;white-space:nowrap}#pane-ffm .ffseg span.on{background:var(--g);color:#fff}
 #pane-ffm .ffq{display:flex;gap:8px;margin-bottom:10px}#pane-ffm .ffq div{flex:1;border:2px solid var(--g);border-radius:12px;padding:12px 6px;text-align:center;color:var(--g);font-weight:700;font-size:13.5px;background:#fff}
 #pane-ffm .ffsc{border:1.5px solid #cfd8dc;border-radius:14px;margin-bottom:10px;overflow:hidden;background:#fff}#pane-ffm .ffsc .h{background:#d9eefb;padding:9px 11px;display:flex;justify-content:space-between;align-items:center}#pane-ffm .ffsc .h b{color:#0b2a6b;font-size:15px;display:block}#pane-ffm .ffsc .h i{font-style:normal;color:#a0471b;font-weight:700;font-size:12px}#pane-ffm .ffsc .h u{text-decoration:none;font-size:22px;font-weight:700;color:var(--g)}
 #pane-ffm .ffsc .u{padding:6px 11px 0;font-size:12px;color:#445}#pane-ffm .ffsc .g{display:flex;gap:6px;padding:8px}#pane-ffm .ffsc .g div{flex:1;background:#f4f6f8;border-radius:8px;padding:6px 4px;text-align:center;font-size:10.5px;color:#556}#pane-ffm .ffsc .g b{display:block;font-size:14px;color:#0b2a6b}
@@ -380,6 +380,8 @@ input[readonly]:not([type=checkbox]):not([type=radio]):not([type=button]):not([t
 .ro,.ro *{color:#111!important}
 input[readonly]::placeholder{color:#555!important}.gamt,.gamt *{color:#111!important}
 .seg.vdir{display:flex;gap:10px;border:0;border-radius:0;overflow:visible;width:100%}.seg.vdir{margin-bottom:8px}.seg.vdir button{flex:1 1 0;width:50%;white-space:nowrap;letter-spacing:.5px;height:46px;border:2px solid #b9c3c9;border-radius:12px;font-size:16px;font-weight:800;color:#3d4a52;background:linear-gradient(#fff,#e9edf0);box-shadow:0 4px 0 #aab4ba,0 6px 10px rgba(0,0,0,.18);transition:transform .08s,box-shadow .08s}.seg.vdir button+button{border-left:2px solid #b9c3c9}.seg.vdir button.on{color:#fff;transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.25),inset 0 2px 4px rgba(0,0,0,.25)}.seg.vdir button[data-v=in].on{background:linear-gradient(#2f9c68,#176b43);border-color:#10553a}.seg.vdir button[data-v=out].on{background:linear-gradient(#e98a2a,#c85f00);border-color:#a24d00}
+.ffpsec{margin:12px 0 4px;font-weight:800;color:#1f3b2d;font-size:15px}.ffp .fnm{width:100%;min-width:0;height:34px;box-sizing:border-box;font-size:14px}.ffrm{width:30px;height:30px;border-radius:50%;border:1px solid #d9b3b0;background:#fff;color:#b3261e;font-weight:700;padding:0;min-height:0}.ffsub td{font-size:12.5px;color:#556;padding:0 4px 6px}.ffnone{color:#889;text-align:center;font-size:13px;padding:8px}.ffadd{width:100%;height:38px;margin-top:6px;border:1.5px dashed var(--g);border-radius:10px;background:#fff;color:var(--g);font-weight:700;font-size:14px}
+.fw{width:64px;height:30px;text-align:center;font-size:14px;border:1px solid #9aa5ad;border-radius:8px;margin:0 2px}.ffsub input[type=checkbox]{width:18px;height:18px;vertical-align:middle;margin-right:6px}
 </style></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="hen3d" viewBox="0 0 120 100"><defs><linearGradient id="hb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#f4f0e7"/><stop offset="1" stop-color="#d8d2c4"/></linearGradient><linearGradient id="hh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ebe6da"/></linearGradient><linearGradient id="hw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8f5ee"/><stop offset="1" stop-color="#d0c9b9"/></linearGradient><pattern id="fe" width="7" height="5" patternUnits="userSpaceOnUse"><path d="M0 5 Q3.5 0 7 5" fill="none" stroke="#a39b89" stroke-width=".9" opacity=".4"/></pattern></defs><ellipse cx="62" cy="94.5" rx="34" ry="3" fill="#000" opacity=".16"/><g transform="rotate(-26 35 50)"><path d="M35 50 C25 45 17 30 20 8 C29 16 37 31 41 46Z" fill="#cdc7b9" stroke="#b9b2a1" stroke-width=".7"/></g><g transform="rotate(-12 35 50)"><path d="M35 50 C25 45 17 30 20 8 C29 16 37 31 41 46Z" fill="#dcd7ca" stroke="#c4bdac" stroke-width=".7"/></g><g transform="rotate(2 35 50)"><path d="M35 50 C25 45 17 30 20 8 C29 16 37 31 41 46Z" fill="#e8e4d9" stroke="#c4bdac" stroke-width=".7"/></g><g transform="rotate(16 35 50)"><path d="M35 50 C25 45 17 30 20 8 C29 16 37 31 41 46Z" fill="#f5f2eb" stroke="#c4bdac" stroke-width=".7"/></g><path d="M24 12 C30 20 36 30 39 42" stroke="#b0a897" stroke-width="1" fill="none" opacity=".6"/><path d="M80 36 C86 30 90 23 91 15 L106 17 C107 27 105 38 102 48 C101 54 99 58 95 62 C92 52 88 46 80 46Z" fill="url(#hh)" stroke="#cdc6b6" stroke-width=".8"/><path d="M30 47 C30 32 48 26 66 30 C80 33 91 40 96 51 C99 62 92 73 80 77 C66 81 46 79 36 69 C31 63 30 53 30 47Z" fill="url(#hb)" stroke="#c4bdac" stroke-width=".9"/><path d="M30 47 C30 32 48 26 66 30 C80 33 91 40 96 51 C99 62 92 73 80 77 C66 81 46 79 36 69 C31 63 30 53 30 47Z" fill="url(#fe)"/><path d="M85 38 l3 6 M90 34 l3 7 M95 31 l3 8 M99 30 l2 7 M87 49 l4 4 M93 47 l3 5" stroke="#b8b09f" stroke-width="1" stroke-linecap="round" opacity=".5"/><path d="M45 48 C58 41 79 46 88 56 C82 67 63 71 49 64 C42 59 41 52 45 48Z" fill="url(#hw)" stroke="#bfb8a7" stroke-width=".8"/><path d="M45 48 C58 41 79 46 88 56 C82 67 63 71 49 64 C42 59 41 52 45 48Z" fill="url(#fe)"/><path d="M50 52 Q66 49 84 56 M48 57 Q65 55 83 61 M50 62 Q64 61 77 66" stroke="#9a9282" stroke-width="1.2" fill="none" opacity=".6" stroke-linecap="round"/><path d="M52 50 Q64 47 77 51" stroke="#ffffff" stroke-width="1" fill="none" opacity=".9"/><path d="M90 66 C96 63 98 57 98 53 C93 59 92 63 90 66Z" fill="#e4ded0" opacity=".7"/><ellipse cx="99" cy="15.5" rx="8" ry="7.5" fill="#f7f4ed" stroke="#c9c2b2" stroke-width=".8"/><ellipse cx="102.6" cy="16.6" rx="4.6" ry="4.4" fill="#d9382c"/><path d="M92 10 C91 3 95 1 96.5 6 C97.5 0 102 0.5 102.5 6 C104.5 3 107.5 5.5 105 10.5 C101 12 96 12 92 10Z" fill="#d92b2b"/><path d="M93 8.5 C94 5 96 4 96.5 7" stroke="#ff8a7a" stroke-width="1" fill="none" opacity=".8"/><path d="M104 14.5 L114 18 L104 20.5Z" fill="#f3b63a"/><path d="M104 18.1 L113 18.2" stroke="#b97d12" stroke-width=".8"/><path d="M103 21 C105.5 26 103 30 100 28 C100 25 101 23 103 21Z" fill="#c9231f"/><circle cx="101" cy="13.6" r="2" fill="#f4a21c"/><circle cx="101.2" cy="13.6" r="1.05" fill="#111"/><circle cx="101.6" cy="13.1" r=".4" fill="#fff"/><ellipse cx="97" cy="19" rx="2.6" ry="1.7" fill="#fff" stroke="#d8d2c4" stroke-width=".5"/><g stroke="#e0a82a" stroke-linecap="round" fill="none"><path d="M67 78 L65 92" stroke-width="3.4"/><path d="M65 92 L56 96.5 M65 92 L66 97.5 M65 92 L74 96" stroke-width="2.6"/><path d="M78 77 L80 91" stroke-width="3.4"/><path d="M80 91 L71 95.5 M80 91 L81 96.5 M80 91 L89 95" stroke-width="2.6"/></g><path d="M66 82 L65.4 88 M79 81 L79.6 87" stroke="#a9780f" stroke-width="1" opacity=".6"/></symbol></svg>
 <div id="login" hidden><form class="box" id="lform" autocomplete="on"><img class="flogo" src="logo.png" alt="Farm logo"><h2 class="fname">Farm App</h2><label for="lname">Name</label><input id="lname" type="text" autocomplete="username" autocapitalize="off"><label for="lpin">PIN or password</label><input id="lpin" type="password" autocomplete="current-password"><button class="pri big" type="submit">Log in</button><div class="msg" id="lmsg2" style="margin-top:8px"></div></form>
 <form class="box" id="sform" hidden><img class="flogo" src="logo.png" alt="Farm logo"><h2>Welcome to <span class="fname">Farm App</span></h2><p class="note" style="text-align:left;margin:0 0 4px">First time setup. Create the admin password. You will use it with the name <b>admin</b> to log in and add users.</p><label for="sp1">Admin password</label><input id="sp1" type="password" autocomplete="new-password"><label for="sp2">Confirm password</label><input id="sp2" type="password" autocomplete="new-password"><div id="scw" hidden><label for="sc">Setup code (the APP_PIN you set in Netlify)</label><input id="sc" type="password" autocomplete="off"></div><button class="pri big" type="submit">Create admin</button><div class="msg" id="smsg" style="margin-top:8px"></div></form></div>
@@ -1906,19 +1908,28 @@ function renderVac(){
   const e=$("lm-vac");if(e)e.textContent=lmText(Object.values(DB.vacc||{}));
 }
 /* ---------- Feed cost & formula ---------- */
-const FMAT=[["sf","SF/Concentrate",38],["dorb","DORB",20],["fish","FISH MEAL",43.5],["ddgs","DDGS",40],["soya","SOYA",68.8],["rseed","RSEED",35.35],["gn","GN",49],["maize","Maize",29.77],["rice","Broken rice",27.5],["stone","Stone",5.5],["calc","Calcite Powder",5.3],["salt","SALT",6],["sbc","SBC",0],["dcp","DCP",82]];
-const FADD=[["lg","KEPREX LG",180],["gl","KEPREX GL",141.12],["enz","ENZIME (ECONASE QB Layer)",730],["dlm","DLM",258],["lys","LYSINE",160],["salc","SALCURB",145,1]];
+/* every farm has its own grains, proteins and medicines: three lists the admin maintains (Prices tab); stored in feedf.cfg.items */
+const FMAT=[],FADD=[],FSEC=[["g","🌾 Grains &amp; energy","grain"],["p","🥜 Proteins","protein"],["m","💊 Medicines &amp; additives","medicine"]];
 const FDEF={
- dev:{n:"Developer Feed Formula",w:[11,16],q:{sf:50,dorb:150,fish:70,ddgs:70,soya:50,rseed:45,gn:35,maize:325,rice:225,stone:0,calc:20,salt:3,sbc:0,dcp:8,lg:5,gl:0,enz:.15,dlm:1.3,lys:1.4,salc:5}},
- p1:{n:"Phase 1 Feed Formula",w:[25,45],q:{sf:60,dorb:50,fish:70,ddgs:70,soya:70,rseed:40,gn:40,maize:300,rice:230,stone:100,calc:20,salt:3,sbc:0,dcp:8,lg:5,gl:0,enz:.15,dlm:1,lys:1,salc:6}},
- p2:{n:"Phase 2 Feed Formula",w:[60,75],q:{sf:60,dorb:110,fish:40,ddgs:70,soya:30,rseed:40,gn:40,maize:325,rice:225,stone:100,calc:20,salt:3,sbc:0,dcp:5,lg:0,gl:5,enz:.15,dlm:1,lys:1,salc:2}},
- p3:{n:"Phase 3 Feed Formula",w:[75,null],q:{sf:60,dorb:130,fish:40,ddgs:60,soya:20,rseed:40,gn:40,maize:325,rice:225,stone:100,calc:20,salt:3,sbc:0,dcp:5,lg:0,gl:5,enz:.15,dlm:1,lys:1,salc:2}}};
-const FORD=["dev","p1","p2","p3"],FSHED=[...LAYERS,"Grower","Chick"];
-const FASG=Object.fromEntries([...LAYERS.map(n=>[n,"p2"]),["Grower","dev"],["Chick","dev"]]);
+ chick:{n:"Chick Feed Formula",w:[1,10],q:{}},
+ dev:{n:"Grower Feed Formula",w:[11,16],q:{}},
+ p1:{n:"Phase 1 Feed Formula",w:[25,45],q:{}},
+ p2:{n:"Phase 2 Feed Formula",w:[60,75],q:{}},
+ p3:{n:"Phase 3 Feed Formula",w:[75,null],q:{}}};
+function ffRefresh(it){it=it||{};FMAT.length=0;FADD.length=0;
+  (it.g||[]).forEach(x=>FMAT.push([x.k,x.n||"",Number(x.p)||0,"g"]));(it.p||[]).forEach(x=>FMAT.push([x.k,x.n||"",Number(x.p)||0,"p"]));
+  (it.m||[]).forEach(x=>FADD.push([x.k,x.n||"",Number(x.p)||0,x.flat?1:0]))}
+{const c=DB.feedf&&DB.feedf.cfg;ffRefresh(c&&c.items)}
+const FORD=["chick","dev","p1","p2","p3"],FSHED=[...LAYERS,"Grower","Chick"];
+const FASG=Object.fromEntries([...LAYERS.map(n=>[n,"p2"]),["Grower","dev"],["Chick","chick"]]);
 const ffAge=f=>{const w=FDEF[f].w;return w[1]?`${w[0]}–${w[1]} weeks`:`${w[0]}+ weeks`};
 let ffD=null,ffDirty=false;
-function ffLoad(){const c=DB.feedf&&DB.feedf.cfg,d={prices:{},q:{},asg:{...FASG}};FMAT.concat(FADD).forEach(x=>d.prices[x[0]]=x[2]);FORD.forEach(f=>d.q[f]={...FDEF[f].q});
-  if(c){Object.assign(d.prices,c.prices||{});FORD.forEach(f=>Object.assign(d.q[f],(c.q||{})[f]||{}));Object.assign(d.asg,c.asg||{})}return d}
+function ffLoad(){const c=DB.feedf&&DB.feedf.cfg,d={prices:{},q:{},asg:{...FASG},items:{g:[],p:[],m:[]}};
+  if(c&&c.items)["g","p","m"].forEach(t=>d.items[t]=(c.items[t]||[]).map(x=>({...x})));
+  ffRefresh(d.items);FMAT.concat(FADD).forEach(x=>d.prices[x[0]]=x[2]);FORD.forEach(f=>d.q[f]={...FDEF[f].q});
+  if(c&&c.w)FORD.forEach(f=>{if(Array.isArray(c.w[f]))FDEF[f].w=[c.w[f][0],c.w[f][1]]});
+  if(c){Object.assign(d.prices,c.prices||{});FORD.forEach(f=>Object.assign(d.q[f],(c.q||{})[f]||{}));Object.assign(d.asg,c.asg||{})}
+  FMAT.concat(FADD).forEach(x=>{FORD.forEach(f=>{if(d.q[f][x[0]]==null)d.q[f][x[0]]=0});if(d.prices[x[0]]==null)d.prices[x[0]]=0});return d}
 function ffCalc(f){const d=ffD;let cum=0,mk=0,mc=0,ak=0,ac=0;const rows=FMAT.map(m=>{const q=Number(d.q[f][m[0]])||0,pr=Number(d.prices[m[0]])||0;cum+=q;mk+=q;mc+=q*pr;return {k:m[0],n:m[1],q,cum,cost:q*pr}});
   const adds=FADD.map(a=>{const q=Number(d.q[f][a[0]])||0,pr=Number(d.prices[a[0]])||0,cost=a[3]?(q>0?pr:0):q*pr;ak+=q;ac+=cost;return {k:a[0],n:a[1],q,cost}});
   const kg=mk+ak,cost=mc+ac;return {rows,adds,mk,kg,cost,per:kg?cost/kg:0}}
@@ -1932,7 +1943,7 @@ function ffUpdateCard(){const set=(sel,v)=>document.querySelectorAll(`#pane-ffm 
   FORD.forEach(f=>{const c=ffCalc(f);set(f+"|kg",ffN(c.kg,0)+" kg");set(f+"|cost","₹"+ffN(c.cost,0));set(f+"|per","₹"+c.per.toFixed(2));set(f+"|use",ffUseTxt(f));
     set(f+"|m",ffN(c.mk,0)+" kg");set(f+"|kg2",ffN(c.kg)+" kg");
     c.rows.forEach(r=>{set(f+"|ca|"+r.k,ffN(r.cum,0));set(f+"|cc|"+r.k,ffN(r.cost))});c.adds.forEach(r=>set(f+"|cc|"+r.k,ffN(r.cost)))});
-  document.querySelectorAll("#pane-ffm [data-pu]").forEach(x=>{const k=x.dataset.pu;x.textContent=FORD.filter(f=>Number(ffD.q[f][k])>0).map(ffNm).join(", ").replace("Developer","Dev")||"–"});
+  document.querySelectorAll("#pane-ffm [data-pu]").forEach(x=>{const k=x.dataset.pu;x.textContent=FORD.filter(f=>Number(ffD.q[f][k])>0).map(ffNm).join(", ").replace("Developer","Grower")||"–"});
   const d=$("ffdirty");if(d)d.hidden=!ffDirty}
 /* ---------- feed price & cost history: a snapshot is kept every time prices or formulas are saved ---------- */
 let ffHv="batch",ffHm="soya";
@@ -1959,7 +1970,7 @@ function ffHistHtml(){
   let h='<div class="ffseg" style="margin-top:0">'+seg.map(t=>`<span data-hv="${t[0]}" class="${t[0]===ffHv?"on":""}">${t[1]}</span>`).join("")+"</div>";
   if(!hs.length)return h+'<div class="note">No history yet. A new entry is recorded every time you tap <b>Save prices &amp; formulas</b> with a change. Tap below to record today\'s saved prices as the starting point.</div><button type="button" class="big pri" id="ffhbase" style="width:100%">📌 Record current prices now</button><div class="msg" id="ffhmsg"></div>';
   let series=[],unit="₹",title="";
-  if(ffHv==="formula"){title="Feed cost per kg, by formula";series=FORD.map((f,i)=>({n:ffNm(f).replace("Developer","Dev"),c:FFCOL[i],v:hs.map(x=>x.costs&&x.costs[f]?x.costs[f].per:null)}))}
+  if(ffHv==="formula"){title="Feed cost per kg, by formula";series=FORD.map((f,i)=>({n:ffNm(f).replace("Developer","Grower"),c:FFCOL[i],v:hs.map(x=>x.costs&&x.costs[f]?x.costs[f].per:null)}))}
   else if(ffHv==="batch"){title="Feed cost per kg, by batch (formula the batch was on)";series=FSHED.map((sh,i)=>({n:sh.replace("Layer ","L"),c:FFCOL[i%8],v:hs.map(x=>{const f=x.asg&&x.asg[sh];return f&&x.costs&&x.costs[f]?x.costs[f].per:null})}))}
   else{const mats=FMAT.concat(FADD);title="Price per kg of one material";series=[{n:(mats.find(m=>m[0]===ffHm)||mats[0])[1],c:FFCOL[0],v:hs.map(x=>x.prices&&x.prices[ffHm]!=null?x.prices[ffHm]:null)}];
     h+=`<select id="ffhm" style="width:100%;height:36px;margin:6px 0">${mats.map(m=>`<option value="${m[0]}"${m[0]===ffHm?" selected":""}>${m[1]}</option>`).join("")}</select>`}
@@ -1968,23 +1979,29 @@ function ffHistHtml(){
   const nm=Object.fromEntries(FMAT.concat(FADD).map(m=>[m[0],m[1]]));let rows="";
   for(let i=hs.length-1;i>=0;i--){const c=hs[i],p=hs[i-1],ch=[];
     if(p){Object.keys(c.prices||{}).forEach(k=>{if(Number(p.prices&&p.prices[k])!==Number(c.prices[k]))ch.push(`${nm[k]||k}: ₹${ffN(p.prices&&p.prices[k]||0)} → ₹${ffN(c.prices[k])}`)});
-      FORD.forEach(f=>{const dq=Object.keys(c.q&&c.q[f]||{}).filter(k=>Number(p.q&&p.q[f]&&p.q[f][k])!==Number(c.q[f][k]));if(dq.length)ch.push(`${ffNm(f).replace("Developer","Dev")} formula: ${dq.map(k=>(nm[k]||k)+" "+ffN(p.q&&p.q[f]&&p.q[f][k]||0)+"→"+ffN(c.q[f][k])).join(", ")}`)})}
+      FORD.forEach(f=>{const dq=Object.keys(c.q&&c.q[f]||{}).filter(k=>Number(p.q&&p.q[f]&&p.q[f][k])!==Number(c.q[f][k]));if(dq.length)ch.push(`${ffNm(f).replace("Developer","Grower")} formula: ${dq.map(k=>(nm[k]||k)+" "+ffN(p.q&&p.q[f]&&p.q[f][k]||0)+"→"+ffN(c.q[f][k])).join(", ")}`)})}
     else ch.push("First record");
-    rows+=`<div class="ffhr"><b>${ffDt(c.at)}</b><div class="pc">${FORD.map(f=>`<span>${ffNm(f).replace("Developer","Dev").replace("Phase ","Ph ")} <b>₹${(c.costs&&c.costs[f]?c.costs[f].per:0).toFixed(2)}</b>/kg</span>`).join("")}</div>${ch.length?`<ul>${ch.map(x=>`<li>${x}</li>`).join("")}</ul>`:'<small>No price change</small>'}</div>`}
+    rows+=`<div class="ffhr"><b>${ffDt(c.at)}</b><div class="pc">${FORD.map(f=>`<span>${ffNm(f).replace("Developer","Grower").replace("Phase ","Ph ")} <b>₹${(c.costs&&c.costs[f]?c.costs[f].per:0).toFixed(2)}</b>/kg</span>`).join("")}</div>${ch.length?`<ul>${ch.map(x=>`<li>${x}</li>`).join("")}</ul>`:'<small>No price change</small>'}</div>`}
   return h+'<div class="hd" style="margin:12px 0 4px">Updates (newest first)</div>'+rows}
 function renderFF(){
   const el=$("pane-ffm");if(!el)return;const adm=isAdmin();if(!adm&&(ffTab==="price"||ffTab==="hist"))ffTab="sum";
   if(!ffDirty||!adm)ffD=ffLoad();
   if(!$("ffroot"))el.insertAdjacentHTML("afterbegin",'<div id="ffroot"></div>');
   const opt=v=>`<option value="">— none —</option>`+FORD.map(f=>`<option value="${f}"${f===v?" selected":""}>${ffNm(f)}</option>`).join("");
-  const tabs=[["sum","Summary"],...(adm?[["price","Prices"],["hist","History"]]:[]),["shed","Sheds"],...FORD.map(f=>[f,ffNm(f).replace("Developer","Dev").replace("Phase ","Ph ")])];
-  let h='<div class="ffseg">'+tabs.map(t=>`<span data-ft="${t[0]}" class="${t[0]===ffTab?"on":""}">${t[1]}</span>`).join("")+'</div>';
+  const tabs1=[["sum","Summary"],...(adm?[["price","Prices"],["hist","History"]]:[]),["shed","Sheds"]],tabs2=FORD.map(f=>[f,ffNm(f).replace("Developer","Grower").replace("Phase ","Ph ")]);
+  const seg=L=>'<div class="ffseg">'+L.map(t=>`<span data-ft="${t[0]}" class="${t[0]===ffTab?"on":""}">${t[1]}</span>`).join("")+'</div>';
+  let h=seg(tabs1)+seg(tabs2);
   if(ffTab==="sum"){
     h+=adm?'<div class="ffq"><div data-ft="price">₹ Prices per kg</div><div data-ft="shed">Shed → formula</div></div><div class="ffq" style="margin-top:0"><div data-ft="hist" style="grid-column:1/-1">📈 Price &amp; cost history</div></div>':'<div class="ffq"><div data-ft="shed" style="grid-column:1/-1">Shed → formula</div></div>';
     FORD.forEach(f=>{h+=`<div class="ffsc" data-ft="${f}"><div class="h"><div><b>${FDEF[f].n}</b><i>${ffAge(f)}</i></div><u>›</u></div><div class="u" data-t="${f}|use"></div><div class="g"><div>Batch<b data-t="${f}|kg"></b></div>${adm?`<div>Cost<b data-t="${f}|cost"></b></div><div>Per kg<b data-t="${f}|per"></b></div>`:""}</div></div>`});
     h+='<div class="note">Tap a formula to open its table. ✓ means the shed\'s age fits the formula, ⚠ means it does not.</div>';
   }else if(ffTab==="price"){
-    h+='<table class="ffp"><tr><th style="text-align:left">Item</th><th>₹ / kg</th><th>Used in</th></tr>'+FMAT.concat(FADD).map(m=>`<tr><td>${m[1]}</td><td><input class="fp" type="number" step="any" min="0" inputmode="decimal" data-pk="${m[0]}" value="${ffD.prices[m[0]]}"></td><td data-pu="${m[0]}" class="pu"></td></tr>`).join("")+'</table><div class="note">Change a price and every formula cost updates at once. Tap Save to keep it. SALCURB is charged as one pack per batch (same as your sheet).</div>';
+    h+='<div class="note" style="margin:0 0 6px">Every farm buys different feed. Add your own <b>grains</b>, <b>proteins</b> and <b>medicines</b> here with their price. They then appear in each formula.</div>';
+    FSEC.forEach(sc=>{const t=sc[0],list=t==="m"?FADD:FMAT.filter(m=>m[3]===t);
+      h+=`<div class="ffpsec">${sc[1]}</div><table class="ffp"><tr><th style="text-align:left">Name</th><th>₹ / kg</th><th></th></tr>`+
+        (list.length?list.map(m=>`<tr><td><input class="fnm" type="text" data-nk="${m[0]}" value="${String(m[1]).replace(/"/g,"&quot;")}" placeholder="Name"></td><td><input class="fp" type="number" step="any" min="0" inputmode="decimal" data-pk="${m[0]}" value="${ffD.prices[m[0]]}"></td><td class="pu"><button type="button" class="ffrm" data-rm="${m[0]}" aria-label="Remove">✕</button></td></tr>${t==="m"?`<tr class="ffsub"><td colspan="3"><label><input type="checkbox" data-flat="${m[0]}"${m[3]?" checked":""}> One pack per batch (charge the price once, not per kg)</label></td></tr>`:""}`).join(""):`<tr><td colspan="3" class="ffnone">None added yet</td></tr>`)+
+        `</table><button type="button" class="ffadd" data-add="${t}">+ Add ${sc[2]}</button>`});
+    h+='<div class="note" style="margin-top:8px">Change a price and every formula cost updates at once. Tap Save to keep it. Removing an item also removes it from every formula.</div>';
   }else if(ffTab==="hist"){
     h+=ffHistHtml();
   }else if(ffTab==="shed"){
@@ -1993,22 +2010,23 @@ function renderFF(){
       h+=`<div class="sh"><b>${sh}</b><span>${a?`Wk ${a.w} · Day ${a.d}`:"No batch"}${f&&a?(ok?' <span class="ok">✓</span>':`<small>Age is outside ${ffAge(f).split(" · ")[0]}</small>`):""}${f&&adm?`<small class="pk" data-t="${f}|per"></small>`:""}</span>${adm?`<select data-asg="${sh}">${opt(f)}</select>`:`<b>${f?ffNm(f):"–"}</b>`}</div>`})
   }else{
     const f=ffTab;
-    h+=`<div class="ffh"><h4>${FDEF[f].n}</h4><span class="ffage">Age: ${ffAge(f)}</span><div class="ffuse" data-t="${f}|use"></div></div><table><tr><th style="text-align:left">Material</th><th class="a">Amount</th><th class="b">Actual kg</th>${adm?"<th>Cost ₹</th>":""}</tr>`+
-      FMAT.map(m=>`<tr><td>${m[1]}</td><td data-t="${f}|ca|${m[0]}"></td><td><input class="fq" type="number" step="any" min="0" inputmode="decimal" data-f="${f}" data-k="${m[0]}" value="${ffD.q[f][m[0]]}"${adm?"":" readonly"}></td>${adm?`<td data-t="${f}|cc|${m[0]}"></td>`:""}</tr>`).join("")+
-      `<tr class="sec"><td colspan="${adm?4:3}">Additives (per batch)</td></tr>`+
-      FADD.map(m=>`<tr><td>${m[1]}</td><td></td><td><input class="fq" type="number" step="any" min="0" inputmode="decimal" data-f="${f}" data-k="${m[0]}" value="${ffD.q[f][m[0]]}"${adm?"":" readonly"}></td>${adm?`<td data-t="${f}|cc|${m[0]}"></td>`:""}</tr>`).join("")+
+    h+=`<div class="ffh"><h4>${FDEF[f].n}</h4>${adm?`<span class="ffage">Age: week <input class="fw" type="number" min="0" inputmode="numeric" data-w="${f}|0" value="${FDEF[f].w[0]}"> to <input class="fw" type="number" min="0" inputmode="numeric" data-w="${f}|1" value="${FDEF[f].w[1]==null?"":FDEF[f].w[1]}" placeholder="no end"></span>`:`<span class="ffage">Age: ${ffAge(f)}</span>`}<div class="ffuse" data-t="${f}|use"></div></div><table><tr><th style="text-align:left">Material</th><th class="a">Amount</th><th class="b">Actual kg</th>${adm?"<th>Cost ₹</th>":""}</tr>`+
+      (()=>{const row=(m,ca)=>`<tr><td>${m[1]||"(unnamed)"}</td><td${ca?` data-t="${f}|ca|${m[0]}"`:""}></td><td><input class="fq" type="number" step="any" min="0" inputmode="decimal" data-f="${f}" data-k="${m[0]}" value="${ffD.q[f][m[0]]}"${adm?"":" readonly"}></td>${adm?`<td data-t="${f}|cc|${m[0]}"></td>`:""}</tr>`;
+        let o="";FSEC.forEach(sc=>{const t=sc[0],list=t==="m"?FADD:FMAT.filter(m=>m[3]===t);o+=`<tr class="sec"><td colspan="${adm?4:3}">${sc[1]}${t==="m"?" (per batch)":""}</td></tr>`+(list.length?list.map(m=>row(m,t!=="m")).join(""):`<tr><td colspan="${adm?4:3}" class="ffnone">${adm?"None yet. Add them in the Prices tab.":"None yet."}</td></tr>`)});return o})()+
       `</table><div class="ffs"><div>Materials<b data-t="${f}|m"></b></div><div>Batch total<b data-t="${f}|kg2"></b></div>${adm?`<div>Batch cost<b data-t="${f}|cost"></b></div><div>Cost per kg<b data-t="${f}|per"></b></div>`:""}</div><div class="ffb"><button type="button" data-img="${f}">📤 Share image</button></div>`;
   }
   h+=adm&&ffTab==="hist"?'':adm?'<div class="ffdirty" id="ffdirty" hidden>Unsaved changes</div><button type="button" class="big pri" id="ffsave" style="width:100%;margin-top:6px">💾 Save prices &amp; formulas</button><div class="msg" id="ffmsg"></div>':'<div class="note" style="margin-top:8px">Read only. Only the admin can change the formulas.</div>';
   $("ffroot").innerHTML=h;ffUpdateCard();
   if(!el.dataset.w){el.dataset.w=1;
-    el.addEventListener("input",e=>{const t=e.target;if(t.dataset.pk){ffD.prices[t.dataset.pk]=t.value===""?"":Number(t.value);ffDirty=true;ffUpdateCard()}else if(t.dataset.f){ffD.q[t.dataset.f][t.dataset.k]=t.value===""?"":Number(t.value);ffDirty=true;ffUpdateCard()}});
-    el.addEventListener("change",e=>{const t=e.target;if(t.id==="ffhm"){ffHm=t.value;renderFF();return}if(t.dataset.asg){ffD.asg[t.dataset.asg]=t.value;ffDirty=true;renderFF()}});
-    el.addEventListener("click",e=>{const t=e.target,ft=t.closest("[data-ft]");if(ft){ffTab=ft.dataset.ft;renderFF();window.scrollTo(0,0);return}if(t.dataset.hv){ffHv=t.dataset.hv;renderFF();return}if(t.id==="ffhbase"){const sn=ffSnap();setOp("feedf",sn.key,sn.rec);renderFF();return}if(t.dataset.img)ffShare(t.dataset.img);if(t.id==="ffsave")ffSave()})}
+    el.addEventListener("input",e=>{const t=e.target;if(t.dataset.w){const [f,i]=t.dataset.w.split("|");FDEF[f].w[+i]=t.value===""?(i==="1"?null:0):Number(t.value);ffDirty=true;return}if(t.dataset.nk){const it=ffD.items;["g","p","m"].forEach(k=>it[k].forEach(x=>{if(x.k===t.dataset.nk)x.n=t.value}));ffRefresh(ffD.items);ffDirty=true;return}if(t.dataset.pk){ffD.prices[t.dataset.pk]=t.value===""?"":Number(t.value);ffDirty=true;ffUpdateCard()}else if(t.dataset.f){ffD.q[t.dataset.f][t.dataset.k]=t.value===""?"":Number(t.value);ffDirty=true;ffUpdateCard()}});
+    el.addEventListener("change",e=>{const t=e.target;if(t.dataset.flat){ffD.items.m.forEach(x=>{if(x.k===t.dataset.flat)x.flat=t.checked?1:0});ffRefresh(ffD.items);ffDirty=true;ffUpdateCard();return}if(t.id==="ffhm"){ffHm=t.value;renderFF();return}if(t.dataset.asg){ffD.asg[t.dataset.asg]=t.value;ffDirty=true;renderFF()}});
+    el.addEventListener("click",e=>{const t=e.target,ft=t.closest("[data-ft]");if(ft){ffTab=ft.dataset.ft;renderFF();window.scrollTo(0,0);return}if(t.dataset.hv){ffHv=t.dataset.hv;renderFF();return}if(t.id==="ffhbase"){const sn=ffSnap();setOp("feedf",sn.key,sn.rec);renderFF();return}if(t.dataset.img)ffShare(t.dataset.img);if(t.id==="ffsave")ffSave();
+      if(t.dataset.add&&isAdmin()){const ty=t.dataset.add,k=ty+Date.now().toString(36)+Math.random().toString(36).slice(2,4);ffD.items[ty].push({k,n:"",p:0});ffD.prices[k]=0;FORD.forEach(f=>ffD.q[f][k]=0);ffRefresh(ffD.items);ffDirty=true;renderFF();const ins=document.querySelectorAll(`#pane-ffm [data-nk="${k}"]`);if(ins[0])ins[0].focus();return}
+      if(t.dataset.rm&&isAdmin()){const k=t.dataset.rm;if(!confirm("Remove this item? It is also removed from every formula."))return;["g","p","m"].forEach(ty=>{ffD.items[ty]=ffD.items[ty].filter(x=>x.k!==k)});delete ffD.prices[k];FORD.forEach(f=>delete ffD.q[f][k]);ffRefresh(ffD.items);ffDirty=true;renderFF()}})}
 }
 function ffSave(){const m=$("ffmsg");let bad=false;Object.values(ffD.prices).forEach(v=>{if(v===""||Number(v)<0)bad=true});FORD.forEach(f=>Object.values(ffD.q[f]).forEach(v=>{if(v===""||Number(v)<0)bad=true}));
-  if(bad)return say(m,"Every price and quantity must be a number, 0 or more.");
-  setOp("feedf","cfg",{prices:ffD.prices,q:ffD.q,asg:ffD.asg});ffDirty=false;
+  if(bad)return say(m,"Every price and quantity must be a number, 0 or more.");if(FMAT.concat(FADD).some(x=>!String(x[1]).trim()))return say(m,"Give every item a name (or remove the empty one).");
+  setOp("feedf","cfg",{prices:ffD.prices,q:ffD.q,asg:ffD.asg,items:ffD.items,w:Object.fromEntries(FORD.map(f=>[f,FDEF[f].w]))});ffDirty=false;
   const sn=ffSnap(),last=ffHist().pop(),sig=x=>JSON.stringify([x.prices,x.q,x.asg]),changed=!last||sig(last)!==sig(sn);
   if(changed)setOp("feedf",sn.key,sn.rec);
   say(m,"Saved. Costs are recalculated with these prices."+(changed?" Price history updated.":" (No change from the last history entry.)"),1)}
@@ -2032,7 +2050,7 @@ async function ffShare(f){
   c.rows.forEach((r,i)=>{g.fillStyle=i%2?"#d9f0d2":"#fff";g.fillRect(x1,y,xe-x1,rh);T(r.n.toUpperCase(),x1+16,y+rh/2,34,"#111","left");T(ffN(r.cum,0),(x2+x3)/2,y+rh/2,36,"#0b2fa0","center");T(ffN(r.q,0),(x3+xe)/2,y+rh/2,36,"#d11","center");y+=rh});
   g.fillStyle="#ffe85c";g.fillRect(x1,y,xe-x1,90);T("TOTAL",(x1+x2)/2,y+45,56,"#0b5a2a","center");T(ffN(c.mk,0)+" kg",(x2+x3)/2,y+45,40,"#0b2fa0","center");T(ffN(c.mk,0)+" kg",(x3+xe)/2,y+45,40,"#3a2a00","center");
   g.strokeStyle="#0f7a3b";g.lineWidth=4;g.strokeRect(x1,180,xe-x1,y+90-180);
-  y+=90+gt;RR(14,y,W-28,70,16,"#6b3fa0");T("ADDITIVES (PER BATCH)",W/2,y+36,42,"#fff","center");y+=70;
+  y+=90+gt;RR(14,y,W-28,70,16,"#6b3fa0");T("MEDICINES & ADDITIVES (PER BATCH)",W/2,y+36,42,"#fff","center");y+=70;
   const ad=c.adds.filter(a=>a.q>0),bw=(W-28)/Math.max(ad.length,1),cols=["#fde0e0","#dff0ff","#fdf0d0","#e2f6e0","#efe3fb"],tc=["#d11","#0b2fa0","#a0471b","#0b5a2a","#6b3fa0"];
   ad.forEach((a,i)=>{const x=14+i*bw;g.fillStyle="#fff";g.fillRect(x,y,bw,170);g.strokeStyle="#6b3fa0";g.lineWidth=3;g.strokeRect(x,y,bw,170);
     const nm2=a.n.replace(" (ECONASE QB Layer)","");T(nm2,x+bw/2,y+30,nm2.length>9?20:24,tc[i%5],"center");RR(x+10,y+62,bw-20,90,14,cols[i%5]);T(ffN(a.q,2)+" kg",x+bw/2,y+108,bw<170?34:44,tc[i%5],"center")});
