@@ -122,7 +122,7 @@ input[type=date]{font-weight:600}
 .erow{display:flex;align-items:center;gap:8px;margin-top:6px}.erow label{margin:0;font-size:12px;flex:none}.erow input{width:70px!important;height:30px;padding:0 4px;text-align:center}
 #pane-sales .erow:not(.er2){margin-top:4px}#pane-sales .erow:not(.er2) label{flex:1}
 .bkc{border:1.5px solid #cfd8dd;border-radius:12px;padding:8px 10px;margin-bottom:8px;background:#fff}.bkc .bkn{width:100%;height:40px;font-size:15px;border:1.5px solid #9aa5ad;border-radius:8px;padding:0 10px;box-sizing:border-box}.bkc .bkall{display:flex;align-items:center;gap:8px;margin:8px 0;min-height:40px}.bku{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;margin-bottom:6px}.bku .pcb{display:flex;align-items:center;gap:6px;min-height:36px}.bkc .bkrm{width:100%;height:40px}
-.itr{display:flex;gap:6px;margin-bottom:6px}.itr .itn{flex:1;min-width:0;height:40px;font-size:15px;border:1.5px solid #9aa5ad;border-radius:8px;padding:0 10px;box-sizing:border-box}.itr .itrm{width:44px;height:40px;flex:none;padding:0}
+.itr{display:flex;gap:6px;margin-bottom:6px;align-items:center}.itr .imv{display:flex;flex-direction:column;gap:2px;flex:none}.itr .imb{width:30px;height:19px;padding:0;font-size:11px;line-height:1;border:1.5px solid var(--g);border-radius:6px;background:#fff;color:var(--g)}.itr .imb[data-end]{opacity:.3}.itr .itn{flex:1;min-width:0;height:40px;font-size:15px;border:1.5px solid #9aa5ad;border-radius:8px;padding:0 10px;box-sizing:border-box}.itr .itrm{width:44px;height:40px;flex:none;padding:0}
 .bkseg{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}.bkseg .bkb{flex:1 1 auto;min-width:80px;height:40px;padding:0 12px;border:1.5px solid var(--g);border-radius:10px;background:#fff;color:var(--g);font-weight:700;font-size:14px}.bkseg .bkb.on{background:var(--g);color:#fff}
 #pane-sales .gsum{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:6px 0}#pane-sales .gsum .tile{padding:5px 6px;min-width:0}#pane-sales .gsum .tile span{font-size:11px}#pane-sales .gsum .tile b{font-size:14px}#pane-sales .gsum .tile:last-child{background:#dff0e4}
 #pane-sales .gatog{display:flex;align-items:center;gap:8px;width:100%;margin:8px 0 0;padding:9px 12px;border:2px solid var(--g);background:#e6f4ec;color:#0f4d30;border-radius:12px;font-weight:800;font-size:14.5px;text-align:left}#pane-sales .gatog .gac{margin-left:auto;font-weight:700;font-size:12.5px;color:var(--g);white-space:nowrap}#pane-sales #gacct .acard{margin-top:6px}
@@ -1493,7 +1493,7 @@ let bkDraft=null,bkUsers=[],itDraft=null;
 const itUsed=k=>Object.values(DB.sales||{}).some(x=>x&&Number(x[k])>0);
 function itDraw(){const el=$("itbox");if(!el)return;
   if(!itDraft)itDraft={types:SK.map(([k,n])=>({k,n})),extras:EX.map(([k,n])=>({k,n}))};
-  const list=(t,L)=>L.map((x,i)=>`<div class="itr" data-t="${t}" data-i="${i}"><input type="text" class="itn" value="${bkEsc(x.n)}" aria-label="${t==="types"?"Egg type":"Extra"} name" placeholder="${t==="types"?"e.g. Good 1":"e.g. Paper tray"}"><button type="button" class="danger sm itrm" aria-label="Remove ${bkEsc(x.n)}"${t==="types"&&L.length<2?" hidden":""}>✕</button></div>`).join("");
+  const list=(t,L)=>L.map((x,i)=>`<div class="itr" data-t="${t}" data-i="${i}"><span class="imv"><button type="button" class="imb" data-itmv="up" aria-label="Move ${bkEsc(x.n)} up"${i===0?' data-end="1"':""}>▲</button><button type="button" class="imb" data-itmv="dn" aria-label="Move ${bkEsc(x.n)} down"${i===L.length-1?' data-end="1"':""}>▼</button></span><input type="text" class="itn" value="${bkEsc(x.n)}" aria-label="${t==="types"?"Egg type":"Extra"} name" placeholder="${t==="types"?"e.g. Good 1":"e.g. Paper tray"}"><button type="button" class="danger sm itrm" aria-label="Remove ${bkEsc(x.n)}"${t==="types"&&L.length<2?" hidden":""}>✕</button></div>`).join("");
   el.innerHTML='<div class="sc"><b>🥚 Egg types and extras (master list)</b><div class="note" style="margin:4px 0 8px">Every egg sale can sell the types in this list. Each egg sale then gets its own price for each type; leave a price blank and that seller does not sell it. Extras are things sold by the piece, like a paper tray.</div><div class="hd">Egg types</div>'+list("types",itDraft.types)+'<button type="button" class="ffadd" data-itadd="types">+ Add egg type</button><div class="hd" style="margin-top:10px">Extras</div>'+(itDraft.extras.length?list("extras",itDraft.extras):'<div class="note">No extras.</div>')+'<button type="button" class="ffadd" data-itadd="extras">+ Add extra</button><button type="button" class="pri big" id="itsave" style="width:100%;margin-top:8px">💾 Save egg types</button><div class="msg" id="itmsg"></div></div>'}
 function bkDraw(){const el=$("bkbox");if(!el)return;
   if(!bkDraft)bkDraft=booksAll().map(b=>({id:b.id,n:b.n,u:b.u?[...b.u]:null}));
@@ -1521,6 +1521,7 @@ $("pane-users").addEventListener("change",e=>{
 $("pane-users").addEventListener("input",e=>{const ir=e.target.closest(".itr");if(ir&&itDraft&&e.target.classList.contains("itn")){itDraft[ir.dataset.t][+ir.dataset.i].n=e.target.value;return}const c=e.target.closest(".bkc");if(c&&bkDraft&&e.target.classList.contains("bkn"))bkDraft[+c.dataset.i].n=e.target.value});
 $("pane-users").addEventListener("click",async e=>{
   const ia=e.target.closest("[data-itadd]");if(ia&&itDraft){const t=ia.dataset.itadd;itDraft[t].push({k:(t==="types"?"t":"x")+Date.now().toString(36)+Math.random().toString(36).slice(2,4),n:""});itDraw();const L=$("itbox").querySelectorAll('.itr[data-t="'+t+'"] .itn');if(L.length)L[L.length-1].focus();return}
+  const imv=e.target.closest("[data-itmv]");if(imv&&itDraft){const r=imv.closest(".itr"),L=itDraft[r.dataset.t],i=+r.dataset.i,j=imv.dataset.itmv==="up"?i-1:i+1;if(j<0||j>=L.length)return;[L[i],L[j]]=[L[j],L[i]];itDraw();return}
   const irm=e.target.closest(".itrm");if(irm&&itDraft){const r=irm.closest(".itr"),t=r.dataset.t,x=itDraft[t][+r.dataset.i];
     if(itUsed(x.k))return say($("itmsg"),(x.n||"This item")+" is on saved sales, so it cannot be removed. Rename it instead, or leave its price blank so no seller uses it.");
     if(x.n&&!await askOK("Remove "+x.n+"?","Remove"))return;itDraft[t].splice(+r.dataset.i,1);itDraw();return}
@@ -2192,7 +2193,7 @@ function renderFF(){
   const seg=L=>'<div class="ffseg">'+L.map(t=>`<span data-ft="${t[0]}" class="${t[0]===ffTab?"on":""}">${t[1]}</span>`).join("")+'</div>';
   let h=seg(tabs1)+seg(tabs2);
   if(ffTab==="sum"){
-    h+=edbar("Formulas");
+    h+=edbar("Formulas").replace(/<\/div>$/,'<button type="button" class="ffed" data-addph="1">+ Add phase</button></div>');
     h+=adm?'<div class="ffq"><div data-ft="price">₹ Prices per kg</div><div data-ft="shed">Shed → formula</div></div><div class="ffq" style="margin-top:0"><div data-ft="hist" style="grid-column:1/-1">📈 Price &amp; cost history</div></div>':'<div class="ffq"><div data-ft="shed" style="grid-column:1/-1">Shed → formula</div></div>';
     FORD.forEach(f=>{h+=`<div class="ffsc" data-ft="${f}"><div class="h"><div><b>${FDEF[f].n}</b><i>${ffAge(f)}</i></div><u>›</u></div><div class="u" data-t="${f}|use"></div><div class="g"><div>Batch<b data-t="${f}|kg"></b></div>${adm?`<div>Cost<b data-t="${f}|cost"></b></div><div>Per kg<b data-t="${f}|per"></b></div>`:""}</div></div>`});
     if(ed)h+='<button type="button" class="ffadd" data-addph="1">+ Add phase</button>';
@@ -2232,7 +2233,7 @@ function ffPhAdd(){
   const k="f"+Date.now().toString(36),from=((lw[1]==null?lw[0]:lw[1])||0)+1;
   if(last&&FDEF[last].w[1]==null)FDEF[last].w[1]=from-1;
   FORD.push(k);FDEF[k]={n:"Phase "+(n+1)+" Feed Formula",w:[from,null],q:{}};
-  ffD.q[k]={};FMAT.concat(FADD).forEach(x=>ffD.q[k][x[0]]=0);ffDirty=true;ffTab=k;renderFF()}
+  ffD.q[k]={};FMAT.concat(FADD).forEach(x=>ffD.q[k][x[0]]=0);ffDirty=true;ffEdit=true;ffTab=k;renderFF()}
 async function ffPhRm(k){
   if(FORD.length<2)return say($("ffmsg"),"Keep at least one formula.");
   const use=FSHED.filter(x=>ffD.asg[x]===k);
