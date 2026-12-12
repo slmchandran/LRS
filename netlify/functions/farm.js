@@ -398,7 +398,22 @@ function guard(b, me, existing) {
   else if (b.col === "sales" && (b.action === "del" || existing)) fail(403, "Only the admin can change a saved sale");
   if (b.col === "bills" && (b.action === "del" || (existing && !existing.pend))) fail(403, "Only the admin can change a saved bill");
 }
+/* egg sale books: a non-admin can add a sale only to a book the admin let them open (bset.books = {list:[{id,n,u:[names]|null}]}) */
+async function bookGuard(b, me) {
+  if (b.col !== "sales" || b.action !== "set" || me.role === "admin") return;
+  const v = b.value || {};
+  if (v.acct) return; /* the supervisor account has its own rule in guard() */
+  const bk = String(v.book || "b1");
+  const { data: st } = await readFile(SETTINGS, () => ({}));
+  const list = st && st.bset && st.bset.books && Array.isArray(st.bset.books.list) && st.bset.books.list.length ? st.bset.books.list : [{ id: "b1", u: null }];
+  const book = list.find((x) => x && x.id === bk);
+  if (!book) fail(403, "That egg sale book does not exist");
+  if (!book.u) return;
+  const me2 = String(me.name || "").trim().toLowerCase();
+  if (!book.u.some((n) => String(n).trim().toLowerCase() === me2)) fail(403, "You are not allowed to add sales to " + (book.n || "this egg sale"));
+}
 async function writeOp(b, me) {
+  await bookGuard(b, me);
   if ((await layoutVer()) === 2) return writeOp2(b, me);
   const by = me.name;
   if (b.action === "clearShed") {

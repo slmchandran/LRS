@@ -121,6 +121,9 @@ input[type=date]{font-weight:600}
 .nsrow{display:flex;align-items:center;gap:4px;line-height:1}.nsw{width:24px;height:14px;border-radius:7px}.nsw i{top:2px;left:12px;width:10px;height:10px}.nsw.off i{left:2px}.nsl{font-size:11px;color:var(--mut);white-space:nowrap}.nsl.outs{color:#b3261e;font-weight:600}
 .erow{display:flex;align-items:center;gap:8px;margin-top:6px}.erow label{margin:0;font-size:12px;flex:none}.erow input{width:70px!important;height:30px;padding:0 4px;text-align:center}
 #pane-sales .erow:not(.er2){margin-top:4px}#pane-sales .erow:not(.er2) label{flex:1}
+.bkc{border:1.5px solid #cfd8dd;border-radius:12px;padding:8px 10px;margin-bottom:8px;background:#fff}.bkc .bkn{width:100%;height:40px;font-size:15px;border:1.5px solid #9aa5ad;border-radius:8px;padding:0 10px;box-sizing:border-box}.bkc .bkall{display:flex;align-items:center;gap:8px;margin:8px 0;min-height:40px}.bku{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;margin-bottom:6px}.bku .pcb{display:flex;align-items:center;gap:6px;min-height:36px}.bkc .bkrm{width:100%;height:40px}
+.itr{display:flex;gap:6px;margin-bottom:6px}.itr .itn{flex:1;min-width:0;height:40px;font-size:15px;border:1.5px solid #9aa5ad;border-radius:8px;padding:0 10px;box-sizing:border-box}.itr .itrm{width:44px;height:40px;flex:none;padding:0}
+.bkseg{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}.bkseg .bkb{flex:1 1 auto;min-width:80px;height:40px;padding:0 12px;border:1.5px solid var(--g);border-radius:10px;background:#fff;color:var(--g);font-weight:700;font-size:14px}.bkseg .bkb.on{background:var(--g);color:#fff}
 #pane-sales .gsum{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:6px 0}#pane-sales .gsum .tile{padding:5px 6px;min-width:0}#pane-sales .gsum .tile span{font-size:11px}#pane-sales .gsum .tile b{font-size:14px}#pane-sales .gsum .tile:last-child{background:#dff0e4}
 #pane-sales .gatog{display:flex;align-items:center;gap:8px;width:100%;margin:8px 0 0;padding:9px 12px;border:2px solid var(--g);background:#e6f4ec;color:#0f4d30;border-radius:12px;font-weight:800;font-size:14.5px;text-align:left}#pane-sales .gatog .gac{margin-left:auto;font-weight:700;font-size:12.5px;color:var(--g);white-space:nowrap}#pane-sales #gacct .acard{margin-top:6px}
 #pane-sales .acard{margin-top:10px;border:2px solid var(--g);background:#f4faf6}#pane-sales .arow{display:grid;grid-template-columns:1fr 1fr;gap:8px}#pane-sales .arow .ro{min-height:34px;display:flex;align-items:center;padding:0 8px;font-size:15px}#pane-sales .arow input{width:100%;box-sizing:border-box;height:34px}#pane-sales .abal{font-weight:800;font-size:16px!important;background:#dff0e4}
@@ -346,7 +349,7 @@ input[type=date]{font-weight:600}
 #pane-ffm .ffb2 tr.tot td{background:#fff3a6;font-weight:800;font-size:11px}#pane-ffm .ffb2 tr.use td{font-size:11px;color:#445;text-align:center;white-space:normal;background:#fff}
 #pane-ffm .ffimgs{display:grid;grid-template-columns:1fr 1fr;gap:8px}#pane-ffm .ffimgs button{height:42px;border-radius:10px;border:1.5px solid #0b2fa0;background:#fff;color:#0b2fa0;font-weight:700}
 
-#pane-ffm .ffseg{display:flex;flex-wrap:nowrap;gap:4px;padding-bottom:0;margin-bottom:6px}#pane-ffm .ffseg+.ffseg{margin-bottom:10px}#pane-ffm .ffseg span{flex:1 1 auto;min-width:0;text-align:center;padding:8px 2px;border:1.5px solid var(--g);border-radius:9px;font-size:clamp(10px,3vw,11.5px);letter-spacing:-.2px;font-weight:700;color:var(--g);background:#fff;white-space:nowrap}#pane-ffm .ffseg span.on{background:var(--g);color:#fff}
+#pane-ffm .ffseg{display:flex;flex-wrap:wrap;gap:4px;padding-bottom:0;margin-bottom:6px}#pane-ffm .ffseg+.ffseg{margin-bottom:10px}#pane-ffm .ffseg span{flex:1 1 auto;min-width:54px;text-align:center;padding:8px 2px;border:1.5px solid var(--g);border-radius:9px;font-size:clamp(10px,3vw,11.5px);letter-spacing:-.2px;font-weight:700;color:var(--g);background:#fff;white-space:nowrap}#pane-ffm .ffseg span.on{background:var(--g);color:#fff}
 #pane-ffm .ffq{display:flex;gap:8px;margin-bottom:10px}#pane-ffm .ffq div{flex:1;border:2px solid var(--g);border-radius:12px;padding:12px 6px;text-align:center;color:var(--g);font-weight:700;font-size:13.5px;background:#fff}
 #pane-ffm .ffsc{border:1.5px solid #cfd8dc;border-radius:14px;margin-bottom:10px;overflow:hidden;background:#fff}#pane-ffm .ffsc .h{background:#d9eefb;padding:9px 11px;display:flex;justify-content:space-between;align-items:center}#pane-ffm .ffsc .h b{color:#0b2a6b;font-size:15px;display:block}#pane-ffm .ffsc .h i{font-style:normal;color:#a0471b;font-weight:700;font-size:12px}#pane-ffm .ffsc .h u{text-decoration:none;font-size:22px;font-weight:700;color:var(--g)}
 #pane-ffm .ffsc .u{padding:6px 11px 0;font-size:12px;color:#445}#pane-ffm .ffsc .g{display:flex;gap:6px;padding:8px}#pane-ffm .ffsc .g div{flex:1;background:#f4f6f8;border-radius:8px;padding:6px 4px;text-align:center;font-size:11px;color:#556}#pane-ffm .ffsc .g b{display:block;font-size:14px;color:#0b2a6b}
@@ -386,12 +389,14 @@ input[readonly]:not([type=checkbox]):not([type=radio]):not([type=button]):not([t
 .ro,.ro *{color:#111!important}
 input[readonly]::placeholder{color:#555!important}.gamt,.gamt *{color:#111!important}
 .seg.vdir{display:flex;width:100%;margin-bottom:8px}.seg.vdir button{flex:1 1 0;width:50%;height:44px;font-size:15px;font-weight:700;white-space:nowrap}.seg.vdir button.on{color:#fff}.seg.vdir button[data-v=in].on{background:var(--g)}.seg.vdir button[data-v=out].on{background:#c85f00}
-.ffpsec{margin:12px 0 4px;font-weight:800;color:#1f3b2d;font-size:15px}.ffp .fnm{width:100%;min-width:0;height:40px;box-sizing:border-box;font-size:14px}.ffrm{width:40px;height:40px;border-radius:50%;border:1px solid #d9b3b0;background:#fff;color:#b3261e;font-weight:700;padding:0;min-height:0}.ffsub td{font-size:12.5px;color:#556;padding:0 4px 6px}.ffnone{color:#889;text-align:center;font-size:13px;padding:8px}.ffadd{width:100%;height:40px;margin-top:6px;border:1.5px dashed var(--g);border-radius:10px;background:#fff;color:var(--g);font-weight:700;font-size:14px}
+.ffpsec{margin:12px 0 4px;font-weight:800;color:#1f3b2d;font-size:15px}.ffp .fnm{width:100%;min-width:0;height:40px;box-sizing:border-box;font-size:14px}.ffrm{width:40px;height:40px;border-radius:50%;border:1px solid #d9b3b0;background:#fff;color:#b3261e;font-weight:700;padding:0;min-height:0}.ffsub td{font-size:12.5px;color:#556;padding:0 4px 6px}.ffnone{color:#889;text-align:center;font-size:13px;padding:8px}.phed{margin-top:8px}.phed label{display:block;font-size:12px;font-weight:700;color:#445;margin-bottom:2px}.phed input{width:100%;height:40px;font-size:15px;border:1.5px solid #9aa5ad;border-radius:8px;padding:0 10px;box-sizing:border-box}.phed .ffrm{width:100%;height:40px;margin-top:8px;border:1.5px solid #b3261e;border-radius:10px;background:#fff;color:#b3261e;font-weight:700;font-size:14px}
+.ffadd{width:100%;height:40px;margin-top:6px;border:1.5px dashed var(--g);border-radius:10px;background:#fff;color:var(--g);font-weight:700;font-size:14px}
 .fw{width:64px;height:30px;text-align:center;font-size:14px;border:1px solid #9aa5ad;border-radius:8px;margin:0 2px}.ffsub input[type=checkbox]{width:18px;height:18px;vertical-align:middle;margin-right:6px}
 .vl{border-top:1px dashed #b9c3c9;margin-top:10px;padding-top:2px}.vlines .vl:first-child{border-top:0;margin-top:0;padding-top:0}.vtot{margin:8px 2px 0;font-weight:700}
 
 /* touch size: every tappable control on Bills toolbar, Capacity and Egg stock is at least 40 px tall (visuals of the switches stay the same, only the tap area grows) */
-#pane-stock .swrap select,#pane-stock input.n3,#pane-stock input[type=number],#pane-stock input[type=text],#pane-cap select,#pane-cap input:not([type=checkbox]):not([type=radio]),#pane-cap select.lsel{min-height:40px;height:40px;font-size:14px}
+#pane-stock .swrap select,#pane-stock input.n3,#pane-stock input[type=number],#pane-stock input[type=text],#pane-cap select,#pane-cap input:not([type=checkbox]):not([type=radio]),#pane-cap select.stp{display:flex;align-items:center;gap:8px}.stp button{width:44px;height:40px;font-size:20px;padding:0;flex:none}.stp b{flex:1;text-align:center;font-size:18px}
+.lsel{min-height:40px;height:40px;font-size:14px}
 #pane-stock .swrap select{width:auto;padding:0 6px}
 .swrap .sw,.nsrow .nsw{position:relative}
 .swrap .sw::after,.nsrow .nsw::after{content:"";position:absolute;left:-8px;right:-8px;top:-12px;bottom:-12px}
@@ -601,7 +606,30 @@ const getQ=()=>JSON.parse(localStorage.getItem("svicQueue")||"[]");
 const putQ=x=>localStorage.setItem("svicQueue",JSON.stringify(x));
 const SES=()=>{try{return JSON.parse(localStorage.getItem("svicSession")||"null")}catch(e){return null}};
 const isAdmin=()=>{const x=SES();return !!x&&x.role==="admin"};
-const canSSum=()=>{const x=SES();return !!x&&(x.role==="admin"||String(x.name||"").trim().toLowerCase()==="chandran")};
+const canSSum=()=>{const x=SES();return !!x&&x.role==="admin"};
+/* ---------- egg sale books: Egg Sale 1, 2 ... n, each named after the seller; the admin says who can open each ---------- */
+const BOOK1={id:"b1",n:"Egg Sale 1",u:null};
+const booksAll=()=>{const c=DB.bset&&DB.bset.books;return c&&Array.isArray(c.list)&&c.list.length?c.list:[BOOK1]};
+const bookOf=x=>(x&&x.book)||"b1";
+const bookName=id=>{const b=booksAll().find(x=>x.id===id);return b?(b.n||"Egg Sale"):"Egg Sale"};
+const canBook=b=>{if(isAdmin())return true;if(!b.u)return true;const x=SES(),me=String(x&&x.name||"").trim().toLowerCase();return b.u.some(n=>String(n).trim().toLowerCase()===me)};
+const myBooks=()=>booksAll().filter(canBook);
+const bkEsc=v=>String(v==null?"":v).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
+let curBook="b1",shownBook=null;
+const bookLabel=b=>booksAll().length===1&&b.id==="b1"&&b.n==="Egg Sale 1"?"Egg Sales":b.n;
+function syncBookTiles(){
+  const base=document.querySelector('#top button[data-p="sales"]:not([data-bk])');if(!base)return;
+  document.querySelectorAll('#top [data-bk]').forEach(x=>x.remove());
+  const L=myBooks();if(!L.length){base.hidden=true;return}
+  base.hidden=false;
+  const set=(btn,b)=>{btn.dataset.b=b.id;const t=btn.querySelector(".tl");if(t){t.textContent=bookLabel(b);t.dataset.s=bookLabel(b)}};
+  set(base,L[0]);let prev=base;
+  L.slice(1).forEach(b=>{const c=base.cloneNode(true);c.dataset.bk="1";c.hidden=false;set(c,b);c.onclick=()=>{curBook=b.id;showTop("sales")};prev.after(c);prev=c});
+}
+function bookFix(){const L=myBooks();if(L.length&&!L.some(b=>b.id===curBook))curBook=L[0].id;return L}
+function drawBookTabs(){const el=$("bktabs");if(!el)return;const L=myBooks();el.hidden=L.length<2;
+  el.innerHTML=L.length<2?"":L.map(b=>`<button type="button" class="bkb${b.id===curBook?" on":""}" data-bk="${bkEsc(b.id)}">${bkEsc(b.n||"Egg Sale")}</button>`).join("")}
+function bookTitle(){if(booksAll().length>1)$("tabtitle").innerHTML=TITLES.sales.replace(/>Egg Sales</,">"+bkEsc(bookName(curBook))+"<")}
 const canAddr=()=>{const x=SES();return !!x&&x.role==="admin"};
 const canMerch=()=>{const x=SES();return !!x&&(x.role==="admin"||!!x.sup)};
 const canPrice=()=>{const x=SES();return !!x&&(x.role==="admin"||!!x.canPrice)};
@@ -1461,15 +1489,56 @@ async function storageCard(){
       m.textContent="Upgraded ✓ "+(x.json.already?"Already done.":x.json.records+" records, "+x.json.months+" months, "+(x.json.collections||0)+" kinds of data.");b.hidden=true;pull()}
     catch(e){m.textContent="Upgrade failed: "+e.message;b.disabled=false}};
 }
-async function renderUsers(){
+let bkDraft=null,bkUsers=[],itDraft=null;
+const itUsed=k=>Object.values(DB.sales||{}).some(x=>x&&Number(x[k])>0);
+function itDraw(){const el=$("itbox");if(!el)return;
+  if(!itDraft)itDraft={types:SK.map(([k,n])=>({k,n})),extras:EX.map(([k,n])=>({k,n}))};
+  const list=(t,L)=>L.map((x,i)=>`<div class="itr" data-t="${t}" data-i="${i}"><input type="text" class="itn" value="${bkEsc(x.n)}" aria-label="${t==="types"?"Egg type":"Extra"} name" placeholder="${t==="types"?"e.g. Good 1":"e.g. Paper tray"}"><button type="button" class="danger sm itrm" aria-label="Remove ${bkEsc(x.n)}"${t==="types"&&L.length<2?" hidden":""}>✕</button></div>`).join("");
+  el.innerHTML='<div class="sc"><b>🥚 Egg types and extras (master list)</b><div class="note" style="margin:4px 0 8px">Every egg sale can sell the types in this list. Each egg sale then gets its own price for each type; leave a price blank and that seller does not sell it. Extras are things sold by the piece, like a paper tray.</div><div class="hd">Egg types</div>'+list("types",itDraft.types)+'<button type="button" class="ffadd" data-itadd="types">+ Add egg type</button><div class="hd" style="margin-top:10px">Extras</div>'+(itDraft.extras.length?list("extras",itDraft.extras):'<div class="note">No extras.</div>')+'<button type="button" class="ffadd" data-itadd="extras">+ Add extra</button><button type="button" class="pri big" id="itsave" style="width:100%;margin-top:8px">💾 Save egg types</button><div class="msg" id="itmsg"></div></div>'}
+function bkDraw(){const el=$("bkbox");if(!el)return;
+  if(!bkDraft)bkDraft=booksAll().map(b=>({id:b.id,n:b.n,u:b.u?[...b.u]:null}));
+  const used=id=>Object.values(DB.sales||{}).filter(x=>x&&bookOf(x)===id).length;
+  el.innerHTML='<div class="sc"><b>💰 Egg sales (one for each seller)</b><div class="note" style="margin:4px 0 8px">Each egg sale has its own entries and its own button on the Home page. Name it after the person who sells, then choose who can open it. The admin can always open all of them.</div>'+
+  bkDraft.map((b,i)=>`<div class="bkc" data-i="${i}"><label>Name</label><input type="text" class="bkn" value="${bkEsc(b.n)}" aria-label="Egg sale name" placeholder="e.g. Ravi">
+    <label class="pcb bkall"><input type="checkbox" class="bkev"${b.u?"":" checked"}> Everyone can open it</label>
+    ${b.u?`<div class="bku">${bkUsers.length?bkUsers.map(n=>`<label class="pcb"><input type="checkbox" class="bkuc" data-n="${bkEsc(n)}"${b.u.some(x=>String(x).toLowerCase()===String(n).toLowerCase())?" checked":""}> ${bkEsc(n)}</label>`).join(""):'<span class="note">No users yet. Add a user below.</span>'}</div>`:""}
+    <button type="button" class="danger sm bkrm"${bkDraft.length<2?" hidden":""}>✕ Remove${used(b.id)?" ("+used(b.id)+" saved sales)":""}</button></div>`).join("")+
+  '<button type="button" class="ffadd" id="bkadd">+ Add egg sale</button><button type="button" class="pri big" id="bksave" style="width:100%;margin-top:8px">💾 Save egg sales</button><div class="msg" id="bkmsg"></div></div>'}
+async function renderUsers(){bkDraft=null;bkDraw();itDraft=null;itDraw();
   const box=$("ulist");box.innerHTML='<p class="note">Loading…</p>';
   try{const r=await call("POST",{action:"users"});if(r.status!==200)throw new Error(r.json.error||"HTTP "+r.status);
+    bkUsers=r.json.users.map(u=>u.name);bkDraw();
     box.innerHTML=r.json.users.length?r.json.users.map(u=>`<div class="sc urow" data-n="${uesc(u.name)}"><div class="shead"><b class="sp-r">${uesc(u.name)}</b><label class="pcb sp"><input type="checkbox" class="cp"${u.canPrice?" checked":""}> Prices</label><label class="pcb"><input type="checkbox" class="cs"${u.sup?" checked":""}> Supervisor</label><button class="sm rp">Reset PIN</button><button class="danger sm rm">Delete</button></div></div>`).join(""):'<p class="note">No users yet.</p>'}
   catch(e){box.innerHTML='<p class="note">'+uesc(e.message)+'</p>'}
 }
 function initUsers(){
 $("pane-users").innerHTML=`<div class="sc"><b>Add a user</b><div class="grid" style="margin-top:6px"><div><label>Name</label><input id="un" type="text" placeholder="e.g. Ravi" style="height:36px" autocapitalize="off"></div><div><label>PIN or password (4+ characters)</label><input id="up" type="text" maxlength="40" placeholder="1234 or a password" autocomplete="off" autocapitalize="off" style="height:36px"></div></div><button class="pri big" id="uadd" style="margin-top:8px">Add user</button><div class="msg" id="umsg"></div></div>
-<div id="ulist"></div><div class="sc" style="margin-top:10px"><b>Change admin password</b><div style="margin-top:6px"><input id="ap" type="password" placeholder="New admin password" autocomplete="new-password" style="height:36px;width:100%;box-sizing:border-box"></div><button class="big" id="apsave" style="margin-top:8px">Change password</button><div class="msg" id="apmsg"></div></div><div class="sc" style="margin-top:10px"><b>Archive monthly data (CSV)</b><div style="margin-top:6px"><label>Month</label><input id="am" type="month" style="height:36px;width:100%;box-sizing:border-box"></div><button class="big" id="arch" style="margin-top:8px">Archive to GitHub</button><div class="note">Saves the selected month as CSV files in the archive folder. It runs only when you tap the button.</div><div class="msg" id="amsg"></div></div><p class="note">Archiving saves a copy of the month as CSV files in the archive folder of your data repo; the data stays in the app. Users log in with their name and PIN and stay logged in on their phone until they tap Log out. Delete a user to remove their access, or reset the PIN to sign them out everywhere.</p>`;
+<div id="bkbox"></div><div id="itbox"></div><div id="ulist"></div><div class="sc" style="margin-top:10px"><b>Change admin password</b><div style="margin-top:6px"><input id="ap" type="password" placeholder="New admin password" autocomplete="new-password" style="height:36px;width:100%;box-sizing:border-box"></div><button class="big" id="apsave" style="margin-top:8px">Change password</button><div class="msg" id="apmsg"></div></div><div class="sc" style="margin-top:10px"><b>Archive monthly data (CSV)</b><div style="margin-top:6px"><label>Month</label><input id="am" type="month" style="height:36px;width:100%;box-sizing:border-box"></div><button class="big" id="arch" style="margin-top:8px">Archive to GitHub</button><div class="note">Saves the selected month as CSV files in the archive folder. It runs only when you tap the button.</div><div class="msg" id="amsg"></div></div><p class="note">Archiving saves a copy of the month as CSV files in the archive folder of your data repo; the data stays in the app. Users log in with their name and PIN and stay logged in on their phone until they tap Log out. Delete a user to remove their access, or reset the PIN to sign them out everywhere.</p>`;
+$("pane-users").addEventListener("change",e=>{
+  const c=e.target.closest(".bkc");if(!c||!bkDraft)return;const b=bkDraft[+c.dataset.i];
+  if(e.target.classList.contains("bkev")){b.u=e.target.checked?null:[];bkDraw()}
+  else if(e.target.classList.contains("bkuc")){const n=e.target.dataset.n;b.u=(b.u||[]).filter(x=>x!==n);if(e.target.checked)b.u.push(n)}});
+$("pane-users").addEventListener("input",e=>{const ir=e.target.closest(".itr");if(ir&&itDraft&&e.target.classList.contains("itn")){itDraft[ir.dataset.t][+ir.dataset.i].n=e.target.value;return}const c=e.target.closest(".bkc");if(c&&bkDraft&&e.target.classList.contains("bkn"))bkDraft[+c.dataset.i].n=e.target.value});
+$("pane-users").addEventListener("click",async e=>{
+  const ia=e.target.closest("[data-itadd]");if(ia&&itDraft){const t=ia.dataset.itadd;itDraft[t].push({k:(t==="types"?"t":"x")+Date.now().toString(36)+Math.random().toString(36).slice(2,4),n:""});itDraw();const L=$("itbox").querySelectorAll('.itr[data-t="'+t+'"] .itn');if(L.length)L[L.length-1].focus();return}
+  const irm=e.target.closest(".itrm");if(irm&&itDraft){const r=irm.closest(".itr"),t=r.dataset.t,x=itDraft[t][+r.dataset.i];
+    if(itUsed(x.k))return say($("itmsg"),(x.n||"This item")+" is on saved sales, so it cannot be removed. Rename it instead, or leave its price blank so no seller uses it.");
+    if(x.n&&!await askOK("Remove "+x.n+"?","Remove"))return;itDraft[t].splice(+r.dataset.i,1);itDraw();return}
+  if(e.target.id==="itsave"&&itDraft){const m=$("itmsg"),all=itDraft.types.concat(itDraft.extras);
+    if(all.some(x=>!String(x.n).trim()))return say(m,"Give every egg type and extra a name.");
+    const nm=all.map(x=>x.n.trim().toLowerCase());if(new Set(nm).size!==nm.length)return say(m,"Two items have the same name. Use a different name for each.");
+    if(!itDraft.types.length)return say(m,"Keep at least one egg type.");
+    setOp("bset","eggitems",{types:itDraft.types.map(x=>({k:x.k,n:x.n.trim()})),extras:itDraft.extras.map(x=>({k:x.k,n:x.n.trim()}))});
+    itemsRefresh();itDraft=null;renderSales();renderSSum();itDraw();say($("itmsg"),"Saved. Set each egg sale's prices on its Egg Sales screen.",1);return}
+  if(e.target.id==="bkadd"){let n=0;bkDraft.forEach(b=>{const m=/^Egg Sale (\d+)$/.exec(b.n);if(m)n=Math.max(n,+m[1])});bkDraft.push({id:"b"+Date.now().toString(36),n:"Egg Sale "+(Math.max(n,bkDraft.length)+1),u:[]});bkDraw();return}
+  const rm=e.target.closest(".bkrm");if(rm){const i=+rm.closest(".bkc").dataset.i,b=bkDraft[i],cnt=Object.values(DB.sales||{}).filter(x=>x&&bookOf(x)===b.id).length;
+    if(cnt)return say($("bkmsg"),b.n+" has "+cnt+" saved sales, so it cannot be removed. Rename it instead.");
+    if(!await askOK("Remove "+(b.n||"this egg sale")+"?","Remove"))return;bkDraft.splice(i,1);bkDraw();return}
+  if(e.target.id==="bksave"){const m=$("bkmsg");
+    if(bkDraft.some(b=>!String(b.n).trim()))return say(m,"Give every egg sale a name.");
+    const nm=bkDraft.map(b=>b.n.trim().toLowerCase());if(new Set(nm).size!==nm.length)return say(m,"Two egg sales have the same name. Use a different name for each.");
+    setOp("bset","books",{list:bkDraft.map(b=>({id:b.id,n:b.n.trim(),u:b.u&&b.u.length?b.u:(b.u?[]:null)}))});
+    bkDraft=null;syncBookTiles();renderSales();bkDraw();say($("bkmsg"),"Saved. The Home page now has a button for each egg sale.",1)}});
 $("uadd").onclick=async()=>{
   const m=$("umsg"),name=$("un").value.trim(),pin=$("up").value.trim();
   if(!name)return say(m,"Enter a name.");if(pin.length<4||pin.length>40)return say(m,"PIN or password must be 4 to 40 characters.");
@@ -1536,65 +1605,83 @@ function updateLM(){
 
 
 /* ---------- 12. egg sales ---------- */
-const SK=[["good","Good / Normal"],["doubles","Doubles"],["small","Small"],["dirty","Dirty"],["damage","Damage"]];
+/* ---------- egg types and extras: one master list (admin), and each egg sale sets its own prices ---------- */
+const DEFT=[["good","Good / Normal"],["doubles","Doubles"],["small","Small"],["dirty","Dirty"],["damage","Damage"]],DEFX=[["empty","Paper tray"]];
+const SK=[],EX=[]; /* [key,name]: egg types counted in trays, and extras (paper tray ...) counted as units */
+function itemsRefresh(){const c=DB.bset&&DB.bset.eggitems;
+  const T=c&&Array.isArray(c.types)&&c.types.length?c.types.map(x=>[x.k,x.n]):DEFT,X=c&&Array.isArray(c.extras)?c.extras.map(x=>[x.k,x.n]):DEFX;
+  SK.length=0;T.forEach(x=>SK.push([x[0],x[1]||""]));EX.length=0;X.forEach(x=>EX.push([x[0],x[1]||""]))}
+itemsRefresh();
 const rup=n=>"₹"+(Math.round(Number(n||0)*100)/100).toLocaleString("en-IN",{maximumFractionDigits:2});
-const curPrices=()=>{const p=DB.prices&&DB.prices.current;return p&&SK.every(([k])=>p[k]!==undefined&&p[k]!==""&&!isNaN(Number(p[k])))?p:null};
-const g5=(cls,ph)=>`<div class="g5">${SK.map(([k,l])=>`<div><label>${k==="good"?"Good":l}</label><input class="${cls}" data-k="${k}" type="number" min="0" step="${cls==="gp"?"0.01":"1"}" inputmode="decimal" placeholder="${ph}"></div>`).join("")}</div>`;
-$("pane-sales").innerHTML=`<div class="sc"><div class="shead"><b>Price per tray (₹)</b><button class="pri sm sp" id="gpsave" hidden>Save prices</button></div>${g5("gp","0")}<div class="erow" style="margin-top:8px"><label for="gpe">Empty paper tray, ₹ each</label><input id="gpe" class="gpe" type="number" min="0" step="0.5" inputmode="decimal" placeholder="5"></div><div class="msg" id="gpmsg"></div><div class="note" id="gpnote"></div></div>
+const priceKey=id=>id==="b1"?"current":"bk_"+id;
+const bookP=()=>(DB.prices&&DB.prices[priceKey(curBook)])||{};
+const hasP=(p,k)=>!!p&&p[k]!==undefined&&p[k]!==null&&p[k]!==""&&!isNaN(Number(p[k]));
+const itLab=(k,l)=>k==="good"?"Good":(l||"(no name)");
+const gGrid=(cls,items,ph,step,lab)=>items.length?`<div class="g5" style="grid-template-columns:repeat(auto-fit,minmax(60px,1fr))">${items.map(([k,l])=>`<div><label>${bkEsc(lab?lab(k,l):itLab(k,l))}</label><input class="${cls}" data-k="${bkEsc(k)}" type="number" min="0" step="${step}" inputmode="decimal" placeholder="${ph}"></div>`).join("")}</div>`:"";
+$("pane-sales").innerHTML=`<div class="bkseg" id="bktabs" hidden></div><div class="sc"><div class="shead"><b>Price per tray (₹)</b><button class="pri sm sp" id="gpsave" hidden>Save prices</button></div><div id="gpgrid"></div><div class="msg" id="gpmsg"></div><div class="note" id="gpnote"></div></div>
 <div><label>Date</label>${dateBox("sld")}</div><button type="button" class="gatog" id="gatog" aria-expanded="true"><span class="gat">👤 Supervisor account</span><span class="gac">Show ▾</span></button><div id="gacct"></div><div class="gsum">${tile("Cash","gcash")}${tile("GPay","ggpay")}${tile("Supervisor","gcred")}${tile("Total","gtot")}</div>
 <button class="big addb" id="addg">+ Add sale</button>
 <datalist id="gcust"></datalist><div id="grows"></div>
 <button class="pri big" id="gsaveall">Save / Update all</button><div class="msg" id="gmsg"></div>`;
 {const l=document.createElement("div");l.className="note lm";l.id="lm-sales";$("pane-sales").appendChild(l)}
+const gPrice=r=>{try{return r.dataset.p?JSON.parse(r.dataset.p):bookP()}catch(e){return bookP()}};
+const rowPr=(r,k)=>{if(k==="empty"&&r.dataset.ep!==""&&r.dataset.ep!==undefined)return Number(r.dataset.ep);const p=gPrice(r)||{};return hasP(p,k)?Number(p[k]):0};
+const gQ=(r,cls,k)=>{const e=r.querySelector("."+cls+'[data-k="'+k+'"]');return e?Number(e.value||0):0};
+const gQty=(r,k)=>gQ(r,"gq",k),gQX=(r,k)=>gQ(r,"gx",k);
+const rowAmt=r=>Math.round((SK.reduce((s,[k])=>s+gQty(r,k)*rowPr(r,k),0)+EX.reduce((s,[k])=>s+gQX(r,k)*rowPr(r,k),0))*100)/100;
 function addG(d){
-  d=d||{id:uid()};const r=document.createElement("div");r.className="sc grow";r.dataset.id=d.id;r.dataset.p=d.p?JSON.stringify(d.p):"";
-  r.innerHTML=`<div class="shead"><b class="gn2"></b><input class="gb" type="text" list="gcust" placeholder="Customer" style="height:30px;flex:1;min-width:0"><span class="pay" role="group" aria-label="Payment"><button type="button" class="pb" data-v="Cash">Cash</button><button type="button" class="pb" data-v="GPay">GPay</button></span><button class="pri sm sv">Save</button><button class="danger sm rm" aria-label="Remove sale" title="Remove sale">✕</button></div>${g5("gq","0")}<div class="erow er2"><label>Empty trays <span class="epl">₹5</span></label><input class="gqe" type="number" min="0" step="1" inputmode="numeric" placeholder="0"><div class="gamt">Amount <b class="ga">–</b></div></div><div class="msg cm"></div>`;
-  r.dataset.ep=d.ep!==undefined?d.ep:"";q(r,".gb").value=d.buyer||"";setPay(r,d.pay||"Cash");r.querySelectorAll(".gq").forEach(i=>i.value=d[i.dataset.k]||"");q(r,".gqe").value=d.empty||"";
+  d=d||{id:uid()};const r=document.createElement("div");r.className="sc grow";r.dataset.id=d.id;r.dataset.p=d.p?JSON.stringify(d.p):"";r.dataset.ep=d.ep!==undefined?d.ep:"";
+  const p=gPrice(r)||{},T=SK.filter(([k])=>hasP(p,k)||Number(d[k])>0),X=EX.filter(([k])=>hasP(p,k)||Number(d[k])>0);
+  r.innerHTML=`<div class="shead"><b class="gn2"></b><input class="gb" type="text" list="gcust" placeholder="Customer" style="height:30px;flex:1;min-width:0"><span class="pay" role="group" aria-label="Payment"><button type="button" class="pb" data-v="Cash">Cash</button><button type="button" class="pb" data-v="GPay">GPay</button></span><button class="pri sm sv">Save</button><button class="danger sm rm" aria-label="Remove sale" title="Remove sale">✕</button></div>${T.length||X.length?gGrid("gq",T,"0","1")+gGrid("gx",X,"0","1",(k,l)=>l+" "+rup(rowPr(r,k))):'<div class="note">The admin has not set the prices for this egg sale yet.</div>'}<div class="erow er2"><div class="gamt" style="margin-left:auto">Amount <b class="ga">–</b></div></div><div class="msg cm"></div>`;
+  q(r,".gb").value=d.buyer||"";setPay(r,d.pay||"Cash");
+  r.querySelectorAll(".gq,.gx").forEach(i=>i.value=d[i.dataset.k]||"");
   $("grows").insertBefore(r,$("grows").firstChild);if(d.date&&!isAdmin())lockG(r);
 }
 function setPay(r,v){r.dataset.pay=v;r.querySelectorAll(".pb").forEach(b=>b.classList.toggle("on",b.dataset.v===v))}
 function lockG(r){r.dataset.locked="1";r.querySelectorAll("input").forEach(i=>i.readOnly=true);r.querySelectorAll(".pb").forEach(b=>b.disabled=true);q(r,".sv").hidden=true;q(r,".rm").hidden=true;
   if(!q(r,".glk")){const n=document.createElement("div");n.className="note glk";n.textContent="Saved. Only the admin can change this sale.";r.insertBefore(n,q(r,".erow"))}}
-const gPrice=r=>{try{return r.dataset.p?JSON.parse(r.dataset.p):curPrices()}catch(e){return curPrices()}};
-const epCur=()=>{const v=DB.prices&&DB.prices.current&&DB.prices.current.empty;return v===undefined||v===""||isNaN(Number(v))?5:Number(v)};
-const gEP=r=>r.dataset.ep!==""&&r.dataset.ep!==undefined?Number(r.dataset.ep):epCur();
-const gEmpty=r=>Number(q(r,".gqe").value||0);
-const gQty=(r,k)=>Number(r.querySelector('.gq[data-k="'+k+'"]').value||0);
 function gcalc(){
   let tot=0,any=false,cash=0,gp=0;
-  const gAll=[...document.querySelectorAll(".grow")];gAll.forEach((r,i)=>{q(r,".gn2").textContent="Sale "+(gAll.length-i);const p=gPrice(r);
-    q(r,".epl").textContent=rup(gEP(r));const ea=gEmpty(r)*gEP(r);
-    if(!p){q(r,".ga").textContent=ea?rup(ea):"–";if(ea){tot+=ea;any=true;if(r.dataset.pay==="GPay")gp+=ea;else cash+=ea}return}
-    const a=SK.reduce((s,[k])=>s+gQty(r,k)*Number(p[k]),0)+ea;q(r,".ga").textContent=a?rup(a):"–";tot+=a;any=true;if(r.dataset.pay==="GPay")gp+=a;else cash+=a});
-  $("gtot").textContent=any&&tot?rup(tot):"–";const ac=acctToday();tot+=ac;if(ac)any=true;$("gtot").textContent=any&&tot?rup(tot):"–";$("gcash").textContent=cash?rup(cash):"–";$("ggpay").textContent=gp?rup(gp):"–";$("gcred").textContent=ac?rup(ac):"–";acctCalc();
+  const gAll=[...document.querySelectorAll(".grow")];gAll.forEach((r,i)=>{q(r,".gn2").textContent="Sale "+(gAll.length-i);
+    const a=rowAmt(r);q(r,".ga").textContent=a?rup(a):"–";tot+=a;any=true;if(r.dataset.pay==="GPay")gp+=a;else cash+=a});
+  const ac=acctToday();tot+=ac;if(ac)any=true;$("gtot").textContent=any&&tot?rup(tot):"–";$("gcash").textContent=cash?rup(cash):"–";$("ggpay").textContent=gp?rup(gp):"–";$("gcred").textContent=ac?rup(ac):"–";acctCalc();
 }
+function drawPrices(){
+  const adm=canPrice(),p=bookP();
+  $("gpgrid").innerHTML=gGrid("gp",SK,"–","0.01")+(EX.length?'<div class="note" style="margin:8px 0 2px">Extras, ₹ each</div>'+gGrid("gpx",EX,"–","0.5"):"");
+  document.querySelectorAll(".gp,.gpx").forEach(i=>{i.value=hasP(p,i.dataset.k)?p[i.dataset.k]:"";i.readOnly=!adm});
+  $("gpsave").hidden=!adm;
+  const off=SK.some(([k])=>hasP(p,k));
+  $("gpnote").textContent=adm?"These prices are for "+bookName(curBook)+". Leave a price blank for an egg type this seller does not sell. Past sales keep their saved price.":(off?"Set by the admin.":"The admin has not set the prices for this egg sale yet.")}
 function renderSales(){
-  const d=$("sld").value,adm=canPrice(),p=DB.prices&&DB.prices.current||{};
-  document.querySelectorAll(".gp").forEach(i=>{i.value=p[i.dataset.k]??"";i.readOnly=!adm});$("gpe").value=p.empty??"";$("gpe").readOnly=!adm;
-  $("gpsave").hidden=!adm;$("gpnote").textContent=adm?"Prices can be changed by the admin or a price setter. Past sales keep their saved price.":(curPrices()?"Set by the admin.":"The admin has not set the prices yet.");
-  $("grows").innerHTML="";const saved=Object.values(DB.sales).filter(x=>x.date===d&&!x.acct);
+  const d=$("sld").value;
+  bookFix();shownBook=curBook;drawBookTabs();drawPrices();const b1=curBook==="b1";
+  $("gatog").hidden=!b1;$("gcred").parentElement.hidden=!b1;if(!b1)$("gacct").innerHTML="";
+  $("grows").innerHTML="";const saved=Object.values(DB.sales).filter(x=>x.date===d&&!x.acct&&bookOf(x)===curBook);
   saved.sort((a,b)=>String(a._at||"").localeCompare(String(b._at||""))||String(a.id).localeCompare(String(b.id)));
-  if(saved.length)saved.forEach(addG);else addG();renderAcct();gcalc();clr($("gmsg"));clr($("gpmsg"));
-  const cn=new Set();Object.values(DB.dispatch||{}).forEach(x=>x&&x.name&&cn.add(x.name.trim()));Object.values(DB.sales||{}).forEach(x=>x&&x.buyer&&cn.add(x.buyer.trim()));
+  if(saved.length)saved.forEach(addG);else addG();if(b1)renderAcct();gcalc();clr($("gmsg"));clr($("gpmsg"));
+  const cn=new Set();Object.values(DB.dispatch||{}).forEach(x=>x&&x.name&&cn.add(x.name.trim()));Object.values(DB.sales||{}).forEach(x=>x&&x.buyer&&bookOf(x)===curBook&&cn.add(x.buyer.trim()));
   $("gcust").innerHTML=[...cn].sort().map(n=>`<option value="${n.replace(/&/g,"&amp;").replace(/"/g,"&quot;")}">`).join("");
 }
 $("gpsave").onclick=()=>{
-  const m=$("gpmsg"),v={};let bad=false;document.querySelectorAll(".gp").forEach(i=>{if(i.value===""||Number(i.value)<0)bad=true;v[i.dataset.k]=Number(i.value)});
-  v.empty=$("gpe").value===""?5:Number($("gpe").value);if(v.empty<0)bad=true;
-  if(bad)return say(m,"Enter a price per tray (0 or more) for every egg type.");
-  setOp("prices","current",v);gcalc();say(m,"Prices saved. New sales will use them.",1);
+  const m=$("gpmsg"),v={};let bad=false;document.querySelectorAll(".gp,.gpx").forEach(i=>{if(i.value==="")return;const n=Number(i.value);if(isNaN(n)||n<0)bad=true;v[i.dataset.k]=n});
+  if(bad)return say(m,"A price must be 0 or more.");
+  if(!SK.some(([k])=>v[k]!==undefined))return say(m,"Enter a price for at least one egg type.");
+  setOp("prices",priceKey(curBook),v);renderSales();say($("gpmsg"),"Prices saved for "+bookName(curBook)+". New sales will use them.",1);
 };
 $("addg").onclick=()=>{addG();gcalc()};
+$("bktabs").addEventListener("click",e=>{const b=e.target.closest("[data-bk]");if(!b||b.dataset.bk===curBook)return;curBook=b.dataset.bk;renderSales();bookTitle()});
 $("grows").addEventListener("input",e=>{const r=e.target.closest(".grow");if(r)clr(q(r,".cm"));clr($("gmsg"));gcalc()});
 function saveG(r,d){
-  const m=q(r,".cm"),p=gPrice(r);
-  const eggs=SK.some(([k])=>gQty(r,k)>0),em=gEmpty(r)>0;
-  if(eggs&&!p){say(m,"The admin has not set the prices yet.");return false}
-  if(!eggs&&!em){say(m,"Enter at least one tray quantity.");return false}
-  const ep=gEP(r),v={id:r.dataset.id,date:d,buyer:q(r,".gb").value.trim(),pay:r.dataset.pay||"Cash",p:p||{}};SK.forEach(([k])=>v[k]=gQty(r,k));
-  v.empty=gEmpty(r);v.ep=ep;
-  v.amt=Math.round((SK.reduce((s,[k])=>s+v[k]*Number((p||{})[k]||0),0)+v.empty*ep)*100)/100;
-  r.dataset.ep=String(ep);if(p)r.dataset.p=JSON.stringify(p);setOp("sales",d+"|"+r.dataset.id,v);renderSSum();if(!isAdmin())lockG(r);return true;
+  const m=q(r,".cm"),p=gPrice(r)||{};
+  if(!SK.concat(EX).some(([k])=>hasP(p,k))){say(m,"The admin has not set the prices for this egg sale yet.");return false}
+  const eggs=SK.some(([k])=>gQty(r,k)>0),ex=EX.some(([k])=>gQX(r,k)>0);
+  if(!eggs&&!ex){say(m,"Enter at least one quantity.");return false}
+  const snap={};SK.concat(EX).forEach(([k])=>{if(hasP(p,k))snap[k]=Number(p[k])});
+  const v={id:r.dataset.id,date:d,book:curBook,buyer:q(r,".gb").value.trim(),pay:r.dataset.pay||"Cash",p:snap};
+  SK.forEach(([k])=>v[k]=gQty(r,k));EX.forEach(([k])=>v[k]=gQX(r,k));if(v.empty===undefined)v.empty=0;
+  v.ep=rowPr(r,"empty");v.amt=rowAmt(r);
+  r.dataset.ep=String(v.ep);r.dataset.p=JSON.stringify(snap);setOp("sales",d+"|"+r.dataset.id,v);renderSSum();if(!isAdmin())lockG(r);return true;
 }
 $("grows").addEventListener("click",async e=>{
   const r=e.target.closest(".grow");if(!r||r.dataset.locked)return;const d=$("sld").value,key=d+"|"+r.dataset.id;
@@ -1606,16 +1693,18 @@ $("grows").addEventListener("click",async e=>{
   if(e.target.closest(".sv")){const m=q(r,".cm");if(!d)return say(m,"Enter a date first.");if(saveG(r,d)){gcalc();say(m,"Saved sale on "+d+".",1)}}
 });
 
-/* ---------- Supervisor daily account: previous balance, today's sale, amount paid, current balance ---------- */
+/* ---------- Supervisor daily account: previous balance, today's sale, amount paid, current balance (in Egg Sale 1) ---------- */
 const ACCT="Supervisor",acctRecs=()=>Object.values(DB.sales||{}).filter(x=>x&&x.acct&&x.date).sort((a,b)=>String(a.date).localeCompare(String(b.date)));
 function acctPrev(d){ /* auto = running balance of earlier days (an admin override on an earlier day restarts it); own override wins */
   const all=acctRecs(),own=all.find(x=>x.date===d),before=all.filter(x=>x.date<d);
   let b=0;before.forEach((x,i)=>{if(x.ov||(i===0&&Number(x.prev)))b=Number(x.prev||0);b+=Number(x.amt||0)-Number(x.paid||0)});
   const auto=Math.round(b*100)/100,ov=!!(own&&own.ov);return {auto,v:ov?Number(own.prev||0):auto,ov}}
-const acctQ=(k)=>Number(q($("gacct"),`.ak[data-k="${k}"]`).value||0);
-function acctPriceOf(){const c=$("gacct");try{return c.dataset.p?JSON.parse(c.dataset.p):curPrices()}catch(e){return curPrices()}}
-function acctSale(){const c=$("gacct");if(!c||!c.firstChild)return 0;const p=acctPriceOf(),ep=c.dataset.ep!==""&&c.dataset.ep!==undefined?Number(c.dataset.ep):epCur();
-  return Math.round(((p?SK.reduce((s,[k])=>s+acctQ(k)*Number(p[k]),0):0)+Number(q(c,".aemp").value||0)*ep)*100)/100}
+const acctQ=k=>{const c=$("gacct"),e=c&&c.firstChild?q(c,`.ak[data-k="${k}"]`):null;return e?Number(e.value||0):0};
+const acctX=k=>{const c=$("gacct"),e=c&&c.firstChild?q(c,`.ax[data-k="${k}"]`):null;return e?Number(e.value||0):0};
+function acctPriceOf(){const c=$("gacct");try{return c.dataset.p?JSON.parse(c.dataset.p):bookP()}catch(e){return bookP()}}
+function acPr(k){const c=$("gacct");if(k==="empty"&&c.dataset.ep!==""&&c.dataset.ep!==undefined)return Number(c.dataset.ep);const p=acctPriceOf()||{};return hasP(p,k)?Number(p[k]):0}
+function acctSale(){const c=$("gacct");if(!c||!c.firstChild)return 0;
+  return Math.round((SK.reduce((s,[k])=>s+acctQ(k)*acPr(k),0)+EX.reduce((s,[k])=>s+acctX(k)*acPr(k),0))*100)/100}
 function acctToday(){return acctSale()}
 function acctCalc(){const c=$("gacct");if(!c||!c.firstChild)return;const d=$("sld").value,pv=q(c,".aprev"),pr=pv.tagName==="INPUT"?(pv.value===""?acctPrev(d).auto:Number(pv.value)):acctPrev(d).v;
   const t=acctSale(),paid=Number(q(c,".apaid").value||0),bal=Math.round((pr+t-paid)*100)/100;
@@ -1624,27 +1713,30 @@ function renderAcct(){
   const c=$("gacct"),d=$("sld").value;if(!c||!d)return;
   const rec=(DB.sales||{})[d+"|acct"],pv=acctPrev(d),adm=isAdmin(),lock=!!rec&&!canMerch();
   c.dataset.p=rec&&rec.p?JSON.stringify(rec.p):"";c.dataset.ep=rec&&rec.ep!==undefined?rec.ep:"";
+  const p=acctPriceOf()||{},T=SK.filter(([k])=>hasP(p,k)||(rec&&Number(rec[k])>0)),X=EX.filter(([k])=>hasP(p,k)||(rec&&Number(rec[k])>0));
   c.innerHTML=`<div class="sc acard"><div class="shead"><b>👤 ${ACCT} – daily account</b><button class="pri sm sp asv"${lock?" hidden":""}>Save</button></div>
   <div class="arow"><div><label>Prev. balance</label>${adm?`<input class="aprev" type="number" step="0.01" inputmode="decimal" placeholder="${pv.auto}" value="${pv.v}">`:`<div class="ro aprev">${rup(pv.v)}</div>`}</div><div><label>Today sale</label><div class="ro atoday">–</div></div></div>
-  <label style="margin-top:6px">Eggs taken today (trays)</label>${g5("ak","0")}
-  <div class="erow er2"><label>Empty trays <span class="epl">${rup(rec&&rec.ep!==undefined?rec.ep:epCur())}</span></label><input class="aemp" type="number" min="0" step="1" inputmode="numeric" placeholder="0"></div>
+  <label style="margin-top:6px">Eggs taken today (trays)</label>${gGrid("ak",T,"0","1")}
+  ${X.length?`<label style="margin-top:6px">Extras taken today</label>`+gGrid("ax",X,"0","1",(k,l)=>l+" "+rup(acPr(k))):""}
   <div class="arow" style="margin-top:6px"><div><label>Amount paid</label><input class="apaid" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0"></div><div><label>Current balance</label><div class="ro abal">₹0</div></div></div>
   <div class="note" style="margin-top:4px">Current balance becomes tomorrow's prev. balance.${adm?" Admin: change Prev. balance to override it (clear it to go back to automatic).":""}</div><div class="msg am"></div></div>`;
-  if(rec){SK.forEach(([k])=>q(c,`.ak[data-k="${k}"]`).value=rec[k]||"");q(c,".aemp").value=rec.empty||"";q(c,".apaid").value=rec.paid||""}
+  if(rec){c.querySelectorAll(".ak,.ax").forEach(i=>i.value=rec[i.dataset.k]||"");q(c,".apaid").value=rec.paid||""}
   if(lock)c.querySelectorAll("input").forEach(i=>i.readOnly=true);
   acctCalc();gcalc()}
 const isOvTyped=()=>{const pv=q($("gacct"),".aprev");return pv.tagName==="INPUT"&&pv.value!==""&&Number(pv.value)!==acctPrev($("sld").value).auto};
 function saveAcct(){
   const c=$("gacct"),d=$("sld").value,m=q(c,".am");if(!d){say(m,"Enter a date first.");return false}
-  const p=acctPriceOf(),eggs=SK.some(([k])=>acctQ(k)>0),emp=Number(q(c,".aemp").value||0),paid=Number(q(c,".apaid").value||0);
-  if(eggs&&!p){say(m,"The admin has not set the prices yet.");return false}
+  const p=acctPriceOf()||{},eggs=SK.some(([k])=>acctQ(k)>0),ex=EX.some(([k])=>acctX(k)>0),paid=Number(q(c,".apaid").value||0);
+  if((eggs||ex)&&!SK.concat(EX).some(([k])=>hasP(p,k))){say(m,"The admin has not set the prices yet.");return false}
   if(paid<0){say(m,"Amount paid cannot be negative.");return false}
-  const key=d+"|acct",ex=(DB.sales||{})[key];
-  if(!eggs&&!emp&&!paid&&!ex&&!isOvTyped()){say(m,"Enter the eggs taken or the amount paid.");return false}
-  const ep=c.dataset.ep!==""&&c.dataset.ep!==undefined?Number(c.dataset.ep):epCur(),pr=acctPrev(d),pv=q(c,".aprev"),isOv=pv.tagName==="INPUT"?(pv.value!==""&&Number(pv.value)!==pr.auto):pr.ov,prevV=pv.tagName==="INPUT"?(pv.value===""?pr.auto:Number(pv.value)):pr.v;
-  const v={id:"acct",date:d,buyer:ACCT,acct:1,pay:"Credit",p:p||{},empty:emp,ep,paid,prev:prevV,ov:isOv?1:0};SK.forEach(([k])=>v[k]=acctQ(k));
-  v.amt=Math.round((SK.reduce((s,[k])=>s+v[k]*Number((p||{})[k]||0),0)+emp*ep)*100)/100;v.bal=Math.round((prevV+v.amt-paid)*100)/100;
-  setOp("sales",key,v);renderSSum();c.dataset.p=p?JSON.stringify(p):"";c.dataset.ep=String(ep);
+  const key=d+"|acct",ex0=(DB.sales||{})[key];
+  if(!eggs&&!ex&&!paid&&!ex0&&!isOvTyped()){say(m,"Enter the eggs taken or the amount paid.");return false}
+  const pr=acctPrev(d),pv=q(c,".aprev"),isOv=pv.tagName==="INPUT"?(pv.value!==""&&Number(pv.value)!==pr.auto):pr.ov,prevV=pv.tagName==="INPUT"?(pv.value===""?pr.auto:Number(pv.value)):pr.v;
+  const snap={};SK.concat(EX).forEach(([k])=>{if(hasP(p,k))snap[k]=Number(p[k])});
+  const v={id:"acct",date:d,buyer:ACCT,acct:1,pay:"Credit",p:snap,paid,prev:prevV,ov:isOv?1:0};
+  SK.forEach(([k])=>v[k]=acctQ(k));EX.forEach(([k])=>v[k]=acctX(k));if(v.empty===undefined)v.empty=0;v.ep=acPr("empty");
+  v.amt=acctSale();v.bal=Math.round((prevV+v.amt-paid)*100)/100;
+  setOp("sales",key,v);renderSSum();c.dataset.p=JSON.stringify(snap);c.dataset.ep=String(v.ep);
   say(m,"Saved. Current balance "+rup(v.bal)+".",1);if(!isAdmin())renderAcct();gcalc();setTimeout(()=>gaShow(false),1800);return true}
 document.addEventListener("input",e=>{if(e.target.closest&&e.target.closest("#gacct")){clr(q($("gacct"),".am"));gcalc()}});
 document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("#gacct .asv"))saveAcct()});
@@ -1653,8 +1745,8 @@ $("gatog").onclick=()=>gaShow($("gacct").hidden);
 gaShow(false); /* closed by default; it closes again each time Egg Sales is opened and after Save */
 $("gsaveall").onclick=()=>{
   const m=$("gmsg"),d=$("sld").value;if(!d)return say(m,"Enter a date first.");
-  let n=0,fail=false;document.querySelectorAll(".grow").forEach(r=>{if(r.dataset.locked)return;const has=SK.some(([k])=>gQty(r,k)>0)||gEmpty(r)>0||q(r,".gb").value.trim();if(!has)return;if(saveG(r,d))n++;else fail=true});
-  {const c=$("gacct");if(c&&c.firstChild&&!q(c,".asv").hidden&&(SK.some(([k])=>acctQ(k)>0)||Number(q(c,".aemp").value||0)||Number(q(c,".apaid").value||0))){if(saveAcct())n++;else fail=true}}
+  let n=0,fail=false;document.querySelectorAll(".grow").forEach(r=>{if(r.dataset.locked)return;const has=SK.some(([k])=>gQty(r,k)>0)||EX.some(([k])=>gQX(r,k)>0)||q(r,".gb").value.trim();if(!has)return;if(saveG(r,d))n++;else fail=true});
+  {const c=$("gacct");if(c&&c.firstChild&&!q(c,".asv").hidden&&(SK.some(([k])=>acctQ(k)>0)||EX.some(([k])=>acctX(k)>0)||Number(q(c,".apaid").value||0))){if(saveAcct())n++;else fail=true}}
   gcalc();if(fail)return say(m,"Some sales were not saved. See the message on each sale.");
   say(m,n?"Saved "+n+" sale"+(n===1?"":"s")+" on "+d+".":"Nothing to save.",!!n);
 };
@@ -1662,27 +1754,34 @@ $("gsaveall").onclick=()=>{
 
 /* ---------- 13. egg sales summary ---------- */
 SUM.s="m";
-$("pane-ssum").innerHTML=`${periodBar("ss")}
-<div class="wrap" id="sswrap"></div><p class="note">Read only. Quantities are trays. Empty trays are paper trays sold separately and are included in the amount. Amounts use the price each sale was saved with. Weekly, Monthly and Custom show each day; Quarterly and Yearly show each month.</p>`;
+let ssBook="";
+$("pane-ssum").innerHTML=`<div class="bkseg" id="ssbk" hidden></div>${periodBar("ss")}
+<div class="wrap" id="sswrap"></div><p class="note">Read only. Quantities are trays. Extras such as paper trays are sold separately and are included in the amount. Amounts use the price each sale was saved with. Weekly, Monthly and Custom show each day; Quarterly and Yearly show each month.</p>`;
 {const l=document.createElement("div");l.className="note lm";l.id="lm-ssum";$("pane-ssum").appendChild(l)}
 function renderSSum(){
   const P=perSetup("ss","s"),rows=P.rows,yr=P.mon;
-  const all=Object.values(DB.sales||{}).filter(r=>r&&r.date&&rows.some(x=>r.date.startsWith(x.pre)));
-  const agg=l=>{const a={good:0,doubles:0,small:0,dirty:0,damage:0,empty:0,amt:0,n:0};l.forEach(r=>{SK.forEach(([k])=>a[k]+=Number(r[k]||0));a.empty+=Number(r.empty||0);a.amt+=Number(r.amt||0);a.n++});a.tr=SK.reduce((s,[k])=>s+a[k],0);return a};
+  const okB=new Set(myBooks().map(b=>b.id));if(ssBook&&!okB.has(ssBook))ssBook="";
+  {const el=$("ssbk"),L=myBooks();el.hidden=L.length<2;el.innerHTML=L.length<2?"":'<button type="button" class="bkb'+(ssBook?"":" on")+'" data-sb="">All sellers</button>'+L.map(b=>`<button type="button" class="bkb${ssBook===b.id?" on":""}" data-sb="${bkEsc(b.id)}">${bkEsc(b.n||"Egg Sale")}</button>`).join("")}
+  const all=Object.values(DB.sales||{}).filter(r=>r&&r.date&&rows.some(x=>r.date.startsWith(x.pre))&&okB.has(bookOf(r))&&(!ssBook||bookOf(r)===ssBook));
+  const IT=SK.concat(EX),NC=IT.length;
+  const agg=l=>{const a={amt:0,n:0};IT.forEach(([k])=>a[k]=0);l.forEach(r=>{IT.forEach(([k])=>a[k]+=Number(r[k]||0));a.amt+=Number(r.amt||0);a.n++});a.tr=SK.reduce((s,[k])=>s+a[k],0);return a};
+  const esc=v=>String(v).replace(/&/g,"&amp;").replace(/</g,"&lt;");
   const c=(v,b)=>`<td${b?' class="bl"':""}>${v?N(v):"–"}</td>`;
-  let h=`<table class="st"><thead><tr><th class="d">${yr?"Month":"Date"}</th><th class="bl">Total trays</th><th class="bl">Amount</th>${SK.map(([k,l],i)=>`<th${i===0?' class="bl"':""}>${l}</th>`).join("")}<th>Empty trays</th></tr></thead><tbody>`;
+  let h=`<table class="st"><thead><tr><th class="d">${yr?"Month":"Date"}</th><th class="bl">Total trays</th><th class="bl">Amount</th>${IT.map(([k,l],i)=>`<th${i===0?' class="bl"':""}>${esc(itLab(k,l))}</th>`).join("")}</tr></thead><tbody>`;
   rows.forEach(r=>{const a=agg(all.filter(x=>x.date.startsWith(r.pre)));
-    h+=`<tr${!yr&&r.pre>today()?' class="fut"':""}><td class="d dt" data-d="${r.pre}"${r.pre===today()?' style="font-weight:600"':""}>${r.l}</td>${a.n?`<td class="bl"><b>${N(a.tr)}</b></td><td class="bl"><b>${a.amt?rup(a.amt):"–"}</b></td>`+SK.map(([k],i)=>c(a[k],i===0)).join("")+c(a.empty):'<td class="bl na">–</td><td class="bl na">–</td><td class="bl na">–</td><td class="na">–</td><td class="na">–</td><td class="na">–</td><td class="na">–</td><td class="na">–</td>'}</tr>`});
+    h+=`<tr${!yr&&r.pre>today()?' class="fut"':""}><td class="d dt" data-d="${r.pre}"${r.pre===today()?' style="font-weight:600"':""}>${r.l}</td>${a.n?`<td class="bl"><b>${N(a.tr)}</b></td><td class="bl"><b>${a.amt?rup(a.amt):"–"}</b></td>`+IT.map(([k],i)=>c(a[k],i===0)).join(""):'<td class="bl na">–</td><td class="bl na">–</td>'+IT.map((_,i)=>`<td class="${i===0?"bl ":""}na">–</td>`).join("")}</tr>`});
   const t=agg(all);
-  h+=`</tbody><tfoot><tr><td class="d">Total</td><td class="bl">${t.tr?N(t.tr):"–"}</td><td class="bl">${t.amt?rup(t.amt):"–"}</td>${SK.map(([k],i)=>c(t[k],i===0)).join("")}${c(t.empty)}</tr></tfoot></table>`;
+  h+=`</tbody><tfoot><tr><td class="d">Total</td><td class="bl">${t.tr?N(t.tr):"–"}</td><td class="bl">${t.amt?rup(t.amt):"–"}</td>${IT.map(([k],i)=>c(t[k],i===0)).join("")}</tr></tfoot></table>`;
   const by={};all.forEach(r=>{const nm=(r.buyer||"").trim()||"(no name)",k=nm.toLowerCase(),o=by[k]=by[k]||{n:nm,tr:0,amt:0};o.tr+=SK.reduce((s,[q])=>s+Number(r[q]||0),0);o.amt+=Number(r.amt||0)});
   const bl=Object.values(by).sort((a,b)=>b.amt-a.amt);
-  const esc=v=>String(v).replace(/&/g,"&amp;").replace(/</g,"&lt;");
   if(bl.length)h+=`<table class="st" style="margin-top:10px"><thead><tr><th class="d">Customer</th><th class="bl">Trays</th><th class="bl">Amount</th></tr></thead><tbody>${bl.map(o=>`<tr><td class="d">${esc(o.n)}</td><td class="bl">${N(o.tr)}</td><td class="bl">${o.amt?rup(o.amt):"–"}</td></tr>`).join("")}</tbody></table>`;
+  if(!ssBook&&myBooks().length>1){const sl=myBooks().map(b=>({n:b.n||"Egg Sale",a:agg(all.filter(r=>bookOf(r)===b.id))}));
+    h+=`<div class="hd" style="margin:12px 0 4px">By seller</div><table class="st"><thead><tr><th class="d">Seller</th><th class="bl">Trays</th><th class="bl">Amount</th></tr></thead><tbody>${sl.map(o=>`<tr><td class="d">${esc(o.n)}</td><td class="bl">${o.a.tr?N(o.a.tr):"–"}</td><td class="bl">${o.a.amt?rup(o.a.amt):"–"}</td></tr>`).join("")}</tbody></table>`}
   $("sswrap").innerHTML=h;updateLM();
 }
 const sShift=d=>{if(SUM.s==="y")anchor.setFullYear(anchor.getFullYear()+d);else if(SUM.s==="w")anchor.setDate(anchor.getDate()+7*d);else{anchor.setDate(1);anchor.setMonth(anchor.getMonth()+d)}renderSSum()};
 wirePeriod("ss","s",renderSSum);
+$("ssbk").addEventListener("click",e=>{const b=e.target.closest("[data-sb]");if(!b)return;ssBook=b.dataset.sb;renderSSum()});
 
 
 
@@ -1762,15 +1861,17 @@ $("archall").onclick=async()=>{
   }catch(e){say(m,e.message)}finally{$("archall").disabled=false}
 };
 const CAPS=[...LAYERS,"Chick","Grower"];
-const CFG=Object.fromEntries(CAPS.map(n=>[n,{c:100,b:5,s:5}]));
-const capRows=n=>CFG[n].s*4;
+const CFG=Object.fromEntries(CAPS.map(n=>[n,{c:100,b:5,s:5,l:4}]));
+const capRows=n=>CFG[n].s*CFG[n].l;
 const capRec=n=>(DB.cap&&DB.cap[n])||{};
-const capSt=n=>{const r=capRec(n),f=CFG[n],k=capRows(n),c=f.c,b=r.birds!==undefined&&r.birds!==""&&!isNaN(Number(r.birds))?Number(r.birds):f.b;
-  return{c,b,ov:Array.from({length:k},(_,i)=>{const v=r.layout&&r.layout[i];return v===undefined||v===null||v===""||Number(v)===b?null:Number(v)})}};
+const capDim=(r,f)=>{const g=(v,d)=>{v=Math.round(Number(v));return v>=1&&v<=30?v:d};return{s:g(r.s,f.s),l:g(r.l,f.l)}};
+const capSt=n=>{const r=capRec(n),f=CFG[n],dm=capDim(r,f),k=dm.s*dm.l,c=f.c,b=r.birds!==undefined&&r.birds!==""&&!isNaN(Number(r.birds))?Number(r.birds):f.b;
+  return{c,b,s:dm.s,l:dm.l,ov:Array.from({length:k},(_,i)=>{const v=r.layout&&r.layout[i];return v===undefined||v===null||v===""||Number(v)===b?null:Number(v)})}};
 const capEff=st=>st.ov.map(v=>v===null?st.b:v);
 const capTot=(n,st)=>{st=st||capSt(n);return capEff(st).reduce((a,v)=>a+st.c*v,0)};
 $("pane-cap").innerHTML=`<div class="sc"><div class="shead"><b>Shed layout</b><select id="capsel" aria-label="Shed layout" style="height:34px;margin-left:auto;font-size:14px">${CAPS.map(n=>`<option>${n}</option>`).join("")}</select></div>
 <div class="grid" style="margin-top:8px"><div><label>Cages per row</label><input id="capc" type="number" readonly disabled style="height:34px;background:#eef1f3;color:#333"></div><div><label>Default birds per cage</label><input id="capb" type="number" min="0" inputmode="numeric" style="height:34px"></div></div>
+<div class="grid" id="capdim" style="margin-top:8px"><div><label>Sections (M)</label><div class="stp"><button type="button" id="capms" aria-label="Remove one section M">−</button><b id="capmv"></b><button type="button" id="capmp" aria-label="Add one section M">+</button></div></div><div><label>Rows per section (L)</label><div class="stp"><button type="button" id="caplm" aria-label="Remove one row L from every section">−</button><b id="caplv"></b><button type="button" id="caplp" aria-label="Add one row L to every section">+</button></div></div></div>
 <div class="note" id="capnote"></div><div class="lysum" id="capsum"></div><div class="lygrid" id="capgrid"></div>
 <div style="display:flex;gap:8px;margin-top:8px"><button type="button" id="capreset" class="sm" style="flex:1">Reset to standard</button><button type="button" id="capsave" class="pri sm" style="flex:1">Save layout</button></div><div class="msg" id="capmsg"></div></div>
 <div class="box" style="margin-top:10px"><h4>Hens capacity, all sheds</h4><div class="note" style="margin:0 0 4px">Cages = cages per row. Birds = default birds per cage.</div><table class="st" id="captab"></table></div>`;
@@ -1782,14 +1883,15 @@ function capTable(){
     return `<tr><td>${n}</td><td>${st.ov.length}</td><td>${N(st.c)}</td><td>${st.b}</td><td><b>${N(t)}</b></td></tr>`}).join("")+`<tr class="tot"><td colspan="4">Total capacity</td><td><b>${N(tc)}</b>${tc!==td?`<small>default ${N(td)}</small>`:""}</td></tr>`;
 }
 function capDraw(full){
-  const n=$("capsel").value,f=CFG[n],st=capCur||(capCur=capSt(n)),k=st.ov.length,ro=!isAdmin(),eff=capEff(st);
+  const n=$("capsel").value,st=capCur||(capCur=capSt(n)),f={s:st.s},LL=st.l,k=st.ov.length,ro=!isAdmin(),eff=capEff(st);
+  $("capmv").textContent="M"+st.s;$("caplv").textContent="L"+LL;$("capdim").hidden=ro;
   if(full){$("capc").value=st.c;$("capb").value=st.b}
   $("capb").disabled=ro;
   const mx=Math.max(st.b+5,...st.ov.filter(v=>v!==null));
   const opts=v=>Array.from({length:mx+1},(_,i)=>`<option value="${i}"${i===v?" selected":""}>${i}</option>`).join("");
-  $("capgrid").style.gridTemplateColumns="repeat("+f.s+",minmax(0,1fr))";
-  $("capgrid").innerHTML=Array.from({length:f.s},(_,j)=>`<div class="lset"><b>M${j+1}</b>${[0,1,2,3].map(r=>{const i=j*4+r;return `<div class="lc"><small>L${r+1}</small><select class="lsel${st.ov[i]!==null?" ext":""}" data-i="${i}" aria-label="Birds per cage, section M${j+1} row L${r+1}" ${ro?"disabled":""}>${opts(eff[i])}</select><span class="lcap">${N(st.c*eff[i])}</span></div>`}).join("")}<div class="lsub"><small>Total</small><b>${N([0,1,2,3].reduce((t,r)=>t+st.c*eff[j*4+r],0))}</b></div></div>`).join("");
-  $("capnote").textContent=k+" rows in "+f.s+" sections (M1 to M"+f.s+") of 4 rows (L1 to L4)."+(ro?" Only the admin can change the layout.":" Cages per row are fixed for each shed. Change the default birds to recalculate every row, or change a single row to place extra birds there. Then press Save layout.");
+  $("capgrid").style.gridTemplateColumns="repeat("+f.s+",minmax(64px,1fr))";$("capgrid").style.overflowX="auto";
+  $("capgrid").innerHTML=Array.from({length:f.s},(_,j)=>`<div class="lset"><b>M${j+1}</b>${Array.from({length:LL},(_,r)=>r).map(r=>{const i=j*LL+r;return `<div class="lc"><small>L${r+1}</small><select class="lsel${st.ov[i]!==null?" ext":""}" data-i="${i}" aria-label="Birds per cage, section M${j+1} row L${r+1}" ${ro?"disabled":""}>${opts(eff[i])}</select><span class="lcap">${N(st.c*eff[i])}</span></div>`}).join("")}<div class="lsub"><small>Total</small><b>${N(Array.from({length:LL},(_,r)=>r).reduce((t,r)=>t+st.c*eff[j*LL+r],0))}</b></div></div>`).join("");
+  $("capnote").textContent=k+" rows in "+f.s+" sections (M1 to M"+f.s+") of "+LL+" rows each (L1 to L"+LL+"). Every section has the same rows."+(ro?" Only the admin can change the layout.":" Use the + and − buttons to add or remove sections (M) and rows (L). Cages per row are fixed for each shed. Change the default birds to recalculate every row, or change a single row to place extra birds there. Then press Save layout.");
   const cap=capTot(n,st),def=st.c*st.b*k,dif=cap-def;
   $("capsum").innerHTML="Total capacity of "+n+": <b>"+N(cap)+"</b> birds <small>("+N(st.c)+" cages x "+st.b+" birds x "+k+" rows = "+N(def)+(dif?", "+(dif>0?"+":"")+N(dif)+(dif>0?" extra":" less"):"")+")</small>";
   $("capsave").hidden=$("capreset").hidden=ro;capTable();
@@ -1797,9 +1899,19 @@ function capDraw(full){
 function renderCap(){capCur=null;capDraw(true)}
 $("capsel").onchange=()=>{capCur=null;clr($("capmsg"));capDraw(true)};
 $("capgrid").addEventListener("change",e=>{if(!e.target.classList.contains("lsel"))return;const v=Number(e.target.value);capCur.ov[Number(e.target.dataset.i)]=v===capCur.b?null:v;clr($("capmsg"));capDraw()});
+async function capResize(ds,dl){
+  const st=capCur,ns=st.s+ds,nl=st.l+dl;
+  if(ns<1||ns>30||nl<1||nl>30)return say($("capmsg"),"A shed needs 1 to 30 sections and 1 to 30 rows.");
+  const at=(j,r)=>j*st.l+r;let lost=0;
+  for(let j=0;j<st.s;j++)for(let r=0;r<st.l;r++)if((j>=ns||r>=nl)&&st.ov[at(j,r)]!==null)lost++;
+  if(lost&&!await askOK("Remove "+(ds<0?"M"+st.s:"L"+st.l)+"? "+lost+" row"+(lost>1?"s have":" has")+" a changed bird count that will be lost.","Remove"))return;
+  const ov=[];for(let j=0;j<ns;j++)for(let r=0;r<nl;r++)ov.push(j<st.s&&r<st.l?st.ov[at(j,r)]:null);
+  capCur={c:st.c,b:st.b,s:ns,l:nl,ov};clr($("capmsg"));capDraw();
+}
+$("capmp").onclick=()=>capResize(1,0);$("capms").onclick=()=>capResize(-1,0);$("caplp").onclick=()=>capResize(0,1);$("caplm").onclick=()=>capResize(0,-1);
 $("capb").addEventListener("input",()=>{const x=$("capb").value,v=Number(x);if(x!==""&&v>=0&&capCur){capCur.b=Math.round(v);clr($("capmsg"));capDraw()}});
-$("capreset").onclick=()=>{const n=$("capsel").value;capCur={c:CFG[n].c,b:CFG[n].b,ov:Array(capRows(n)).fill(null)};clr($("capmsg"));capDraw(true)};
-$("capsave").onclick=()=>{const n=$("capsel").value;if(!(capCur.b>=0))return say($("capmsg"),"Enter the default birds per cage.");setOp("cap",n,{shed:n,birds:capCur.b,layout:capCur.ov.slice()});say($("capmsg"),"Saved the "+n+" layout.",1);renderSCap();capTable()};
+$("capreset").onclick=()=>{const n=$("capsel").value;capCur={c:CFG[n].c,b:CFG[n].b,s:CFG[n].s,l:CFG[n].l,ov:Array(capRows(n)).fill(null)};clr($("capmsg"));capDraw(true)};
+$("capsave").onclick=()=>{const n=$("capsel").value;if(!(capCur.b>=0))return say($("capmsg"),"Enter the default birds per cage.");setOp("cap",n,{shed:n,birds:capCur.b,s:capCur.s,l:capCur.l,layout:capCur.ov.slice()});say($("capmsg"),"Saved the "+n+" layout.",1);renderSCap();capTable()};
 $("pane-scap").innerHTML=`<div class="top">${tile("Total occupancy (hens live today vs capacity)","sctot")}</div>
 <div class="box" style="margin-top:10px"><h4>Hens live vs shed capacity</h4><div class="note" style="margin:0 0 6px">Hens live comes from Batch details. Capacity comes from the Hens Capacity layout. Read only.</div><div id="scrows"></div></div>`;
 function renderSCap(){
@@ -1815,7 +1927,7 @@ const TB=[...document.querySelectorAll("#top button[data-p]")],PANES=["farm","ne
 const TITLES={};TB.forEach(b=>TITLES[b.dataset.p]=b.innerHTML);TITLES.nepa='<span class="ti" aria-hidden="true">🥚</span><span class="tl">Egg Rates · NEPA · NECC</span>';
 function showTop(p,noPush){
   setTimeout(()=>{curP=PANES.includes(p)?p:"home";if(!FULL)openData(curP)},0);
-  if((p==="users"||p==="gpay"||p==="earn"||p==="farm")&&!isAdmin())p="home";if(p==="mer"&&!canMerch())p="home";if(p==="ssum"&&!canSSum())p="home";
+  if((p==="users"||p==="gpay"||p==="earn"||p==="farm")&&!isAdmin())p="home";if(p==="mer"&&!canMerch())p="home";if(p==="ssum"&&!canSSum())p="home";if(p==="sales"&&!myBooks().length)p="home";
   const home=p==="home"||!PANES.includes(p);
   PANES.forEach(k=>$("pane-"+k).style.display=(!home&&k===p)?"":"none");
   $("top").style.display=home?"":"none";$("tabbar").hidden=home;
@@ -1823,7 +1935,7 @@ function showTop(p,noPush){
   styleTabs(TB,"data-p",home?"":p);if(home)$("qt").hidden=true;else buildQT(p);
   try{localStorage.setItem("svicTab",home?"home":p)}catch(e){}
   if(!noPush){try{if(!home){if(history.state&&history.state.tab)history.replaceState({tab:p},"");else history.pushState({tab:p},"")}}catch(e){}}
-  if(p==="sales")gaShow(false);
+  if(p==="sales"){gaShow(false);bookFix();if(shownBook!==curBook)renderSales();else drawBookTabs();bookTitle()}
   if(p==="mer"&&window.renderMer)renderMer();
   if(p==="addr"&&window.renderAddr)renderAddr();
   if(p==="veh"&&typeof toGrow==="function")document.querySelectorAll("#vrows .vt").forEach(t=>{if(t.offsetParent)toGrow(t)});
@@ -1841,7 +1953,7 @@ function buildQT(p){
   if(!L.includes(p)){q.hidden=true;return}
   const i=L.indexOf(p);
   q.innerHTML='<button type="button" class="qa" id="qprev" aria-label="Previous task">‹</button><div class="qs">'+L.map(k=>{const b=document.querySelector('#top [data-p="'+k+'"]'),ti=b.querySelector(".ti"),tl=b.querySelector(".tl");
-    return '<button type="button" class="qc'+(k===p?' on':'')+'" data-q="'+k+'" aria-label="'+((tl&&tl.dataset.s)||k)+'" title="'+((tl&&tl.dataset.s)||k)+'">'+(ti?ti.outerHTML:"")+'<span class="q1">'+((tl&&tl.dataset.s)||(tl&&tl.textContent)||k)+'</span></button>'}).join("")+'</div><button type="button" class="qa" id="qnext" aria-label="Next task">›</button>';
+    return '<button type="button" class="qc'+(k===p?' on':'')+'" data-q="'+k+'" aria-label="'+(k==="sales"?"Egg Sales":((tl&&tl.dataset.s)||k))+'" title="'+(k==="sales"?"Egg Sales":((tl&&tl.dataset.s)||k))+'">'+(ti?ti.outerHTML:"")+'<span class="q1">'+(k==="sales"?"Egg Sales":((tl&&tl.dataset.s)||(tl&&tl.textContent)||k))+'</span></button>'}).join("")+'</div><button type="button" class="qa" id="qnext" aria-label="Next task">›</button>';
   q.hidden=false;
   q.querySelectorAll(".qc").forEach(c=>c.onclick=()=>showTop(c.dataset.q));
   {const on=q.querySelector(".qc.on"),sc=q.querySelector(".qs");if(on&&sc&&sc.scrollWidth>sc.clientWidth)sc.scrollLeft=on.offsetLeft-sc.clientWidth/2+on.offsetWidth/2}
@@ -1850,7 +1962,7 @@ function buildQT(p){
 }
 addEventListener("popstate",()=>showTop("home",true));
 $("homebtn").onclick=()=>{try{if(history.state&&history.state.tab){history.back();return}}catch(e){}showTop("home")};
-TB.forEach(b=>b.onclick=()=>showTop(b.dataset.p));
+TB.forEach(b=>b.onclick=()=>{if(b.dataset.b)curBook=b.dataset.b;showTop(b.dataset.p)});
 /* ---------- Vaccine schedule (each farm uploads its own) ---------- */
 const vacD=x=>fmtD(x).replace(/ /g,"-").replace("Sept","Sep");
 function vacDate(){return (DB.vacc&&DB.vacc.plan&&DB.vacc.plan.date)||iso(new Date())}
@@ -1995,15 +2107,20 @@ function ffRefresh(it){it=it||{};FMAT.length=0;FADD.length=0;
   (it.m||[]).forEach(x=>FADD.push([x.k,x.n||"",Number(x.p)||0,x.flat?1:0]))}
 {const c=DB.feedf&&DB.feedf.cfg;ffRefresh(c&&c.items)}
 const FORD=["chick","dev","p1","p2","p3"],FSHED=[...LAYERS,"Grower","Chick"];
+const FORD0=[...FORD],FDEF0=JSON.parse(JSON.stringify(FDEF));
+/* the list of formulas (Chick, Developer, Phase 1 ... Phase n) is editable: it lives in the saved config as cfg.ph */
+function ffPhApply(list){Object.keys(FDEF).forEach(k=>delete FDEF[k]);FORD.length=0;
+  list.forEach(x=>{FORD.push(x.k);FDEF[x.k]={n:x.n,w:[x.w[0],x.w[1]==null?null:x.w[1]],q:(FDEF0[x.k]||{q:{}}).q}})}
+const ffPhDef=()=>FORD0.map(k=>({k,n:FDEF0[k].n,w:FDEF0[k].w}));
 const FASG=Object.fromEntries([...LAYERS.map(n=>[n,"p2"]),["Grower","dev"],["Chick","chick"]]);
 const ffAge=f=>{const w=FDEF[f].w;return w[1]?`${w[0]}–${w[1]} weeks`:`${w[0]}+ weeks`};
 let ffD=null,ffDirty=false,ffEdit=false;
-function ffLoad(){const c=DB.feedf&&DB.feedf.cfg,d={prices:{},q:{},asg:{...FASG},items:{g:[],p:[],m:[]},gone:Object.assign({},c&&c.gone)};
+function ffLoad(){const c=DB.feedf&&DB.feedf.cfg,d={prices:{},q:{},asg:{...FASG},items:{g:[],p:[],m:[]},gone:Object.assign({},c&&c.gone)};ffPhApply(c&&Array.isArray(c.ph)&&c.ph.length?c.ph:ffPhDef());
   if(c&&c.items)["g","p","m"].forEach(t=>d.items[t]=(c.items[t]||[]).map(x=>({...x})));
   ffRefresh(d.items);FMAT.concat(FADD).forEach(x=>d.prices[x[0]]=x[2]);FORD.forEach(f=>d.q[f]={...FDEF[f].q});
   if(c&&c.w)FORD.forEach(f=>{if(Array.isArray(c.w[f]))FDEF[f].w=[c.w[f][0],c.w[f][1]]});
   if(c){Object.assign(d.prices,c.prices||{});FORD.forEach(f=>Object.assign(d.q[f],(c.q||{})[f]||{}));Object.assign(d.asg,c.asg||{})}
-  FMAT.concat(FADD).forEach(x=>{FORD.forEach(f=>{if(d.q[f][x[0]]==null)d.q[f][x[0]]=0});if(d.prices[x[0]]==null)d.prices[x[0]]=0});return d}
+  FMAT.concat(FADD).forEach(x=>{FORD.forEach(f=>{if(d.q[f][x[0]]==null)d.q[f][x[0]]=0});if(d.prices[x[0]]==null)d.prices[x[0]]=0});Object.keys(d.asg).forEach(sh=>{if(d.asg[sh]&&!FDEF[d.asg[sh]])d.asg[sh]=""});return d}
 function ffCalc(f){const d=ffD;let cum=0,mk=0,mc=0,ak=0,ac=0;const rows=FMAT.map(m=>{const q=Number(d.q[f][m[0]])||0,pr=Number(d.prices[m[0]])||0;cum+=q;mk+=q;mc+=q*pr;return {k:m[0],n:m[1],q,cum,cost:q*pr}});
   const adds=FADD.map(a=>{const q=Number(d.q[f][a[0]])||0,pr=Number(d.prices[a[0]])||0,cost=a[3]?(q>0?pr:0):q*pr;ak+=q;ac+=cost;return {k:a[0],n:a[1],q,cost}});
   const kg=mk+ak,cost=mc+ac;return {rows,adds,mk,kg,cost,per:kg?cost/kg:0}}
@@ -2047,7 +2164,7 @@ function ffHistHtml(){
   if(all.length&&!hs.length)return h+'<div class="note">No price or formula changes were saved in this period. Use the arrows or pick another period.</div>';
   if(!hs.length)return h+'<div class="note">No history yet. A new entry is recorded every time you tap <b>Save prices &amp; formulas</b> with a change. Tap below to record today\'s saved prices as the starting point.</div><button type="button" class="big pri" id="ffhbase" style="width:100%">📌 Record current prices now</button><div class="msg" id="ffhmsg"></div>';
   let series=[],unit="₹",title="";
-  if(ffHv==="formula"){title="Feed cost per kg, by formula";series=FORD.map((f,i)=>({n:ffNm(f).replace("Developer","Grower"),c:FFCOL[i],v:hs.map(x=>x.costs&&x.costs[f]?x.costs[f].per:null)}))}
+  if(ffHv==="formula"){title="Feed cost per kg, by formula";series=FORD.map((f,i)=>({n:ffNm(f).replace("Developer","Grower"),c:FFCOL[i%8],v:hs.map(x=>x.costs&&x.costs[f]?x.costs[f].per:null)}))}
   else if(ffHv==="batch"){title="Feed cost per kg, by batch (formula the batch was on)";series=FSHED.map((sh,i)=>({n:sh.replace("Layer ","L"),c:FFCOL[i%8],v:hs.map(x=>{const f=x.asg&&x.asg[sh];return f&&x.costs&&x.costs[f]?x.costs[f].per:null})}))}
   else{const mats=FMAT.concat(FADD);title="Price per kg of one material";series=[{n:(mats.find(m=>m[0]===ffHm)||mats[0])[1],c:FFCOL[0],v:hs.map(x=>x.prices&&x.prices[ffHm]!=null?x.prices[ffHm]:null)}];
     h+=`<select id="ffhm" style="width:100%;height:36px;margin:6px 0">${mats.map(m=>`<option value="${m[0]}"${m[0]===ffHm?" selected":""}>${m[1]}</option>`).join("")}</select>`}
@@ -2075,8 +2192,10 @@ function renderFF(){
   const seg=L=>'<div class="ffseg">'+L.map(t=>`<span data-ft="${t[0]}" class="${t[0]===ffTab?"on":""}">${t[1]}</span>`).join("")+'</div>';
   let h=seg(tabs1)+seg(tabs2);
   if(ffTab==="sum"){
+    h+=edbar("Formulas");
     h+=adm?'<div class="ffq"><div data-ft="price">₹ Prices per kg</div><div data-ft="shed">Shed → formula</div></div><div class="ffq" style="margin-top:0"><div data-ft="hist" style="grid-column:1/-1">📈 Price &amp; cost history</div></div>':'<div class="ffq"><div data-ft="shed" style="grid-column:1/-1">Shed → formula</div></div>';
     FORD.forEach(f=>{h+=`<div class="ffsc" data-ft="${f}"><div class="h"><div><b>${FDEF[f].n}</b><i>${ffAge(f)}</i></div><u>›</u></div><div class="u" data-t="${f}|use"></div><div class="g"><div>Batch<b data-t="${f}|kg"></b></div>${adm?`<div>Cost<b data-t="${f}|cost"></b></div><div>Per kg<b data-t="${f}|per"></b></div>`:""}</div></div>`});
+    if(ed)h+='<button type="button" class="ffadd" data-addph="1">+ Add phase</button>';
     h+='<div class="note">Tap a formula to open its table. ✓ means the shed\'s age fits the formula, ⚠ means it does not.</div>';
   }else if(ffTab==="price"){
     h+=edbar("Materials")+(ed?'<div class="note" style="margin:0 0 6px">Every farm buys different feed. Add your own <b>grains</b>, <b>proteins</b> and <b>medicines</b> here with their price. They then appear in each formula.</div>':'');
@@ -2091,7 +2210,7 @@ function renderFF(){
       h+=`<div class="sh"><b>${sh}</b><span>${a?`Wk ${a.w} · Day ${a.d}`:"No batch"}${f&&a?(ok?' <span class="ok">✓</span>':`<small>Age is outside ${ffAge(f).split(" · ")[0]}</small>`):""}${f&&adm?`<small class="pk" data-t="${f}|per"></small>`:""}</span>${ed?`<select data-asg="${sh}">${opt(f)}</select>`:`<b>${f?ffNm(f):"–"}</b>`}</div>`})
   }else{
     const f=ffTab;
-    h+=`<div class="ffh"><h4>${FDEF[f].n}</h4>${ed?`<span class="ffage">Age: week <input class="fw" type="number" min="0" inputmode="numeric" data-w="${f}|0" value="${FDEF[f].w[0]}"> to <input class="fw" type="number" min="0" inputmode="numeric" data-w="${f}|1" value="${FDEF[f].w[1]==null?"":FDEF[f].w[1]}" placeholder="no end"></span>`:`<span class="ffage">Age: ${ffAge(f)}</span>`}<div class="ffuse" data-t="${f}|use"></div></div>${edbar("Materials")}<table><tr><th style="text-align:left">Material</th><th class="a">Amount</th><th class="b">Actual kg</th>${adm?"<th>Cost ₹</th>":""}</tr>`+
+    h+=`<div class="ffh"><h4>${FDEF[f].n}</h4>${ed?`<span class="ffage">Age: week <input class="fw" type="number" min="0" inputmode="numeric" data-w="${f}|0" value="${FDEF[f].w[0]}"> to <input class="fw" type="number" min="0" inputmode="numeric" data-w="${f}|1" value="${FDEF[f].w[1]==null?"":FDEF[f].w[1]}" placeholder="no end"></span>`:`<span class="ffage">Age: ${ffAge(f)}</span>`}<div class="ffuse" data-t="${f}|use"></div>${ed?`<div class="phed"><label>Formula name</label><input type="text" data-phn="${f}" aria-label="Formula name" value="${ffNm(f).replace(/"/g,"&quot;")}"><button type="button" class="ffrm" data-rmph="${f}">✕ Remove this formula</button></div>`:""}</div>${edbar("Materials")}<table><tr><th style="text-align:left">Material</th><th class="a">Amount</th><th class="b">Actual kg</th>${adm?"<th>Cost ₹</th>":""}</tr>`+
       (()=>{const row=(m,ca)=>`<tr><td>${m[1]||"(unnamed)"}</td><td${ca?` data-t="${f}|ca|${m[0]}"`:""}></td><td><input class="fq" type="number" step="any" min="0" inputmode="decimal" data-f="${f}" data-k="${m[0]}" value="${ffD.q[f][m[0]]}"${ed?"":" readonly"}></td>${adm?`<td data-t="${f}|cc|${m[0]}"></td>`:""}</tr>`;
         let o="";FSEC.forEach(sc=>{const t=sc[0],list=t==="m"?FADD:FMAT.filter(m=>m[3]===t);o+=`<tr class="sec"><td colspan="${adm?4:3}">${sc[1]}${t==="m"?" (per batch)":""}</td></tr>`+(list.length?list.map(m=>row(m,t!=="m")).join(""):`<tr><td colspan="${adm?4:3}" class="ffnone">${adm?"None yet. Add them in the Prices tab.":"None yet."}</td></tr>`)});return o})()+
       `</table><div class="ffs"><div>Materials<b data-t="${f}|m"></b></div><div>Batch total<b data-t="${f}|kg2"></b></div>${adm?`<div>Batch cost<b data-t="${f}|cost"></b></div><div>Cost per kg<b data-t="${f}|per"></b></div>`:""}</div><div class="ffb"><button type="button" data-img="${f}">📤 Share image</button></div>`;
@@ -2100,16 +2219,28 @@ function renderFF(){
   $("ffroot").innerHTML=h;ffUpdateCard();
   if(adm&&ffTab==="hist"&&$("fhp")){periodState("fh","fh");$("fhlbl").textContent=range(SUM.fh,anchor).lbl;wirePeriod("fh","fh",renderFF)}
   if(!el.dataset.w){el.dataset.w=1;
-    el.addEventListener("input",e=>{const t=e.target;if(t.dataset.w){const [f,i]=t.dataset.w.split("|");FDEF[f].w[+i]=t.value===""?(i==="1"?null:0):Number(t.value);ffDirty=true;return}if(t.dataset.nk){const it=ffD.items;["g","p","m"].forEach(k=>it[k].forEach(x=>{if(x.k===t.dataset.nk)x.n=t.value}));ffRefresh(ffD.items);ffDirty=true;return}if(t.dataset.pk){ffD.prices[t.dataset.pk]=t.value===""?"":Number(t.value);ffDirty=true;ffUpdateCard()}else if(t.dataset.f){ffD.q[t.dataset.f][t.dataset.k]=t.value===""?"":Number(t.value);ffDirty=true;ffUpdateCard()}});
+    el.addEventListener("input",e=>{const t=e.target;if(t.dataset.phn){FDEF[t.dataset.phn].n=t.value.trim()+" Feed Formula";ffDirty=true;return}if(t.dataset.w){const [f,i]=t.dataset.w.split("|");FDEF[f].w[+i]=t.value===""?(i==="1"?null:0):Number(t.value);ffDirty=true;return}if(t.dataset.nk){const it=ffD.items;["g","p","m"].forEach(k=>it[k].forEach(x=>{if(x.k===t.dataset.nk)x.n=t.value}));ffRefresh(ffD.items);ffDirty=true;return}if(t.dataset.pk){ffD.prices[t.dataset.pk]=t.value===""?"":Number(t.value);ffDirty=true;ffUpdateCard()}else if(t.dataset.f){ffD.q[t.dataset.f][t.dataset.k]=t.value===""?"":Number(t.value);ffDirty=true;ffUpdateCard()}});
     el.addEventListener("change",e=>{const t=e.target;if(t.dataset.flat){ffD.items.m.forEach(x=>{if(x.k===t.dataset.flat)x.flat=t.checked?1:0});ffRefresh(ffD.items);ffDirty=true;ffUpdateCard();return}if(t.id==="ffhm"){ffHm=t.value;renderFF();return}if(t.dataset.asg){ffD.asg[t.dataset.asg]=t.value;ffDirty=true;renderFF()}});
-    el.addEventListener("click",async e=>{{const ea=e.target.closest("[data-edact]");if(ea&&isAdmin()){const act=ea.dataset.edact;if(act==="edit"){ffEdit=true;renderFF()}else if(act==="save")ffSave();else if(act==="cancel"){if(ffDirty&&!await askOK("Throw away your changes?","Discard"))return;ffD=ffLoad();ffDirty=false;ffEdit=false;renderFF()}return}}{const mvb=e.target.closest("[data-mv]");if(mvb&&isAdmin()){const [dir,k]=mvb.dataset.mv.split(":");for(const ty of ["g","p","m"]){const a=ffD.items[ty],i=a.findIndex(x=>x.k===k);if(i<0)continue;const j=dir==="up"?i-1:i+1;if(j>=0&&j<a.length){[a[i],a[j]]=[a[j],a[i]];ffRefresh(ffD.items);ffDirty=true;renderFF()}break}if(mvb)return}}const t=e.target,ft=t.closest("[data-ft]");if(ft){ffTab=ft.dataset.ft;renderFF();window.scrollTo(0,0);return}if(t.dataset.hv){ffHv=t.dataset.hv;renderFF();return}if(t.id==="ffhbase"){const sn=ffSnap();setOp("feedf",sn.key,sn.rec);renderFF();return}if(t.dataset.img)ffShare(t.dataset.img);if(t.id==="ffsave")ffSave();
+    el.addEventListener("click",async e=>{{const ea=e.target.closest("[data-edact]");if(ea&&isAdmin()){const act=ea.dataset.edact;if(act==="edit"){ffEdit=true;renderFF()}else if(act==="save")ffSave();else if(act==="cancel"){if(ffDirty&&!await askOK("Throw away your changes?","Discard"))return;ffD=ffLoad();ffDirty=false;ffEdit=false;renderFF()}return}}{const ap=e.target.closest("[data-addph]"),rp=e.target.closest("[data-rmph]");if(ap&&isAdmin()){ffPhAdd();return}if(rp&&isAdmin()){await ffPhRm(rp.dataset.rmph);return}}{const mvb=e.target.closest("[data-mv]");if(mvb&&isAdmin()){const [dir,k]=mvb.dataset.mv.split(":");for(const ty of ["g","p","m"]){const a=ffD.items[ty],i=a.findIndex(x=>x.k===k);if(i<0)continue;const j=dir==="up"?i-1:i+1;if(j>=0&&j<a.length){[a[i],a[j]]=[a[j],a[i]];ffRefresh(ffD.items);ffDirty=true;renderFF()}break}if(mvb)return}}const t=e.target,ft=t.closest("[data-ft]");if(ft){ffTab=ft.dataset.ft;renderFF();window.scrollTo(0,0);return}if(t.dataset.hv){ffHv=t.dataset.hv;renderFF();return}if(t.id==="ffhbase"){const sn=ffSnap();setOp("feedf",sn.key,sn.rec);renderFF();return}if(t.dataset.img)ffShare(t.dataset.img);if(t.id==="ffsave")ffSave();
       if(t.dataset.add&&isAdmin()){const ty=t.dataset.add,k=ty+Date.now().toString(36)+Math.random().toString(36).slice(2,4);ffD.items[ty].push({k,n:"",p:0});ffD.prices[k]=0;FORD.forEach(f=>ffD.q[f][k]=0);ffRefresh(ffD.items);ffDirty=true;renderFF();const ins=document.querySelectorAll(`#pane-ffm [data-nk="${k}"]`);if(ins[0])ins[0].focus();return}
       if(t.dataset.rm&&isAdmin()){const k=t.dataset.rm;{const nm0=(FMAT.concat(FADD).find(x=>x[0]===k)||[])[1]||"this item",used=FORD.filter(f=>Number(ffD.q[f][k])>0).length;if(!await askOK("Remove "+nm0+"?"+(used?" It is used in "+used+" formula"+(used>1?"s":"")+" and will be taken out of them.":""),"Remove"))return;ffD.gone[k]=nm0}["g","p","m"].forEach(ty=>{ffD.items[ty]=ffD.items[ty].filter(x=>x.k!==k)});delete ffD.prices[k];FORD.forEach(f=>delete ffD.q[f][k]);ffRefresh(ffD.items);ffDirty=true;renderFF()}})}
 }
 function ffFail(m,t){say(m,t);if(m&&m.scrollIntoView)m.scrollIntoView({block:"center",behavior:"smooth"})}
+function ffPhAdd(){
+  const last=FORD[FORD.length-1],lw=last?FDEF[last].w:[0,null];let n=0;
+  FORD.forEach(f=>{const m=/^Phase (\d+)/.exec(ffNm(f));if(m)n=Math.max(n,+m[1])});
+  const k="f"+Date.now().toString(36),from=((lw[1]==null?lw[0]:lw[1])||0)+1;
+  if(last&&FDEF[last].w[1]==null)FDEF[last].w[1]=from-1;
+  FORD.push(k);FDEF[k]={n:"Phase "+(n+1)+" Feed Formula",w:[from,null],q:{}};
+  ffD.q[k]={};FMAT.concat(FADD).forEach(x=>ffD.q[k][x[0]]=0);ffDirty=true;ffTab=k;renderFF()}
+async function ffPhRm(k){
+  if(FORD.length<2)return say($("ffmsg"),"Keep at least one formula.");
+  const use=FSHED.filter(x=>ffD.asg[x]===k);
+  if(!await askOK("Remove "+ffNm(k)+"?"+(use.length?" "+use.join(", ")+" use it and will have no formula.":" Its amounts are deleted."),"Remove"))return;
+  FORD.splice(FORD.indexOf(k),1);delete FDEF[k];delete ffD.q[k];FSHED.forEach(x=>{if(ffD.asg[x]===k)ffD.asg[x]=""});ffDirty=true;ffTab="sum";renderFF()}
 function ffSave(){const m=$("ffmsg");let bad=false;Object.values(ffD.prices).forEach(v=>{if(v===""||Number(v)<0)bad=true});FORD.forEach(f=>Object.values(ffD.q[f]).forEach(v=>{if(v===""||Number(v)<0)bad=true}));
-  if(bad)return ffFail(m,"Every price and quantity must be a number, 0 or more.");if(FMAT.concat(FADD).some(x=>!String(x[1]).trim()))return ffFail(m,"Give every item a name (or remove the empty one).");
-  setOp("feedf","cfg",{prices:ffD.prices,q:ffD.q,asg:ffD.asg,items:ffD.items,gone:ffD.gone,w:Object.fromEntries(FORD.map(f=>[f,FDEF[f].w]))});ffDirty=false;
+  if(bad)return ffFail(m,"Every price and quantity must be a number, 0 or more.");if(FORD.some(f=>!ffNm(f).trim()))return ffFail(m,"Give every formula a name.");if(FORD.some(f=>{const w=FDEF[f].w;return !(w[0]>=0)||(w[1]!=null&&w[1]<w[0])}))return ffFail(m,"Check the ages: the first week must be 0 or more and the last week cannot be before it.");if(FMAT.concat(FADD).some(x=>!String(x[1]).trim()))return ffFail(m,"Give every item a name (or remove the empty one).");
+  setOp("feedf","cfg",{prices:ffD.prices,q:ffD.q,asg:ffD.asg,items:ffD.items,gone:ffD.gone,ph:FORD.map(k=>({k,n:FDEF[k].n,w:FDEF[k].w})),w:Object.fromEntries(FORD.map(f=>[f,FDEF[f].w]))});ffDirty=false;
   const sn=ffSnap(),last=ffHist().pop(),sig=x=>JSON.stringify([x.prices,x.q,x.asg]),changed=!last||sig(last)!==sig(sn);
   if(changed)setOp("feedf",sn.key,sn.rec);
   ffEdit=false;renderFF();say($("ffmsg"),"Saved. Costs are recalculated with these prices."+(changed?" Price history updated.":" (No change from the last history entry.)"),1)}
@@ -2488,7 +2619,7 @@ async function nklAuto(manual){
 initNepa();
 function hdrDate(){const n=new Date();$("hday").textContent=n.toLocaleDateString("en-GB",{weekday:"long"});$("hdt").textContent=n.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}
 hdrDate();setInterval(hdrDate,60000);
-function renderAll(){applyFarm();setTimeout(updateLM,0);if(window.renderAddr&&$("pane-addr").style.display!=="none")renderAddr();renderBatches();renderDispatch();renderStock();renderESum();renderFeed();renderFSum();renderLeave();renderMaint();renderVeh();renderVSum();renderSales();renderQR();renderCap();renderSCap();renderSSum();renderDSum();if(window.billSync)billSync();renderVac();renderFF();renderEarn();renderEOD();renderMSum();renderNepa()}
+function renderAll(){applyFarm();itemsRefresh();syncBookTiles();setTimeout(updateLM,0);if(window.renderAddr&&$("pane-addr").style.display!=="none")renderAddr();renderBatches();renderDispatch();renderStock();renderESum();renderFeed();renderFSum();renderLeave();renderMaint();renderVeh();renderVSum();renderSales();renderQR();renderCap();renderSCap();renderSSum();renderDSum();if(window.billSync)billSync();renderVac();renderFF();renderEarn();renderEOD();renderMSum();renderNepa()}
 DATE_IDS.forEach(id=>$(id).value=today());anchor=new Date();
 renderAll();
 try{if(localStorage.getItem("svicLSum")==="1")$("ltog").click()}catch(e){}
