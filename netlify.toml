@@ -4,3 +4,7 @@
 
 [build.environment]
   SECRETS_SCAN_OMIT_KEYS = "GITHUB_BRANCH,GITHUB_REPO"
+
+# Save the NEPA and NECC egg rates twice a day: 4:00 pm and 6:00 pm India time (10:30 and 12:30 UTC)
+[functions."rates-cron"]
+  schedule = "30 10,12 * * *"

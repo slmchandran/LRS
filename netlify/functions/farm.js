@@ -741,6 +741,37 @@ async function adminAction(b, by) {
   return { ok: true };
 }
 
+/* ---- scheduled job (see netlify.toml): save the NEPA and NECC (Namakkal) rates without anyone opening the app.
+   NEPA lists only today's rate and replaces it each day, so a day nobody checks would be lost for good. ---- */
+const istDay = () => new Date(Date.now() + 19800000).toISOString().slice(0, 10);
+async function cronRates() {
+  const t = istDay(), me = { name: "auto-rates", role: "admin" };
+  const [np, nk] = await Promise.all([nepaFetch().catch((e) => ({ error: String(e.message || e) })), nklFetch().catch((e) => ({ error: String(e.message || e) }))]);
+  const want = {};
+  if (np && np.rate) { const m = np.rates && Object.keys(np.rates).length ? np.rates : { [t]: np.rate }; Object.entries(m).forEach(([d, v]) => { if (d <= t && Number(v) > 0) (want[d] = want[d] || {}).nepa = Number(v); }); }
+  if (nk && nk.rates) Object.entries(nk.rates).forEach(([d, v]) => { if (d <= t && Number(v) > 0) (want[d] = want[d] || {}).nkl = Number(v); });
+  const dates = Object.keys(want).sort().slice(-40);
+  const out = { day: t, nepa: np && np.rate ? np.rate : (np && np.error) || "none", nkl: nk && nk.rates ? nk.rates[t] === undefined ? "not listed" : nk.rates[t] : (nk && nk.error) || "none", saved: [] };
+  if (!dates.length) return out;
+  const months = [...new Set(dates.map((d) => d.slice(0, 7)))];
+  let have = {};
+  if ((await layoutVer()) === 2) { /* read the month files directly, so an old record is never overwritten even if the index does not list the month yet */
+    for (const m of months) Object.assign(have, (await readFile(colFile("rates", m), () => ({}))).data);
+  } else have = (await readFarm(months, ["rates"])).rates || {};
+  for (const d of dates) {
+    const old = have[d] || {}, w = want[d], nv = { ...old, date: d };
+    let ch = false;
+    if (w.nepa !== undefined && old.nepaSrc !== "manual" && old.nepa !== w.nepa) { nv.nepa = w.nepa; nv.nepaSrc = "auto"; ch = true; }
+    if (w.nkl !== undefined && old.nklSrc !== "manual" && old.nkl !== w.nkl) { nv.nkl = w.nkl; nv.nklSrc = "auto"; ch = true; }
+    if (!ch) continue;
+    const b = { action: "set", col: "rates", key: d, value: nv };
+    if (await migrated()) await writeOp(b, me);
+    else await change("data/farm.json", () => ({}), (x) => { COLS.forEach((c) => (x[c] = x[c] || {})); return apply(x, b, me.name) + ` [by ${me.name}]`; });
+    out.saved.push(d);
+  }
+  return out;
+}
+exports.cronRates = cronRates;
 exports.handler = async (event) => {
   try {
     const body = event.httpMethod === "POST" ? JSON.parse(event.body || "{}") : {};

@@ -28,3 +28,8 @@ The app opens **Farm Setup** automatically:
 - Egg Rates (NEPA / NECC) is always on.
 - Feed formulas, ingredient prices and recipes are **sample defaults** – edit them to your farm.
 - Internal browser-storage keys start with `svic…`; they are invisible to users and harmless.
+
+
+## Egg rates (NEPA and NECC) are saved every day
+
+The server reads both rate sites at 4:00 pm and 6:00 pm India time (a Netlify scheduled function, `rates-cron`, set in `netlify.toml`) and saves each day's rate in your data repo, so no day is lost even if nobody opens the app. NEPA shows only today's rate, so the history builds up from the day this is deployed. Rates you type by hand are never overwritten. Check it in Netlify: Functions, then `rates-cron`, then its logs. Open Egg Rates in the app to review the history by week, month, quarter or year.
