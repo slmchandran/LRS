@@ -57,7 +57,7 @@ button.on{background:#e3f1e9;border-color:var(--g);color:var(--g);font-weight:60
 #dlbs button{height:36px;padding:0 11px;font-size:13px;font-weight:600}#dlbs button.on{background:var(--g);color:#fff}
 .top3 .dbox input{font-size:12px;padding:4px 2px}.top3 .dbox .ar{padding:0 6px}.top3{grid-template-columns:1.5fr 1fr .9fr}
 .ar{width:26px;height:36px;padding:0;flex:none;font-size:20px;line-height:1}
-.sc{border:1px solid var(--bd);border-radius:8px;padding:6px 8px;margin-bottom:6px;background:var(--sc)}
+.sc{border:2px solid #c5d6cc;border:2px solid color-mix(in srgb,var(--g) 30%,#fff);border-radius:12px;padding:8px 10px;margin-bottom:12px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.08)}
 .shead{display:flex;align-items:center;gap:6px}.shead>b{font-size:14px;white-space:nowrap}
 .wk{font-size:11px;color:var(--mut);white-space:nowrap}
 .shead .sp{margin-left:auto}.grow .shead{flex-wrap:wrap;row-gap:6px}.grow .gb{flex:1 1 90px!important}.pay{display:inline-flex;border:1px solid var(--bd,#cfd6dc);border-radius:8px;overflow:hidden;flex:none}.pay .pb{border:0;border-radius:0;background:#fff;color:#4a5560;height:30px;padding:0 9px;font-size:12.5px;font-weight:600;min-height:0;box-shadow:none}.pay .pb.on{background:var(--g);color:#fff}.pay .pb:disabled{opacity:.85}
@@ -253,7 +253,7 @@ input[type=date]{font-weight:600}
 .bl-spin{width:34px;height:34px;border:4px solid #555;border-top-color:#ffd23f;border-radius:50%;animation:blsp 1s linear infinite}
 @keyframes blsp{to{transform:rotate(360deg)}}
 @page{size:A5 portrait;margin:6mm}
-@media print{#bl .bl-bar,#bl .bl-toast,#bl .bl-cover,#bl .bl-perf,#bl .bl-modal,#bl .bl-scan,.bl-scan,#bl .bl-scanbtn{display:none!important}
+@media print{#bl .bl-steps,#bl .bl-bar,#bl .bl-toast,#bl .bl-cover,#bl .bl-perf,#bl .bl-modal,#bl .bl-scan,.bl-scan,#bl .bl-scanbtn{display:none!important}
 #bl .bl-book{width:128mm;padding:0}
 #bl .bl-stack{margin:0}
 #bl .bl-stack:before,#bl .bl-stack:after{display:none}
@@ -388,11 +388,15 @@ input::placeholder,textarea::placeholder{color:#a7bdf0!important;font-weight:400
 input[readonly]:not([type=checkbox]):not([type=radio]):not([type=button]):not([type=file]),input:disabled:not([type=checkbox]):not([type=radio]):not([type=button]):not([type=file]),select:disabled,textarea[readonly]{color:#111!important}
 .ro,.ro *{color:#111!important}
 input[readonly]::placeholder{color:#555!important}.gamt,.gamt *{color:#111!important}
-.seg.vdir{display:flex;width:100%;margin-bottom:8px}.seg.vdir button{flex:1 1 0;width:50%;height:44px;font-size:15px;font-weight:700;white-space:nowrap}.seg.vdir button.on{color:#fff}.seg.vdir button[data-v=in].on{background:var(--g)}.seg.vdir button[data-v=out].on{background:#c85f00}
+.seg.vdir{display:flex;width:100%;margin-bottom:8px}.seg.vdir button{flex:1 1 0;width:50%;height:44px;font-size:15px;font-weight:700;white-space:nowrap}.seg.vdir button.on{color:#fff}.seg.vdir button[data-v=in].on{background:var(--g)}.seg.vdir button[data-v=out].on{background:#c85f00}.seg.vdir{border:0;overflow:visible;gap:10px}.seg.vdir button+button{border-left:0}.seg.vdir button{border:2px solid;border-radius:12px!important;background:#fff;gap:8px;display:flex;align-items:center;justify-content:center}.seg.vdir button[data-v=in]{border-color:var(--g);color:var(--g)}.seg.vdir button[data-v=out]{border-color:#c2570a;color:#a24508}.seg.vdir .vdar{width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:18px;line-height:1;font-weight:700;color:#fff}.seg.vdir button[data-v=in] .vdar{background:var(--g)}.seg.vdir button[data-v=out] .vdar{background:#c2570a}.seg.vdir button.on{color:#fff}.seg.vdir button.on .vdar{background:#fff}.seg.vdir button[data-v=in].on{background:var(--g)}.seg.vdir button[data-v=out].on{background:#c2570a}.seg.vdir button[data-v=in].on .vdar{color:var(--g)}.seg.vdir button[data-v=out].on .vdar{color:#c2570a}
 .ffpsec{margin:12px 0 4px;font-weight:800;color:#1f3b2d;font-size:15px}.ffp .fnm{width:100%;min-width:0;height:40px;box-sizing:border-box;font-size:14px}.ffrm{width:40px;height:40px;border-radius:50%;border:1px solid #d9b3b0;background:#fff;color:#b3261e;font-weight:700;padding:0;min-height:0}.ffsub td{font-size:12.5px;color:#556;padding:0 4px 6px}.ffnone{color:#889;text-align:center;font-size:13px;padding:8px}.phed{margin-top:8px}.phed label{display:block;font-size:12px;font-weight:700;color:#445;margin-bottom:2px}.phed input{width:100%;height:40px;font-size:15px;border:1.5px solid #9aa5ad;border-radius:8px;padding:0 10px;box-sizing:border-box}.phed .ffrm{width:100%;height:40px;margin-top:8px;border:1.5px solid #b3261e;border-radius:10px;background:#fff;color:#b3261e;font-weight:700;font-size:14px}
 .ffadd{width:100%;height:40px;margin-top:6px;border:1.5px dashed var(--g);border-radius:10px;background:#fff;color:var(--g);font-weight:700;font-size:14px}
 .fw{width:64px;height:30px;text-align:center;font-size:14px;border:1px solid #9aa5ad;border-radius:8px;margin:0 2px}.ffsub input[type=checkbox]{width:18px;height:18px;vertical-align:middle;margin-right:6px}
-.vl{border-top:1px dashed #b9c3c9;margin-top:10px;padding-top:2px}.vlines .vl:first-child{border-top:0;margin-top:0;padding-top:0}.vtot{margin:8px 2px 0;font-weight:700}
+.vl{border-top:1px dashed #b9c3c9;margin-top:10px;padding-top:2px}.vlines .vl:first-child{border-top:0;margin-top:0;padding-top:0}.mtbrow{display:flex;align-items:center;justify-content:space-between;margin:0 2px 6px;font-size:13px}.mtchip{font-size:12px;font-weight:600;border-radius:999px;padding:4px 11px;background:#fdecc8;color:#7a4a00}.mtchip.ok{background:#d7f0e0;color:#0d5a2e}.mtzero{width:100%;height:44px;margin-bottom:8px;border:2px solid var(--g);color:var(--g);background:#fff;font-weight:700;font-size:14px;border-radius:10px}.mtzero[hidden],#mtbar[hidden]{display:none!important}#shedcards .g3.live{grid-template-columns:.9fr 1.9fr 1fr;grid-template-rows:auto 40px}.mst{display:flex;gap:4px;align-items:center}.mst button{flex:none;width:40px;height:40px;padding:0;font-size:20px;font-weight:700;line-height:1;border:1.5px solid #9aa5ad;border-radius:8px;background:#fff;color:#333}.mst .m{flex:1 1 0;min-width:0;width:100%;height:40px;text-align:center;font-size:16px}#shedcards .sc.td{border:2px solid #e0a030}.mk{font-size:12px;font-weight:600;margin:0 4px}.mk.ok{color:#1a7a43}.mk.todo{color:#9a5b00}
+.st td.d.dt{width:104px;min-width:104px}.dtx{display:inline-block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","Courier New",monospace;font-size:12.5px;font-weight:600;white-space:pre;letter-spacing:0}
+.dowl{display:block;font-size:12px;font-weight:700;color:var(--g);margin:2px 4px 0}
+.dowl.dowin{display:inline;margin:0 0 0 8px;font-size:inherit}.dowl[hidden]{display:none}
+.brow[hidden]{display:none!important}.glcard{border:1.5px dashed var(--g);border-radius:12px;background:#f3faf5;padding:10px 12px;margin:0 0 10px}.glcard b{font-size:15px}.glcard p{margin:4px 0 8px;font-size:12.5px;color:#445}.glrow{display:flex;gap:8px;align-items:center}.glrow input{flex:1 1 0;min-width:0;height:44px}.glrow button{flex:1.4 1 0;height:44px;font-size:14px}.glon{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#f3faf5;border:1px solid #b9dcc4;border-radius:10px;padding:6px 10px;margin:0 0 10px;font-size:13px}.glon button{height:40px;padding:0 14px}.vtot{margin:8px 2px 0;font-weight:700}
 
 /* touch size: every tappable control on Bills toolbar, Capacity and Egg stock is at least 40 px tall (visuals of the switches stay the same, only the tap area grows) */
 #pane-stock .swrap select,#pane-stock input.n3,#pane-stock input[type=number],#pane-stock input[type=text],#pane-cap select,#pane-cap input:not([type=checkbox]):not([type=radio]),#pane-cap select.stp{display:flex;align-items:center;gap:8px}.stp button{width:44px;height:40px;font-size:20px;padding:0;flex:none}.stp b{flex:1;text-align:center;font-size:18px}
@@ -401,6 +405,7 @@ input[readonly]::placeholder{color:#555!important}.gamt,.gamt *{color:#111!impor
 .swrap .sw,.nsrow .nsw{position:relative}
 .swrap .sw::after,.nsrow .nsw::after{content:"";position:absolute;left:-8px;right:-8px;top:-12px;bottom:-12px}
 .nsrow{min-height:40px;gap:6px}.nsl{font-size:12px}
+#bl .bl-steps{margin:0 6px 8px}#bl .bl-step{display:flex;align-items:center;gap:8px;margin-bottom:8px}#bl .bl-n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--g);color:#fff;font:700 14px Arial;display:flex;align-items:center;justify-content:center;font-style:normal}#bl .bl-sb{flex:1;height:48px;border-radius:10px;font:700 15px Arial,"Noto Sans Tamil",sans-serif;border:2px solid var(--g);background:#fff;color:var(--g)}#bl .bl-sb.bl-go{background:var(--g);color:#fff}#bl .bl-sb:active{background:#e3f1e8}#bl .bl-sb.bl-go:active{background:#0f5232}#bl .bl-more{flex:none;width:48px;height:48px;border:2px solid #9aa5ad;border-radius:10px;background:#fff;font-size:22px;font-weight:700;color:#333;padding:0}#bl .bl-moremenu{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px 34px}#bl .bl-moremenu[hidden]{display:none}#bl .bl-moremenu button{flex:1 1 40%;height:44px;border:1.5px solid var(--g);border-radius:8px;background:#fff;color:var(--g);font:700 13px Arial,"Noto Sans Tamil",sans-serif}#bl .bl-moremenu button[hidden]{display:none}
 #bl .bl-bar.bl-rowA{flex-wrap:wrap;gap:6px}#bl .bl-bar.bl-rowA button{flex:1 1 20%;padding:8px 4px}#bl .bl-bar.bl-rowA button[data-a="fill"]{flex:1 1 100%}#bl .bl-bar.bl-rowA .bl-r1{margin-left:0}
 #bl .bl-bar.bl-bar1:not(.bl-rowA) button{flex:1 1 30%}
 #bl .bl-bar button,#bl .bl-bar button.bl-main,#bl .bl-scanbtn{background:var(--g)!important;border-color:var(--g)!important;color:#fff!important}
@@ -448,8 +453,8 @@ input[readonly]::placeholder{color:#555!important}.gamt,.gamt *{color:#111!impor
 <div class="card" id="pane-nepa"></div><div class="card" id="pane-vac"></div><div class="card" id="pane-ffm"></div><div class="card" id="pane-earn"></div><div class="card" id="pane-mer"></div><div class="card" id="pane-addr"></div><div class="card" id="pane-eod"></div><div class="card" id="pane-gcal"></div><div class="card" id="pane-poop"></div><div class="card" id="pane-dsum"></div><div class="card" id="pane-bill"><div id="bl">
 <div class="bl-lock" id="bl-lock" hidden>Saved bill. Only the admin can change it. You can still print it.</div><datalist id="bl-merch"></datalist>
 <div class="bl-book">
- <div class="bl-bar bl-bar1 bl-rowA"><button type="button" data-a="fill">📦 Fill from dispatch</button><button type="button" data-a="clear" class="bl-r1">Clear</button><button type="button" data-a="newbill">New bill</button><button type="button" class="bl-main" data-a="save" id="bl-savebtn">💾 Save</button></div>
-<div class="bl-bar bl-bar1"><button type="button" data-a="print">📋 Copy</button><button type="button" data-a="stamp" id="bl-stamp" hidden>🔵 Stamp</button><button type="button" data-a="upsig" id="bl-upsig" hidden>✍ Signature</button></div>
+ <div class="bl-steps"><div class="bl-step"><i class="bl-n">1</i><button type="button" data-a="fill" class="bl-sb">📦 Fill from dispatch</button><button type="button" data-a="more" class="bl-more" aria-label="More: new bill, clear, stamp, signature" aria-expanded="false">⋯</button></div>
+<div class="bl-moremenu" id="bl-more" hidden><button type="button" data-a="newbill">New bill</button><button type="button" data-a="clear">Clear</button><button type="button" data-a="stamp" id="bl-stamp" hidden>🔵 Stamp</button><button type="button" data-a="upsig" id="bl-upsig" hidden>✍ Signature</button></div></div>
 <div class="bl-tools"><input type="file" id="bl-sigfile" accept="image/*" hidden><small style="flex-basis:100%;margin-bottom:8px">Uses the date and customer name below (Big = good, Small = small).</small></div>
  <div class="bl-cover"></div>
  <div class="bl-stack">
@@ -502,6 +507,7 @@ input[readonly]::placeholder{color:#555!important}.gamt,.gamt *{color:#111!impor
   </div>
  </div>
  </div>
+ <div class="bl-steps bl-steps2"><div class="bl-step"><i class="bl-n">2</i><button type="button" class="bl-sb bl-go" data-a="save" id="bl-savebtn">💾 Save</button></div><div class="bl-step"><i class="bl-n">3</i><button type="button" class="bl-sb" data-a="print">📋 Copy to send</button></div></div>
 </div>
 
 
@@ -584,8 +590,11 @@ const iso=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
 const today=()=>iso(new Date());
 const dt=s=>new Date(s+"T00:00:00");
 const fmtD=d=>dt(d).toLocaleDateString("en-GB",{day:"2-digit",month:"short",year:"2-digit"});
-const fmtL=d=>dt(d).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"});
-const fmtS=d=>dt(d).toLocaleDateString("en-GB",{day:"2-digit",month:"short"});
+const wkS=d=>dt(d).toLocaleDateString("en-GB",{weekday:"short"});
+const fmtL=d=>wkS(d)+", "+dt(d).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"});
+const MON3=["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
+const fmtS=d=>{const x=dt(d);return String(x.getDate()).padStart(2,"0")+" "+MON3[x.getMonth()]+" "+wkS(d).toUpperCase()};
+const fmtT=d=>`<span class="dtx">${fmtS(d)}</span>`;
 const N=n=>Number(n||0).toLocaleString("en-IN");
 const tn=n=>String(Number(Number(n).toFixed(1)));
 var LOOKS={
@@ -773,6 +782,27 @@ async function pull(){
 
 /* ---------- shared helpers ---------- */
 const SHEDS=[...LAYERS,"Grower","Chick"];
+/* sheds that lay eggs: the layer batches and the Grower (it lays too) */
+const EGGSH=[...LAYERS],shS=l=>l.replace("Layer ","L");
+const growerLay=()=>{const g=DB.bset&&DB.bset.growerlay;return g&&g.date?g:null};
+
+/* weekday (Mon, Tue...) beside every date box */
+function dowSync(){document.querySelectorAll('input[type="date"]').forEach(i=>{
+  if(i.closest("#login,.bl-sheet,.bl-book,#bl"))return;
+  let sp=i._dow;
+  if(!sp){sp=i._dow=document.createElement("span");sp.setAttribute("aria-live","polite")}
+  const par=i.parentElement;let tg=i.closest(".dbox");
+  if(!tg){const dsp=par&&getComputedStyle(par).display;tg=(dsp==="flex"||dsp==="grid"||dsp==="inline-flex")?par:i}
+  let lb=null;const pe=tg.previousElementSibling;
+  if(pe&&pe.tagName==="LABEL")lb=pe;
+  else if(tg.parentElement){const l=tg.parentElement.querySelector(":scope > label");if(l&&(l.compareDocumentPosition(tg)&Node.DOCUMENT_POSITION_FOLLOWING))lb=l}
+  if(lb){sp.className="dowl dowin";if(sp.parentElement!==lb)lb.appendChild(sp)}
+  else{sp.className="dowl";if(tg.nextElementSibling!==sp)tg.after(sp)}
+  const t=/^\d{4}-\d{2}-\d{2}$/.test(i.value)?dt(i.value).toLocaleDateString("en-GB",{weekday:"long"}):"";
+  if(sp.textContent!==t)sp.textContent=t;sp.hidden=!t})}
+["input","change","click"].forEach(ev=>document.addEventListener(ev,()=>setTimeout(dowSync,0),true));
+setInterval(()=>{if(!document.hidden)dowSync()},600);dowSync();
+function glSync(){EGGSH.length=0;EGGSH.push(...LAYERS);const g=growerLay();if(g)EGGSH.push("Grower");document.querySelectorAll('.brow[data-l="Grower"]').forEach(c=>{c.hidden=!g})}
 function hensLive(l,d){
   const s=DB.sheds[l];if(!s||!s.batchNumber||!s.initialHens)return null;
   if(s.startDate&&s.startDate>d)return null;
@@ -808,18 +838,19 @@ function periodState(id,key){const m=SUM[key];["w","m","q","y","c"].forEach(x=>$
 /* long periods (a quarter, a year, a custom range over 3 months) show one row per month; short ones show one row per day */
 const monMode=(key,days)=>SUM[key]==="y"||SUM[key]==="q"||(SUM[key]==="c"&&days.length>93);
 function groupDays(days,mon){
-  if(!mon)return days.map(k=>({l:fmtS(k),k,ds:[k]}));
+  if(!mon)return days.map(k=>({l:fmtT(k),k,ds:[k]}));
   const g=[];days.forEach(k=>{const m=k.slice(0,7);let x=g[g.length-1];if(!x||x.m!==m){x={m,l:new Date(m+"-01T00:00:00").toLocaleDateString("en-GB",{month:"short",year:"numeric"}),ds:[]};g.push(x)}x.ds.push(k)});return g}
 function perSetup(id,key){periodState(id,key);const {days,lbl}=range(SUM[key],anchor);$(id+"lbl").textContent=lbl;const mon=monMode(key,days);return {days,mon,rows:groupDays(days,mon).map(g=>({l:g.l,pre:g.k||g.m}))}}
 
 /* ---------- 1. batch details ---------- */
 $("pane-setup").innerHTML=`<div class="top top3"><div><label>Date</label>${dateBox("bd")}</div>${tile("Total Hens Live","totLive")}${tile("Today's Total Mortality","totMort")}</div>
+<div id="mtbar" hidden><div class="mtbrow"><b>Mortality entered</b><span class="mtchip" id="mtchip"></span></div><button type="button" class="mtzero" id="mtzero"></button></div>
 <div id="shedcards"></div><button class="pri big" id="bsaveall">Save / Update all</button><div class="msg" id="bmsg"></div>`;
 SHEDS.forEach(n=>{
   const c=document.createElement("div");c.className="sc";c.dataset.n=n;
-  c.innerHTML=`<div class="shead"><b>${n}</b><span class="wk"></span><button class="tg sm sp"></button><button class="pri sm sv">Save</button></div>
+  c.innerHTML=`<div class="shead"><b>${n}</b><span class="mk"></span><span class="wk"></span><button class="tg sm sp"></button><button class="pri sm sv">Save</button></div>
   <div class="g3 live"><span class="lb">Hens live</span><span class="lb">Mortality</span><span class="lb">Initial hens</span>
-  <b class="lv">—</b><input class="m" type="text" inputmode="numeric" maxlength="2" placeholder="0" aria-label="Daily mortality for ${n}"><div class="ih"></div></div>
+  <b class="lv">—</b><div class="mst"><button type="button" class="mmi" aria-label="One less death for ${n}">−</button><input class="m" type="text" inputmode="numeric" maxlength="2" placeholder="0" aria-label="Daily mortality for ${n}"><button type="button" class="mpl" aria-label="One more death for ${n}">+</button></div><div class="ih"></div></div>
   <div class="pl" style="display:none"><div class="grid">
   <div><label>Batch number</label><input class="b" type="text"></div><div><label>Initial hens</label><input class="i" type="number" min="0" inputmode="numeric"></div>
   <div class="full"><label>Batch start date</label><input class="s" type="date"></div></div>
@@ -848,14 +879,18 @@ function calcShed(c){
     const live=Number(i)-earlier-ap-todayM;lv.textContent=N(live);lv.style.color=live<0?"#b3261e":"";c.dataset.live=live;
   }else{lv.textContent="—";lv.style.color="";c.dataset.live=""}
   c.dataset.mort=todayM;q(c,".live").style.display=has?"":"none";
+  {const started=has&&(Number(c.dataset.live)+todayM)>0,ent=q(c,".m").value!=="",mk=q(c,".mk");c.classList.toggle("td",started&&!ent);mk.className="mk"+(started?(ent?" ok":" todo"):"");mk.textContent=started?(ent?"✓":"to do"):""}
   q(c,".tg").textContent=q(c,".pl").style.display!=="none"?"Hide":(has?"Details":"Place batch");
   q(c,".cct").textContent=q(c,".cc").style.display!=="none"?"Hide cull and clear":"Cull and clear"+(cl?" · culled "+fmtD(cl):"");
   const sh=DB.sheds[n],ok=!sh||(sh.cullDate&&d&&sh.cullDate<=d),cb=q(c,".clr");
   cb.disabled=!ok;cb.textContent=ok?"Clear this batch (delete and re-add)":"Clear is available after the saved cull date";
 }
-function totals(){let l=0,m=0;cards().forEach(c=>{if(c.dataset.live!=="")l+=Number(c.dataset.live);m+=Number(c.dataset.mort||0)});$("totLive").textContent=N(l);$("totMort").textContent=N(m)}
+function totals(){let l=0,m=0;cards().forEach(c=>{if(c.dataset.live!=="")l+=Number(c.dataset.live);m+=Number(c.dataset.mort||0)});$("totLive").textContent=N(l);$("totMort").textContent=N(m);mtUpdate()}
+const mtLive=()=>cards().filter(c=>c.dataset.live!==""&&Number(c.dataset.live)+Number(c.dataset.mort||0)>0);
+function mtUpdate(){const lv=mtLive(),ent=lv.filter(c=>q(c,".m").value!==""),bar=$("mtbar");if(!bar)return;bar.hidden=!lv.length;const ch=$("mtchip");ch.textContent=ent.length+" of "+lv.length+" entered";ch.className="mtchip"+(lv.length&&ent.length===lv.length?" ok":"");const z=$("mtzero");z.hidden=ent.length===lv.length;z.textContent=ent.length?"✓ No deaths in the rest, fill 0":"✓ No deaths today, fill 0"}
+function mtSort(){const sh=cards(),td=sh.filter(c=>c.classList.contains("td")),rest=sh.filter(c=>!c.classList.contains("td"));td.concat(rest).forEach(c=>$("shedcards").appendChild(c))}
 function calcAll(){cards().forEach(calcShed);totals()}
-function renderBatches(){cards().forEach(c=>{fillShed(c);fillMort(c)});calcAll();clr($("bmsg"));cards().forEach(c=>clr(q(c,".cm")))}
+function renderBatches(){cards().forEach(c=>{fillShed(c);fillMort(c)});calcAll();mtSort();clr($("bmsg"));cards().forEach(c=>clr(q(c,".cm")))}
 function checkShed(c){
   const n=c.dataset.n,b=q(c,".b").value.trim(),st=q(c,".s").value,i=q(c,".i").value,cl=q(c,".cl").value;
   if(!b&&!st&&!i)return null;
@@ -883,6 +918,7 @@ $("shedcards").addEventListener("input",e=>{
 });
 $("shedcards").addEventListener("click",async e=>{
   const c=e.target.closest(".sc");if(!c)return;
+  {const st=e.target.closest(".mpl,.mmi");if(st){const mi=q(c,".m"),v=mi.value===""?null:Number(mi.value);if(st.classList.contains("mpl"))mi.value=String(Math.min(99,(v||0)+1));else mi.value=v===null?"0":String(Math.max(0,v-1));clr(q(c,".cm"));clr($("bmsg"));calcShed(c);totals();return}}
   if(e.target.closest(".fpx")){FEIMG.delete(c.dataset.n);feShow(c);return}
   if(e.target.closest(".fpi")){e.target.classList.toggle("zoom");return}
   if(e.target.closest(".tg")){const p=q(c,".pl");p.style.display=p.style.display==="none"?"":"none";calcShed(c);return}
@@ -903,6 +939,7 @@ $("shedcards").addEventListener("click",async e=>{
     saveShed(c);calcShed(c);renderStockCalc();renderESum();renderEOD();say(m,"Saved "+c.dataset.n+" on "+$("bd").value+".",1);
   }
 });
+$("mtzero").onclick=()=>{const m=$("bmsg"),z=mtLive().filter(c=>q(c,".m").value==="");z.forEach(c=>{q(c,".m").value="0";calcShed(c)});totals();if(z.length)say(m,"Filled 0 for "+z.map(c=>c.dataset.n).join(", ")+". Tap Save / Update all to keep it.",1)};
 $("bsaveall").onclick=()=>{
   const m=$("bmsg");if(!$("bd").value)return say(m,"Enter a date first.");
   let err=null,list=[];cards().forEach(c=>{const e=checkShed(c);if(e==="ok")list.push(c);else if(e&&!err)err=e});
@@ -915,8 +952,8 @@ const GK=["good","small","dirty","damage"],DK=["good"]; /* only good eggs are lo
 $("pane-dispatch").innerHTML=`<div class="top top2"><div><label>Date</label>${dateBox("dd")}</div>${tile("Day total","daytotal")}</div>
 <button class="big addb" id="addm">+ Add merchant</button><div class="msg" id="dmsg"></div>
 <div id="mrows"></div>
-<div class="box mt"><h4>Total by merchant, all layer batches</h4><div class="wrap"><table class="st dst"><colgroup><col style="width:92px"><col style="width:50px"><col style="width:50px"><col style="width:50px"><col style="width:50px"><col style="width:50px"><col style="width:50px"><col style="width:64px"></colgroup>
-<thead><tr><th style="text-align:left">Merchant</th><th>L1</th><th>L2</th><th>L3</th><th>L4</th><th>L5</th><th>L6</th><th>Total</th></tr></thead><tbody id="msum"></tbody><tfoot><tr id="mfoot"></tr></tfoot></table></div>
+<div class="box mt"><h4>Total by merchant, all layer batches</h4><div class="wrap"><table class="st dst" style="width:${156+50*EGGSH.length}px;min-width:${156+50*EGGSH.length}px"><colgroup><col style="width:92px">${EGGSH.map(()=>'<col style="width:50px">').join("")}<col style="width:64px"></colgroup>
+<thead><tr><th style="text-align:left">Merchant</th>${EGGSH.map(l=>`<th>${shS(l)}</th>`).join("")}<th>Total</th></tr></thead><tbody id="msum"></tbody><tfoot><tr id="mfoot"></tr></tfoot></table></div>
 <div class="hd" style="margin:8px 0 4px">Totals by grade, all merchants</div>
 <div class="g4"><div><label id="ggl">Good</label><div class="ro" id="gg">0</div></div><div><label>Small (removed)</label><div class="ro" id="gs">0</div></div><div><label>Dirty (removed)</label><div class="ro" id="gd">0</div></div><div><label>Damage (removed)</label><div class="ro" id="gm">0</div></div></div></div>
 `;
@@ -947,26 +984,26 @@ function makeCard(party,st){
   const opts=partyOptions(),cur=party?party.name+"||"+(party.vl||""):"",known=opts.some(o=>o[0]===cur),isO=!!party&&!known;
   r.innerHTML=`<div class="shead"><select class="mn" aria-label="Merchant and vehicle" style="flex:1;min-width:0;height:30px;padding:0 6px;font-weight:600">${party?"":'<option value="" selected disabled>Select merchant / vehicle…</option>'}${opts.map(o=>`<option value="${dEsc(o[0])}"${!isO&&o[0]===cur?" selected":""}>${dEsc(o[1])}</option>`).join("")}<option value="__other"${isO?" selected":""}>Other…</option></select><span class="vnr"${isO?" hidden":""}></span><button class="pri sm sv">Save</button><button class="danger sm rm">Remove</button></div>
   <div class="oth"${isO?"":" hidden"}><input class="on" type="text" list="gcust" placeholder="Merchant name" value="${dEsc(isO?party.name:"")}"><div class="ovr"><input class="ovn" type="text" placeholder="Vehicle no." autocomplete="off" style="text-transform:uppercase" value="${dEsc(isO?(party.vn||party.vl||""):"")}"><button type="button" class="sm scn">📷 Scan</button></div></div>
-  <div class="seg lbs" role="group" aria-label="Layer batch">${LAYERS.map((l,i)=>`<button type="button" data-l="${l}">L${i+1}</button>`).join("")}</div>
+  <div class="seg lbs" role="group" aria-label="Layer batch">${EGGSH.map(l=>`<button type="button" data-l="${l}">${shS(l)}</button>`).join("")}</div>
   <div class="g3 g3b"><span class="lb gl">Big size / good</span><span class="lb">Small (removed)</span><span class="lb">Damage (removed)</span>${mInp("good")}${mInp("small")}${mInp("damage")}
   <span class="lb" style="margin-top:4px">Dirty (removed)</span><span class="lb" style="margin-top:4px">Loaded total (good only)</span><span class="lb" style="margin-top:4px">&nbsp;</span>${mInp("dirty")}<div class="ro mt1">0</div><button type="button" class="sm mkb mkin">🧾 Make egg bill</button></div><div class="msg cm"></div>`;
   $("mrows").insertBefore(r,$("mrows").firstChild);vnShow(r);
   const pk=party?pkey(party):"";r.dataset.pk=pk;
-  let l=st.l;if(!l&&pk)l=LAYERS.find(x=>DK.some(k=>dVals($("dd").value,x,pk)[k]>0))||LAYERS.find(x=>dRecs($("dd").value,x,pk).length)||LAYERS[0];
-  cardLoad(r,l||LAYERS[0]);
+  let l=st.l;if(!l&&pk)l=EGGSH.find(x=>DK.some(k=>dVals($("dd").value,x,pk)[k]>0))||EGGSH.find(x=>dRecs($("dd").value,x,pk).length)||EGGSH[0];
+  cardLoad(r,l||EGGSH[0]);
   if(pk&&dAny($("dd").value,pk))cardLock(r,true);
   return r}
 function dCards(){return [...document.querySelectorAll("#mrows .mrow")]}
 function renderDispatchSummary(){
-  const d=$("dd").value,m={},col=LAYERS.map(()=>0),gr={good:0,small:0,dirty:0,damage:0};let grand=0;
+  const d=$("dd").value,m={},col=EGGSH.map(()=>0),gr={good:0,small:0,dirty:0,damage:0};let grand=0;
   dCards().forEach(r=>{const p=rowParty(r);if(!p.name)return;const pk=pkey(p),act=r.dataset.l;r._dr=r._dr||{};
-    LAYERS.forEach((l,li)=>{const v=l===act?rowVals(r):(r._dr[l]||dVals(d,l,pk));const t=DK.reduce((a,k)=>a+Number(v[k]||0),0);if(l===act)q(r,".mt1").textContent=N(t);
-      if(!t)return;const o=m[pk]=m[pk]||{by:LAYERS.map(()=>0),total:0,n:pname(p)};o.by[li]+=t;o.total+=t;col[li]+=t;grand+=t;GK.forEach(k=>gr[k]+=Number(v[k]||0))});cardMarks(r)});
+    EGGSH.forEach((l,li)=>{const v=l===act?rowVals(r):(r._dr[l]||dVals(d,l,pk));const t=DK.reduce((a,k)=>a+Number(v[k]||0),0);if(l===act)q(r,".mt1").textContent=N(t);
+      if(!t)return;const o=m[pk]=m[pk]||{by:EGGSH.map(()=>0),total:0,n:pname(p)};o.by[li]+=t;o.total+=t;col[li]+=t;grand+=t;GK.forEach(k=>gr[k]+=Number(v[k]||0))});cardMarks(r)});
   $("daytotal").textContent=N(grand);
-  {const tb=$("msum").closest("table"),tw=92+50*LAYERS.length+64;tb.style.width=tw+"px";tb.style.minWidth="100%";tb.querySelector("colgroup").innerHTML='<col style="width:92px">'+LAYERS.map(()=>'<col style="width:50px">').join("")+'<col style="width:64px">';tb.querySelector("thead tr").innerHTML='<th style="text-align:left">Merchant</th>'+LAYERS.map((_,i)=>`<th>L${i+1}</th>`).join("")+'<th>Total</th>'}
+  {const tb=$("msum").closest("table"),tw=92+50*EGGSH.length+64;tb.style.width=tw+"px";tb.style.minWidth="100%";tb.querySelector("colgroup").innerHTML='<col style="width:92px">'+EGGSH.map(()=>'<col style="width:50px">').join("")+'<col style="width:64px">';tb.querySelector("thead tr").innerHTML='<th style="text-align:left">Merchant</th>'+EGGSH.map(l=>`<th>${shS(l)}</th>`).join("")+'<th>Total</th>'}
   const cell=v=>v?N(v):"–";let h="";
   const ord=partyOptions().map(o=>o[0]);Object.keys(m).sort((a,b)=>{const ia=ord.indexOf(a),ib=ord.indexOf(b);return (ia<0?999:ia)-(ib<0?999:ib)||a.localeCompare(b)}).forEach(k=>{const r=m[k];const n=dEsc(r.n);h+=`<tr><td style="text-align:left;word-break:break-word;font-size:11px">${n}</td>${r.by.map(v=>`<td${v?"":' class="na"'}>${cell(v)}</td>`).join("")}<td><b>${N(r.total)}</b></td></tr>`});
-  $("msum").innerHTML=h||'<tr><td colspan="'+(LAYERS.length+2)+'" class="na" style="text-align:left">No dispatch entered yet.</td></tr>';
+  $("msum").innerHTML=h||'<tr><td colspan="'+(EGGSH.length+2)+'" class="na" style="text-align:left">No dispatch entered yet.</td></tr>';
   $("mfoot").innerHTML=`<td style="text-align:left">Total</td>${col.map(v=>`<td>${cell(v)}</td>`).join("")}<td>${N(grand)}</td>`;
   $("gg").textContent=N(gr.good);{const zs=new Set();dCards().forEach(r=>{const l=r.dataset.l;if(l)zs.add(collSize(l,d))});$("ggl").textContent=zs.size===1?[...zs][0]+" / good":"Good (all sizes)"}$("gs").textContent=N(gr.small);$("gd").textContent=N(gr.dirty);$("gm").textContent=N(gr.damage);
 }
@@ -1043,7 +1080,7 @@ $("mrows").addEventListener("keydown",()=>{});
 
 /* ---------- 3. daily stock details ---------- */
 const TT=[["tDamage","Total damage eggs"],["tSmall","Total small eggs"],["tDirty","Total dirty eggs"],["tDoubles","Total doubles"]];
-$("pane-stock").innerHTML=`<div class="top top2"><div><label>Date</label>${dateBox("sdate")}</div>${tile("Total Eggs Available","stot")}</div><div id="brows"></div>
+$("pane-stock").innerHTML=`<div class="top top2"><div><label>Date</label>${dateBox("sdate")}</div>${tile("Total Eggs Available","stot")}</div><div id="glbox"></div><div id="brows"></div>
 <div class="box"><h4>Closing stock, all batches</h4>
 <div class="g4" style="margin-bottom:6px"><div><label>Big size</label><div class="ro" id="zBig">0</div></div><div><label>Small</label><div class="ro" id="zSmall">0</div></div><div><label>Export</label><div class="ro" id="zExport">0</div></div><div><label>Correct size</label><div class="ro" id="zCorrect">0</div></div></div>
 <label>Total eggs available</label><div class="ro full-ro" id="zAll" style="margin-bottom:6px">0</div>
@@ -1051,13 +1088,21 @@ $("pane-stock").innerHTML=`<div class="top top2"><div><label>Date</label>${dateB
 <button class="pri big" id="ssave">Save / Update all</button><div class="msg" id="smsg"></div>
 <div class="sep"><b>Send on WhatsApp</b><div class="hd" style="margin-top:6px">Message preview</div><div id="pvs"></div>
 <button class="pri big" id="sgrp">Send to WhatsApp group</button><div class="msg" id="swmsg"></div></div>`;
-LAYERS.forEach(l=>{
+[...LAYERS,"Grower"].forEach(l=>{
   const c=document.createElement("div");c.className="sc brow";c.dataset.l=l;
   c.innerHTML=`<div class="shead"><b>${l}</b><span class="wk"></span><span class="pc na">–</span><div class="swrap sp"><span class="swl">Big size</span><select class="kind" style="display:none" aria-label="Egg size for ${l}"><option>Small</option><option>Export</option><option>Correct size</option></select><span class="sw" role="switch" aria-checked="true" tabindex="0" aria-label="Big size for ${l}"><i></i></span></div><button class="pri sm sv">Save</button></div>
   <div class="g3"><span></span><span class="nsrow"><span class="sw nsw" role="switch" aria-checked="true" tabindex="0" aria-label="New eggs in stock for ${l}"><i></i></span><small class="nsl">In stock</small></span><span></span><span class="lb">Egg stock</span><span class="lb">New eggs</span><span class="lb">Closing</span><input class="n3 es" type="number" min="0" inputmode="numeric" placeholder="0"><input class="n3 ne" type="number" min="0" inputmode="numeric" placeholder="0"><div class="ro cs">0</div></div><div class="msg cm"></div>`;
   $("brows").appendChild(c);
 });
-const brows=()=>[...document.querySelectorAll(".brow")];
+const brows=()=>[...document.querySelectorAll(".brow:not([hidden])")];
+glSync();
+function glDraw(){const b=$("glbox");if(!b)return;const g=growerLay(),adm=isAdmin();
+  if(!g){b.innerHTML=adm?`<div class="glcard"><b>Grower started laying eggs?</b><p>Tap when the first eggs come. A Grower card then appears here, in Egg Dispatch and in the egg summaries.</p><div class="glrow"><input type="date" id="gld" aria-label="First egg date" value="${today()}"><button type="button" class="pri" id="glgo">Start recording</button></div><div class="msg" id="glmsg"></div></div>`:"";return}
+  b.innerHTML=`<div class="glon"><span>🥚 Grower laying eggs since <b>${fmtL(g.date)}</b></span>${adm?'<button type="button" id="glundo" class="sm">Undo</button>':""}</div>`}
+document.addEventListener("click",async e=>{
+  if(e.target.closest("#glgo")){if(!isAdmin())return;const d=$("gld").value;if(!d)return say($("glmsg"),"Pick the date of the first eggs.");setOp("bset","growerlay",{date:d});renderAll();return}
+  if(e.target.closest("#glundo")){if(!isAdmin())return;const hasRec=Object.values(DB.stock||{}).some(x=>x&&x.layer==="Grower")||Object.values(DB.dispatch||{}).some(x=>x&&x.layer==="Grower");if(!await askOK(hasRec?"Hide Grower eggs again? Saved Grower egg records are kept, but they will not show until you start it again.":"Stop recording Grower eggs?","Undo"))return;delOp("bset","growerlay");renderAll()}
+});
 function setSw(c,on){c.dataset.big=on?"1":"0";const sw=q(c,".sw");sw.classList.toggle("off",!on);sw.setAttribute("aria-checked",on?"true":"false");q(c,".swl").style.display=on?"":"none";q(c,".kind").style.display=on?"none":""}
 const sizeOf=c=>c.dataset.big==="1"?"Big size":q(c,".kind").value;
 function stockMsg(t){
@@ -1127,14 +1172,14 @@ $("pane-esum").innerHTML=periodBar("e")+`<div class="wrap" id="ewrap"></div><p c
 function renderESum(){
   periodState("e","e");const {days,lbl}=range(SUM.e,anchor);$("elbl").textContent=lbl;
   const T=today(),pcs=(n,h)=>h>0?(n*30/h*100).toFixed(2):"–";
-  let h=`<table class="st"><thead><tr><th class="d" rowspan="2">${monMode("e",days)?"Month":"Date"}</th>${LAYERS.map((l,i)=>`<th colspan="2" class="bl" style="text-align:center">L${i+1}</th>`).join("")}<th class="bl" rowspan="2">Total New Eggs</th><th class="bl" rowspan="2">Total Hens Live</th><th rowspan="2">%</th></tr><tr class="sub">${LAYERS.map(()=>`<th class="bl">New eggs</th><th>%</th>`).join("")}</tr></thead><tbody>`;
-  const sumN=LAYERS.map(()=>0),sumH=LAYERS.map(()=>0);let tN=0,tH=0,cnt=0;
+  let h=`<table class="st"><thead><tr><th class="d" rowspan="2">${monMode("e",days)?"Month":"Date"}</th>${EGGSH.map((l,i)=>`<th colspan="2" class="bl" style="text-align:center">${shS(l)}</th>`).join("")}<th class="bl" rowspan="2">Total New Eggs</th><th class="bl" rowspan="2">Total Hens Live</th><th rowspan="2">%</th></tr><tr class="sub">${EGGSH.map(()=>`<th class="bl">New eggs</th><th>%</th>`).join("")}</tr></thead><tbody>`;
+  const sumN=EGGSH.map(()=>0),sumH=EGGSH.map(()=>0);let tN=0,tH=0,cnt=0;
   const mon=monMode("e",days);
   groupDays(days,mon).forEach(g=>{
-    let nn=0,hh=0,dh=0;const ln=LAYERS.map(()=>0),lh=LAYERS.map(()=>0),lhas=LAYERS.map(()=>false);
-    g.ds.forEach(k=>{let dayHas=false;LAYERS.forEach((l,i)=>{const v=DB.stock[k+"|"+l];
+    let nn=0,hh=0,dh=0;const ln=EGGSH.map(()=>0),lh=EGGSH.map(()=>0),lhas=EGGSH.map(()=>false);
+    g.ds.forEach(k=>{let dayHas=false;EGGSH.forEach((l,i)=>{const v=DB.stock[k+"|"+l];
       if(v){dayHas=true;lhas[i]=true;const n=Number(v.ne||0),lv=hensLive(l,k);nn+=n;ln[i]+=n;sumN[i]+=n;if(lv>0){hh+=lv;lh[i]+=lv;sumH[i]+=lv}}});if(dayHas){dh++;cnt++}});
-    const cells=LAYERS.map((l,i)=>lhas[i]?`<td class="bl">${N(ln[i])}</td><td class="pcv">${pcs(ln[i],lh[i])}</td>`:`<td class="bl na">–</td><td class="na">–</td>`).join("");
+    const cells=EGGSH.map((l,i)=>lhas[i]?`<td class="bl">${N(ln[i])}</td><td class="pcv">${pcs(ln[i],lh[i])}</td>`:`<td class="bl na">–</td><td class="na">–</td>`).join("");
     const k=g.k,fut=k&&k>T;
     h+=`<tr${fut?' class="fut"':""}><td class="d${k?" dt":""}"${k?` data-d="${k}"`:""}${k===T?' style="font-weight:600"':""}>${g.l}</td>${cells}`;
     if(dh){tN+=nn;tH+=hh;h+=`<td class="bl"><b>${N(nn)}</b></td><td>${hh?N(mon?Math.round(hh/dh):hh):"–"}</td><td class="pcv"><b>${pcs(nn,hh)}</b></td></tr>`}
@@ -1231,10 +1276,14 @@ function renderFAvg(days){
   h+=`<div class="note">Grey days means feed was not entered on some days, so the g per bird may look low. The Earnings screen can use these numbers for the batch earnings.</div>`;
   return h}
 const MEDOPEN={};
-const MEDP={all:false};
+const MEDP={all:false,mode:"m",anc:new Date(),from:iso(new Date(Date.now()-29*864e5)),to:iso(new Date())};
+function medRange(){const o={from:CUST.from,to:CUST.to};CUST.from=MEDP.from;CUST.to=MEDP.to;const r=range(MEDP.mode,MEDP.anc);CUST.from=o.from;CUST.to=o.to;return r}
+function medBar(){const r=medRange(),m=MEDP.all?"all":MEDP.mode,c=m==="c";
+  const b=(k,t)=>`<button type="button" class="${m===k?"on":""}" data-pm="${k}">${t}</button>`;
+  return `<div class="pbar" style="margin:0 0 8px"><div class="pnav"><button type="button" data-pn="-1" aria-label="Previous period" style="${MEDP.all||c?"visibility:hidden":""}">‹</button><div class="lbl">${MEDP.all?"All dates":r.lbl}</div><button type="button" data-pn="1" aria-label="Next period" style="${MEDP.all||c?"visibility:hidden":""}">›</button></div><div class="seg" role="group" aria-label="Medicine period">${b("w","Weekly")}${b("m","Monthly")}${b("q","Quarterly")}${b("y","Yearly")}${b("c","Custom")}${b("all","All")}</div>${c&&!MEDP.all?`<div class="pcust"><label>From<input type="date" data-pf="from" value="${MEDP.from}"></label><label>To<input type="date" data-pf="to" value="${MEDP.to}"></label></div>`:""}</div>`}
 function medSum(){
   const T=today(),ds=Object.keys(DB.feed||{}).sort(),lastD=ds.length?ds[ds.length-1]:"";
-  const pd=range(SUM.f,anchor).days;let rs=pd[0],re=pd[pd.length-1];
+  const pd=medRange().days;let rs=pd[0],re=pd[pd.length-1];
   if(MEDP.all){rs="0000-00-00";re="9999-99-99"}
   const nk=t=>String(t||"").trim().replace(/\s+/g," ");
   const runs=n=>{const out=[];let cur=null;
@@ -1243,13 +1292,15 @@ function medSum(){
       if(m&&cur&&cur.m.toLowerCase()===m.toLowerCase()&&prev===k){cur.end=k;cur.n++}
       else{if(cur)out.push(cur);cur=m?{m,start:k,end:k,n:1}:null}});
     if(cur)out.push(cur);return out.reverse()};
-  let h=`<h3 style="margin:16px 0 4px;font-size:15px;color:var(--g)">Feed medicine summary</h3><div class="note" style="margin:0 0 6px">Courses that run in the period above, with the day each started and finished. Tap a batch to show or hide it.</div><div style="display:flex;gap:6px;margin:0 0 8px"><button type="button" class="mpm${MEDP.all?"":" on"}" data-m="p" style="flex:1;height:40px;font-size:12.5px">This period</button><button type="button" class="mpm${MEDP.all?" on":""}" data-m="all" style="flex:1;height:40px;font-size:12.5px">All dates</button></div>`;
+  let h=`<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin:16px 0 4px;flex-wrap:wrap"><h3 style="margin:0;font-size:15px;color:var(--g)">Feed medicine summary</h3><div style="display:flex;gap:6px;margin-left:auto"><button type="button" class="mxa" data-x="1" aria-label="Expand all batches" style="height:40px;padding:0 12px;font-size:12.5px;font-weight:700;border:1.5px solid var(--g);border-radius:8px;background:#fff;color:var(--g);white-space:nowrap">▾ Expand all</button><button type="button" class="mxa" data-x="0" aria-label="Collapse all batches" style="height:40px;padding:0 12px;font-size:12.5px;font-weight:700;border:1.5px solid var(--g);border-radius:8px;background:#fff;color:var(--g);white-space:nowrap">▴ Collapse all</button></div></div><div class="note" style="margin:0 0 6px">Courses that run in the period chosen below. Since = today minus the last day it was given. At 30 days it shows Due now, and past 45 days Overdue. Tap a batch to show or hide it.</div>`+medBar()+``;
   FEED.forEach(n=>{const r=runs(n).filter(x=>x.start<=re&&x.end>=rs),open=!!MEDOPEN[n],lb=n.replace("Layer ","L");
     h+=`<div style="border:1px solid #cfd6da;border-radius:10px;margin:0 0 8px;background:#fff"><button type="button" class="mtg" data-n="${n}" aria-expanded="${open}" style="width:100%;display:flex;justify-content:space-between;align-items:center;height:44px;padding:0 12px;border:0;background:transparent;font-size:15px;font-weight:700;text-align:left"><span>${lb} <small style="font-weight:400;color:#5b6770">${r.length?r.length+" course"+(r.length>1?"s":""):"no medicine"}</small></span><span>${open?"Hide ▲":"Show ▼"}</span></button>`;
-    if(open){h+=r.length?`<div class="wrap" style="padding:0 8px 8px"><table class="st"><thead><tr><th class="d" style="text-align:left">Medicine</th><th class="bl">Start</th><th class="bl">Finish</th><th class="bl">Days</th></tr></thead><tbody>${r.map(x=>{const on=x.end>=iso(new Date(dt(T).getTime()-864e5))&&x.end===lastD;return `<tr><td class="d" style="text-align:left;white-space:normal">${String(x.m).replace(/&/g,"&amp;").replace(/</g,"&lt;")}</td><td class="bl">${fmtS(x.start)}</td><td class="bl">${on?"<b>Ongoing</b>":fmtS(x.end)}</td><td class="bl">${x.n}</td></tr>`}).join("")}</tbody></table></div>`:`<div class="note" style="margin:0 12px 10px">No medicine entered in Daily Feeds for this batch.</div>`}
+    if(open){h+=r.length?`<div class="wrap" style="padding:0 8px 8px"><table class="st"><thead><tr><th class="d" style="text-align:left">Medicine</th><th class="bl">Start</th><th class="bl">Finish</th><th class="bl">Days</th><th class="bl">Since<small>last given</small></th></tr></thead><tbody>${r.map(x=>{const ago=Math.max(0,Math.round((dt(T)-dt(x.end))/864e5)),agoT=ago===0?"<b>Today</b>":ago+(ago===1?" day":" days"),due=ago>45?`<small style="display:block;font-weight:700;color:#b3261e">⚠ Overdue</small>`:ago>=30?`<small style="display:block;font-weight:700;color:#a35a00">● Due now</small>`:"";const on=x.end>=iso(new Date(dt(T).getTime()-864e5))&&x.end===lastD;return `<tr><td class="d" style="text-align:left;white-space:normal">${String(x.m).replace(/&/g,"&amp;").replace(/</g,"&lt;")}</td><td class="bl">${fmtS(x.start)}</td><td class="bl">${on?"<b>Ongoing</b>":fmtS(x.end)}</td><td class="bl">${x.n}</td><td class="bl" style="white-space:nowrap${ago>45?";background:#fdecea":ago>=30?";background:#fff4e0":""}">${agoT}${due}</td></tr>`}).join("")}</tbody></table></div>`:`<div class="note" style="margin:0 12px 10px">No medicine entered in Daily Feeds for this batch.</div>`}
     h+=`</div>`});
   return h}
-$("fwrap").addEventListener("click",e=>{const m=e.target.closest(".mpm");if(m){MEDP.all=m.dataset.m==="all";renderFSum();return}
+$("fwrap").addEventListener("change",e=>{const f=e.target.closest("[data-pf]");if(!f||!f.value)return;MEDP[f.dataset.pf]=f.value;if(MEDP.to<MEDP.from){if(f.dataset.pf==="from")MEDP.to=MEDP.from;else MEDP.from=MEDP.to}renderFSum()});
+$("fwrap").addEventListener("click",e=>{const xa=e.target.closest(".mxa");if(xa){FEED.forEach(n=>{MEDOPEN[n]=xa.dataset.x==="1"});renderFSum();return}const pm=e.target.closest("[data-pm]");if(pm){const k=pm.dataset.pm;if(k==="all")MEDP.all=true;else{MEDP.all=false;MEDP.mode=k}renderFSum();return}
+  const pn=e.target.closest("[data-pn]");if(pn){const d=+pn.dataset.pn,a=MEDP.anc;if(MEDP.mode==="w")a.setDate(a.getDate()+7*d);else if(MEDP.mode==="q"){a.setDate(1);a.setMonth(a.getMonth()+3*d)}else if(MEDP.mode==="y"){a.setDate(1);a.setFullYear(a.getFullYear()+d)}else{a.setDate(1);a.setMonth(a.getMonth()+d)}renderFSum();return}
   const b=e.target.closest(".mtg");if(!b)return;MEDOPEN[b.dataset.n]=!MEDOPEN[b.dataset.n];renderFSum()});
 function renderFSum(){
   periodState("f","f");const {days,lbl}=range(SUM.f,anchor);$("flbl").textContent=lbl;const T=today();
@@ -1279,11 +1330,15 @@ $("pane-leave").innerHTML=`<div class="top top2"><div><label>Date</label>${dateB
 <button class="pri big" id="lsaveall">Save / Update all</button><div class="msg" id="lmsg"></div>
 <button class="big" id="ltog" type="button" style="margin-top:14px" aria-expanded="false">Show leave summary</button>
 <div id="lsumbox" hidden>${periodBar("l")}<div class="wrap" id="lwrap"></div><p class="note">Read only. Shows every saved leave in the selected week or month.</p></div>`;
+const LREAS=["Sick","Family function","Personal work","Festival","Not informed"];
+const reasonOf=r=>q(r,".rs").value==="__other"?q(r,".rso").value.trim():q(r,".rs").value;
 function addL(d){
   d=d||{id:uid()};const r=document.createElement("div");r.className="sc lrow";r.dataset.id=d.id;
   r.innerHTML=`<div class="shead"><b class="ln"></b><button class="pri sm sv sp">Save</button><button class="danger sm rm">Remove</button></div>
-  <div class="grid" style="margin-top:4px"><div><label>Name</label><input class="nm" type="text" placeholder="Worker name" style="height:34px" value=""></div><div><label>Replacement worker</label><input class="rp" type="text" placeholder="Replacement" style="height:34px" value=""></div></div><div class="msg cm"></div>`;
+  <div class="grid" style="margin-top:4px"><div><label>Name</label><input class="nm" type="text" placeholder="Worker name" style="height:34px" value=""></div><div><label>Replacement worker</label><input class="rp" type="text" placeholder="Replacement" style="height:34px" value=""></div></div>
+  <div style="margin-top:6px"><label>Reason</label><select class="rs" aria-label="Reason for leave" style="height:40px"><option value="">Select reason</option>${LREAS.map(x=>`<option>${x}</option>`).join("")}<option value="__other">Other…</option></select><input class="rso" type="text" aria-label="Other reason" placeholder="Type the reason" hidden style="height:40px;margin-top:6px;width:100%"></div><div class="msg cm"></div>`;
   q(r,".nm").value=d.name||"";q(r,".rp").value=d.rep||"";
+  {const rv=String(d.reason||"");if(rv&&!LREAS.includes(rv)){q(r,".rs").value="__other";q(r,".rso").hidden=false;q(r,".rso").value=rv}else q(r,".rs").value=rv}
   $("lrows").appendChild(r);
 }
 function renderLSum(){
@@ -1291,9 +1346,9 @@ function renderLSum(){
   const set=new Set(days),rows=Object.values(DB.leave).filter(x=>set.has(x.date)&&x.name).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:a.name.localeCompare(b.name));
   const by={};rows.forEach(x=>{const k=x.name.trim().toLowerCase();(by[k]=by[k]||{name:x.name.trim(),n:0}).n++});
   const esc=t=>String(t||"").replace(/&/g,"&amp;").replace(/</g,"&lt;");
-  let h=`<table class="st"><thead><tr><th class="d">Date</th><th style="text-align:left">Name</th><th style="text-align:left">Replacement</th></tr></thead><tbody>`;
-  h+=rows.length?rows.map(x=>`<tr><td class="d dt">${fmtS(x.date)}</td><td style="text-align:left">${esc(x.name)}</td><td style="text-align:left">${x.rep?esc(x.rep):"–"}</td></tr>`).join(""):`<tr><td class="d na">–</td><td class="na" colspan="2">No leave in this period</td></tr>`;
-  h+=`</tbody><tfoot><tr><td class="d">Total</td><td colspan="2" style="text-align:left">${rows.length} leave day${rows.length===1?"":"s"}</td></tr></tfoot></table>`;
+  let h=`<table class="st"><thead><tr><th class="d">Date</th><th style="text-align:left">Name</th><th style="text-align:left">Replacement</th><th style="text-align:left">Reason</th></tr></thead><tbody>`;
+  h+=rows.length?rows.map(x=>`<tr><td class="d dt">${fmtT(x.date)}</td><td style="text-align:left">${esc(x.name)}</td><td style="text-align:left">${x.rep?esc(x.rep):"–"}</td><td style="text-align:left">${x.reason?esc(x.reason):"–"}</td></tr>`).join(""):`<tr><td class="d na">–</td><td class="na" colspan="3">No leave in this period</td></tr>`;
+  h+=`</tbody><tfoot><tr><td class="d">Total</td><td colspan="3" style="text-align:left">${rows.length} leave day${rows.length===1?"":"s"}</td></tr></tfoot></table>`;
   const w=Object.values(by).sort((a,b)=>b.n-a.n||a.name.localeCompare(b.name));
   if(w.length)h+=`<table class="st" style="margin-top:10px"><thead><tr><th class="d">Worker</th><th>Leave days</th></tr></thead><tbody>${w.map(x=>`<tr><td class="d">${esc(x.name)}</td><td>${x.n}</td></tr>`).join("")}</tbody></table>`;
   $("lwrap").innerHTML=h;
@@ -1306,8 +1361,9 @@ function renderLeave(){
   const saved=Object.values(DB.leave).filter(x=>x.date===d);
   if(saved.length)saved.forEach(addL);else addL();lrefresh();clr($("lmsg"));
 }
-const saveLeave=(r,d)=>{setOp("leave",d+"|"+r.dataset.id,{id:r.dataset.id,date:d,name:q(r,".nm").value.trim(),rep:q(r,".rp").value.trim()});renderLSum()};
+const saveLeave=(r,d)=>{setOp("leave",d+"|"+r.dataset.id,{id:r.dataset.id,date:d,name:q(r,".nm").value.trim(),rep:q(r,".rp").value.trim(),reason:reasonOf(r)});renderLSum()};
 $("addl").onclick=()=>{addL();lrefresh()};
+$("lrows").addEventListener("change",e=>{if(e.target.classList.contains("rs")){const r=e.target.closest(".lrow"),o=e.target.value==="__other";q(r,".rso").hidden=!o;if(o)q(r,".rso").focus();clr(q(r,".cm"));clr($("lmsg"))}});
 $("lrows").addEventListener("input",e=>{const r=e.target.closest(".lrow");if(r)clr(q(r,".cm"));clr($("lmsg"));lrefresh()});
 $("lrows").addEventListener("click",async e=>{
   const r=e.target.closest(".lrow");if(!r)return;const d=$("ld").value,key=d+"|"+r.dataset.id;
@@ -1358,7 +1414,7 @@ function renderMTRep(){
   $("mtlbl").textContent=r0.lbl;
   const esc=v=>String(v==null?"":v).replace(/&/g,"&amp;").replace(/</g,"&lt;");
   const l=Object.values(DB.maint||{}).filter(x=>x&&x.date&&has(x.date)&&(x.desc||x.type)).sort((a,b)=>String(b.date).localeCompare(String(a.date))||String(b.id).localeCompare(String(a.id)));
-  $("mtwrap").innerHTML=l.length?`<table class="st"><thead><tr><th class="d">Date</th><th style="text-align:left">Type</th><th style="text-align:left">Work done</th></tr></thead><tbody>${l.map(x=>`<tr><td class="d dt" data-d="${x.date}"${x.date===today()?' style="font-weight:600"':""}>${fmtS(x.date)}</td><td style="text-align:left;font-size:11px">${esc(x.type)}</td><td style="text-align:left;word-break:break-word;font-size:12px">${esc(x.desc)}</td></tr>`).join("")}</tbody><tfoot><tr><td class="d">Total</td><td colspan="2" style="text-align:left">${l.length} entr${l.length===1?"y":"ies"}</td></tr></tfoot></table>`:'<div class="note">No maintenance entries in this period.</div>';
+  $("mtwrap").innerHTML=l.length?`<table class="st"><thead><tr><th class="d">Date</th><th style="text-align:left">Type</th><th style="text-align:left">Work done</th></tr></thead><tbody>${l.map(x=>`<tr><td class="d dt" data-d="${x.date}"${x.date===today()?' style="font-weight:600"':""}>${fmtT(x.date)}</td><td style="text-align:left;font-size:11px">${esc(x.type)}</td><td style="text-align:left;word-break:break-word;font-size:12px">${esc(x.desc)}</td></tr>`).join("")}</tbody><tfoot><tr><td class="d">Total</td><td colspan="2" style="text-align:left">${l.length} entr${l.length===1?"y":"ies"}</td></tr></tfoot></table>`:'<div class="note">No maintenance entries in this period.</div>';
 }
 {wirePeriod("mt","mt",renderMTRep);
 $("pane-maint").addEventListener("click",()=>setTimeout(renderMTRep,0))}
@@ -1394,7 +1450,7 @@ function addV(d,top){
   d=d||{id:uid()};const r=document.createElement("div");r.className="sc vrow";r.dataset.id=d.id;r.dataset.dir=d.dir==="out"?"out":"in";
   r.innerHTML=`<div class="shead"><b class="vn2"></b><button type="button" class="scanv" style="height:30px;padding:0 10px;margin-left:8px;white-space:nowrap;border:1.5px solid #0b2fa0;background:#fff;color:#0b2fa0;border-radius:8px;font-weight:700;font-size:13px">📷 Scan</button><button class="pri sm sv sp">Save</button><button class="danger sm rm">Remove</button></div>
   <div class="grid" style="margin-top:4px"><div style="grid-column:1/-1"><label>Vehicle number</label><input class="vn" type="text" placeholder="e.g. TN 28 AB 1234" style="height:34px;text-transform:uppercase;width:100%"></div>
-  <div style="grid-column:1/-1"><label>Direction</label><div class="seg vdir"><button type="button" data-v="in">↓ IN</button><button type="button" data-v="out">↑ OUT</button></div></div></div>
+  <div style="grid-column:1/-1"><label>Direction</label><div class="seg vdir"><button type="button" data-v="in" aria-label="Incoming"><span class="vdar" aria-hidden="true">↓</span>IN</button><button type="button" data-v="out" aria-label="Outgoing"><span class="vdar" aria-hidden="true">↑</span>OUT</button></div></div></div>
   <div class="vlines"></div><button type="button" class="vaddm big addb" style="height:40px;margin-top:6px">+ Add material</button><div class="vtot" hidden></div>
   <div class="vto" hidden><label>Where is it going?</label><textarea class="vt" rows="1" placeholder="Place / party it is going to" enterkeyhint="done"></textarea></div><div class="msg cm"></div>`;
   q(r,".vn").value=d.number||"";(vitems(d).filter(i=>i.material||(i.weight!==undefined&&i.weight!=="")).concat([]).length?vitems(d).filter(i=>i.material||(i.weight!==undefined&&i.weight!=="")):[{}]).forEach(i=>addVL(r,i));q(r,".vt").value=d.to||"";
@@ -1803,12 +1859,12 @@ function renderDSum(){
     h+=`<tr${!yr&&r.pre>today()?' class="fut"':""}><td class="d dt" data-d="${r.pre}"${r.pre===today()?' style="font-weight:600"':""}>${r.l}</td>${a.n?`<td class="bl"><b>${N(a.all)}</b></td>`+c(a.good,1)+c(a.small)+c(a.dirty)+c(a.damage):'<td class="bl na">–</td><td class="bl na">–</td><td class="na">–</td><td class="na">–</td><td class="na">–</td>'}</tr>`});
   const t=agg(all);
   h+=`</tbody><tfoot><tr><td class="d">Total</td><td class="bl">${t.all?N(t.all):"–"}</td>${c(t.good,1)}${c(t.small)}${c(t.dirty)}${c(t.damage)}</tr></tfoot></table>`;
-  const by={};all.forEach(r=>{const k=pkey(r).toLowerCase(),o=by[k]=by[k]||{n:pname(r)||"(no name)",g:{good:0,small:0,dirty:0,damage:0,all:0},L:LAYERS.map(()=>0)};GK.forEach(q=>o.g[q]+=Number(r[q]||0));o.g.all+=tot(r);const i=LAYERS.indexOf(r.layer);if(i>=0)o.L[i]+=tot(r)});
+  const by={};all.forEach(r=>{const k=pkey(r).toLowerCase(),o=by[k]=by[k]||{n:pname(r)||"(no name)",g:{good:0,small:0,dirty:0,damage:0,all:0},L:EGGSH.map(()=>0)};GK.forEach(q=>o.g[q]+=Number(r[q]||0));o.g.all+=tot(r);const i=EGGSH.indexOf(r.layer);if(i>=0)o.L[i]+=tot(r)});
   const bl=Object.values(by).sort((a,b)=>b.g.all-a.g.all);
   if(bl.length){
     h+=`<div class="hd" style="margin:12px 0 4px">By merchant and grade</div><table class="st"><thead><tr><th class="d">Merchant</th><th class="bl">Total</th><th class="bl">Good</th><th>Small</th><th>Dirty</th><th>Damage</th></tr></thead><tbody>${bl.map(o=>`<tr><td class="d">${esc(o.n)}</td><td class="bl"><b>${N(o.g.all)}</b></td>${c(o.g.good,1)}${c(o.g.small)}${c(o.g.dirty)}${c(o.g.damage)}</tr>`).join("")}</tbody></table>`;
-    const LT=LAYERS.map((_,i)=>bl.reduce((a,o)=>a+o.L[i],0));
-    h+=`<div class="hd" style="margin:12px 0 4px">By merchant and layer batch</div><table class="st"><thead><tr><th class="d">Merchant</th><th class="bl">Total</th>${LAYERS.map((_,i)=>`<th${i===0?' class="bl"':""}>L${i+1}</th>`).join("")}</tr></thead><tbody>${bl.map(o=>`<tr><td class="d">${esc(o.n)}</td><td class="bl"><b>${N(o.g.all)}</b></td>${o.L.map((v,i)=>c(v,i===0)).join("")}</tr>`).join("")}</tbody><tfoot><tr><td class="d">Total</td><td class="bl">${N(t.all)}</td>${LT.map((v,i)=>c(v,i===0)).join("")}</tr></tfoot></table>`;
+    const LT=EGGSH.map((_,i)=>bl.reduce((a,o)=>a+o.L[i],0));
+    h+=`<div class="hd" style="margin:12px 0 4px">By merchant and layer batch</div><table class="st"><thead><tr><th class="d">Merchant</th><th class="bl">Total</th>${EGGSH.map((l,i)=>`<th${i===0?' class="bl"':""}>${shS(l)}</th>`).join("")}</tr></thead><tbody>${bl.map(o=>`<tr><td class="d">${esc(o.n)}</td><td class="bl"><b>${N(o.g.all)}</b></td>${o.L.map((v,i)=>c(v,i===0)).join("")}</tr>`).join("")}</tbody><tfoot><tr><td class="d">Total</td><td class="bl">${N(t.all)}</td>${LT.map((v,i)=>c(v,i===0)).join("")}</tr></tfoot></table>`;
   }
   $("dswrap").innerHTML=h;updateLM();
 }
@@ -2144,8 +2200,8 @@ function ffSnap(){const at=new Date().toISOString(),prices={},q={},costs={};
   FMAT.concat(FADD).forEach(x=>prices[x[0]]=Number(ffD.prices[x[0]])||0);
   FORD.forEach(f=>{q[f]={};FMAT.concat(FADD).forEach(x=>q[f][x[0]]=Number(ffD.q[f][x[0]])||0);const c=ffCalc(f);costs[f]={per:Math.round(c.per*100)/100,cost:Math.round(c.cost),kg:Math.round(c.kg*100)/100}});
   return {key:"h"+at.replace(/[-:.TZ]/g,""),rec:{at,prices,q,costs,asg:Object.assign({},ffD.asg)}}}
-const ffDt=iso=>{const d=new Date(iso);return d.toLocaleDateString("en-GB",{day:"2-digit",month:"short"})+" "+d.toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"})};
-const ffDs=iso=>new Date(iso).toLocaleDateString("en-GB",{day:"2-digit",month:"short"});
+const ffDt=iso=>{const d=new Date(iso);return d.toLocaleDateString("en-GB",{day:"2-digit",month:"short"})+" "+d.toLocaleDateString("en-GB",{weekday:"short"}).toUpperCase()+" "+d.toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"})};
+const ffDs=iso=>{const d=new Date(iso);return d.toLocaleDateString("en-GB",{day:"2-digit",month:"short"})+" "+d.toLocaleDateString("en-GB",{weekday:"short"}).toUpperCase()};
 function ffChart(series,hs,unit){ /* series: [{n,c,v:[number|null per snapshot]}] */
   const W=340,H=210,L=46,R=14,T=12,B=30,vals=series.flatMap(x=>x.v).filter(v=>v!=null);
   if(!vals.length)return'<div class="note">Nothing to chart yet.</div>';
@@ -2289,7 +2345,7 @@ function eWeek(sh,d){const days=[];for(let i=6;i>=0;i--){const x=iso(new Date(dt
 function eAuto(sh,d){
   const live=hensLive(sh,d)||0,rec=DB.stock[d+"|"+sh]||{},trays=Math.round(eWeek(sh,d).avg*10)/10;
   let fc=0;const f=ffD&&ffD.asg&&ffD.asg[sh];if(f)fc=ffCalc(f).per;
-  return {birds:live,trays,fc,size:sh==="Grower"||sh==="Chick"?"Big size":(rec.size||"Big size")}}
+  return {birds:live,trays,fc,size:sh==="Chick"?"Big size":(rec.size||"Big size")}}
 function eVal(sh,d,k){const o=eOv[sh]&&eOv[sh][k];return o!==undefined&&o!==""?o:eAuto(sh,d)[k]}
 function eCalc(){
   const d=eDate,R=eRates(),out={};let T={birds:0,trays:0,kg:0,ton:0,eggs:0,p1:0,c1:0,e1:0,p5:0,c5:0,e5:0,em:0},pc=[],lay=0;
@@ -2388,7 +2444,7 @@ function eodData(d){
   Object.values(DB.veh||{}).forEach(x=>{if(!x||x.date!==d)return;R.vN++;const w=Number(x.weight||0);if(x.dir==="out"){R.vOut++;R.vOutKg+=w}else{R.vIn++;R.vInKg+=w}});
   Object.values(DB.sales||{}).forEach(x=>{if(!x||x.date!==d)return;R.salesN++;const a=Number(x.amt||0);if(x.acct)R.credit=(R.credit||0)+a;else if(x.pay==="GPay")R.gpay+=a;else R.cash+=a});
   R.leave=Object.values(DB.leave||{}).filter(x=>x&&x.date===d&&x.name).length;R.maint=Object.values(DB.maint||{}).filter(x=>x&&x.date===d).length;
-  const eggsOK=!R.missEggs.length&&LAYERS.some(l=>(hensLive(l,d)||0)>0),dispOK=R.disp>0,feedOK=R.feedN>0&&!R.feedMiss.length,closeOK=R.closing;
+  const eggsOK=!R.missEggs.length&&LAYERS.some(l=>(hensLive(l,d)||0)>0),dispOK=R.disp>0,feedOK=R.feedN>0,closeOK=R.closing;
   R.eom=isEOM(d);if(R.eom){const fr=(DB.feed&&DB.feed[d])||{},rows=fr.rows||[];R.stkMiss=FEED.filter(n=>(hensLive(n,d)||0)>0&&!(rows.find(y=>y.name===n)&&rows.find(y=>y.name===n).bal!==undefined&&rows.find(y=>y.name===n).bal!==""));R.stkT=rows.reduce((a,y)=>a+Number(y.bal||0),0)}
   R.eggsOK=eggsOK;R.feedOK=feedOK;{const lv=SHEDS.filter(n=>(hensLive(n,d)||0)>0);R.mortOK=lv.length?lv.every(n=>DB.mortality[d+"|"+n]):null}
   R.checks=[["Egg Collection",eggsOK],["Egg Dispatch",dispOK],["Daily Feeds",feedOK],["Closing totals",closeOK]];if(R.eom)R.checks.push(["Feed stock balance (month end)",!R.stkMiss.length]);
@@ -2409,8 +2465,8 @@ function renderEOD(){
   const hasLay=LAYERS.some(l=>(hensLive(l,d)||0)>0);
   const eC=!R.trays&&R.missEggs.length?"r":(R.missEggs.length||R.low.length?"a":"g");
   const eS=R.missEggs.length?R.missEggs.map(EOD_L).join(", ")+" missing":(R.low.length?R.low.map(o=>EOD_L(o.l)+" −"+o.pct+"%").join(", ")+" low":(R.avgPc!=null?(R.avgPc*100).toFixed(1)+"% lay":"all in"));
-  const fC=R.feedMiss.length||!R.feedN?"a":"g";
-  const fS=R.feedMiss.length?EOD_L(R.feedMiss[0])+(R.feedMiss.length>1?" +"+(R.feedMiss.length-1):"")+" not fed 2 days":(R.feedN?R.feedN+" batch"+(R.feedN>1?"es":"")+" today":"not entered");
+  const fC=R.feedN?"g":"a";
+  const fS=R.feedN?R.feedN+" batch"+(R.feedN>1?"es":"")+" fed today"+(R.feedMiss.length?" · "+EOD_L(R.feedMiss[0])+(R.feedMiss.length>1?" +"+(R.feedMiss.length-1):"")+" not fed 2 days":""):(R.feedMiss.length?EOD_L(R.feedMiss[0])+(R.feedMiss.length>1?" +"+(R.feedMiss.length-1):"")+" not fed 2 days":"not entered");
   let g=T("stock",eC,"🥚 Eggs",N(Math.round(R.trays)),eS)
    +T("dispatch",R.disp?"g":"a","🚚 Egg Dispatch",N(R.disp),R.disp?nm+" merchant"+(nm===1?"":"s"):"none entered")
    +T("feed",fC,"🌾 Feed",R.feedAny?f2(R.feedT)+" t":"–",fS)
@@ -2563,7 +2619,7 @@ function renderRHist(){
   if(mon){const g={};dv.forEach(x=>{(g[x.d.slice(0,7)]=g[x.d.slice(0,7)]||[]).push(x)});
     rows=Object.keys(g).sort().map(k=>{const a=g[k],n=a.filter(x=>x.n!=null).map(x=>x.n),kk=a.filter(x=>x.k!=null).map(x=>x.k),b=a.filter(x=>x.n!=null&&x.k!=null);
       return {lbl:new Date(k+"-01T00:00:00").toLocaleDateString("en-GB",{month:"short",year:"numeric"}),n:av(n),k:av(kk),df:b.length?av(b.map(x=>x.n-x.k)):null,c:Math.max(n.length,kk.length)}})}
-  else rows=dv.map(x=>({lbl:fmtS(x.d),rk:x.d,n:x.n,k:x.k,df:x.n!=null&&x.k!=null?x.n-x.k:null,mn:x.mn,mk:x.mk}));
+  else rows=dv.map(x=>({lbl:fmtT(x.d),rk:x.d,n:x.n,k:x.k,df:x.n!=null&&x.k!=null?x.n-x.k:null,mn:x.mn,mk:x.mk}));
   const cell=(t,l)=>`<div style="background:#f3f6f8;border-radius:10px;padding:8px 6px;text-align:center"><div style="font-size:11px;color:#4a5a66">${l}</div><b style="font-size:15px">${t}</b></div>`;
   let h="";
   h+=`<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 8px">${cell("₹"+f2(av(ns)),"Average NEPA")}${cell("₹"+f2(av(ks)),"Average NKL")}${cell(sgn(r2(av(df))),"Average diff")}${cell(ns.length?"₹"+f2(Math.max(...ns))+" / "+f2(Math.min(...ns)):"–","NEPA high / low")}${cell(ks.length?"₹"+f2(Math.max(...ks))+" / "+f2(Math.min(...ks)):"–","NKL high / low")}${cell(both.length?low+" of "+both.length:"–","Days NEPA lower")}</div>`;
@@ -2620,7 +2676,7 @@ async function nklAuto(manual){
 initNepa();
 function hdrDate(){const n=new Date();$("hday").textContent=n.toLocaleDateString("en-GB",{weekday:"long"});$("hdt").textContent=n.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}
 hdrDate();setInterval(hdrDate,60000);
-function renderAll(){applyFarm();itemsRefresh();syncBookTiles();setTimeout(updateLM,0);if(window.renderAddr&&$("pane-addr").style.display!=="none")renderAddr();renderBatches();renderDispatch();renderStock();renderESum();renderFeed();renderFSum();renderLeave();renderMaint();renderVeh();renderVSum();renderSales();renderQR();renderCap();renderSCap();renderSSum();renderDSum();if(window.billSync)billSync();renderVac();renderFF();renderEarn();renderEOD();renderMSum();renderNepa()}
+function renderAll(){glSync();if(window.glDraw)glDraw();applyFarm();itemsRefresh();syncBookTiles();setTimeout(updateLM,0);if(window.renderAddr&&$("pane-addr").style.display!=="none")renderAddr();renderBatches();renderDispatch();renderStock();renderESum();renderFeed();renderFSum();renderLeave();renderMaint();renderVeh();renderVSum();renderSales();renderQR();renderCap();renderSCap();renderSSum();renderDSum();if(window.billSync)billSync();renderVac();renderFF();renderEarn();renderEOD();renderMSum();renderNepa()}
 DATE_IDS.forEach(id=>$(id).value=today());anchor=new Date();
 renderAll();
 try{if(localStorage.getItem("svicLSum")==="1")$("ltog").click()}catch(e){}
@@ -2952,7 +3008,7 @@ $bl.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.tagName==="INPUT
 const ids_t=["t1","t2","t3"];
 function nextNo(){let m=0;Object.values(DB.bills||{}).forEach(r=>{const n=parseInt(r&&r.no,10);if(n>m)m=n});const c=parseInt(B("billno").value,10);if(c>m)m=c;return billNext(m);}
 function setLock(v){locked=v;ids.forEach(i=>{B(i).readOnly=v});$bl.classList.toggle("bl-locked",v);B("lock").hidden=!v;
-  document.querySelectorAll('#bl .bl-bar [data-a="clear"],#bl .bl-bar [data-a="save"],#bl [data-a="fill"],#bl [data-a="openScan"]').forEach(b=>b.style.display=v?"none":"");}
+  document.querySelectorAll('#bl [data-a="clear"],#bl [data-a="save"],#bl [data-a="fill"],#bl [data-a="openScan"],#bl .bl-n').forEach(b=>b.style.display=v?"none":"");}
 function rec(){const old=(DB.bills||{})[B("billno").value.trim()]||{};const w=[1,2,3].map(i=>B("w"+i).value),t=[1,2,3].map(i=>B("t"+i).value);
   return {id:B("billno").value.trim(),no:B("billno").value.trim(),date:B("date").value,name:B("name").value.trim(),a1:B("addr1").value,a2:B("addr2").value,a3:B("addr3").value,phone:B("phone").value,veh:B("vehicle").value,w,t,eggs:[1,2,3].reduce((s,i)=>s+(parseFloat(t[i-1])||0)*30,0),trays:[1,2,3].reduce((s,i)=>s+(parseFloat(t[i-1])||0),0),total:B("total").value,sf:pads.padFirm.get(),sc:pads.padCust.get(),auto:!!old.auto,pend:!!old.auto&&!(B("vehicle").value.trim()&&pads.padCust.get()),vl:old.vl||""};}
 function show(r){setLock(false);ids.forEach(i=>B(i).value="");
@@ -3086,6 +3142,7 @@ async function doPrint(){
   }catch(e){toast("Could not copy the bill")}
 }
 const blAct=e=>{const b=e.target.closest("[data-a]");if(!b)return;const a=b.dataset.a;
+  {const mm=B("more");if(mm){if(a==="more"){mm.hidden=!mm.hidden;b.setAttribute("aria-expanded",String(!mm.hidden));return}mm.hidden=true;const mb=document.querySelector("#bl .bl-more");if(mb)mb.setAttribute("aria-expanded","false")}}
   ({openScan,closeScan,retake,usePlate,capture,torch:toggleTorch,clear:clearBill,newbill:newBill,save:saveBill,print:doPrint,fill:fillDisp,upsig:()=>B("sigfile").click(),stamp:useStamp})[a]();};
 $bl.addEventListener("click",blAct);document.body.appendChild(B("scan"));B("scan").addEventListener("click",blAct);
 if(!load()){B("billno").value="";B("date").value=today();}
